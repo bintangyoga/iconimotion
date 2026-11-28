@@ -1,6 +1,6 @@
 {
   "name": "iconimotion",
-  "version": "2.0.0-alpha.0",
+  "version": "2.0.0",
   "description": "Elegant animated stroke icons for React. Fully themeable with props, a provider or CSS variables.",
   "license": "MIT",
   "type": "module",
