@@ -27,6 +27,10 @@ jobs:
           node --version
           npm --version
           VERSION=$(node -p "require('./package.json').version")
+          if [ "$(npm view "iconimotion@$VERSION" version 2>/dev/null)" = "$VERSION" ]; then
+            echo "iconimotion@$VERSION is already on npm, skipping publish."
+            exit 0
+          fi
           if echo "$VERSION" | grep -q -- '-'; then
             npm publish --loglevel verbose --tag "$(echo "$VERSION" | sed -E 's/.*-([a-z]+).*/\1/')"
           else
