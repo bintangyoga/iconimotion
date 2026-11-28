@@ -24,9 +24,11 @@ jobs:
       - run: bun run check
       - name: Publish
         run: |
+          node --version
+          npm --version
           VERSION=$(node -p "require('./package.json').version")
           if echo "$VERSION" | grep -q -- '-'; then
-            npm publish --tag "$(echo "$VERSION" | sed -E 's/.*-([a-z]+).*/\1/')"
+            npm publish --loglevel verbose --tag "$(echo "$VERSION" | sed -E 's/.*-([a-z]+).*/\1/')"
           else
-            npm publish
+            npm publish --loglevel verbose
           fi
