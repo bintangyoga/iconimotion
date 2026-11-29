@@ -1,4 +1,5 @@
 import {
+  ArrowLeftIcon,
   ArrowRightIcon,
   CheckIcon,
   CopyIcon,
@@ -10,6 +11,7 @@ import {
   SparklesIcon,
   XIcon,
   iconNames,
+  icons,
 } from "iconimotion";
 import * as React from "react";
 import {
@@ -33,6 +35,7 @@ import {
   componentName,
   jsxSnippet,
 } from "./data";
+import { type Route, iconPath, metaFor, parseRoute } from "./seo";
 
 /* ---------- small pieces ---------- */
 
@@ -107,15 +110,15 @@ function Header() {
   return (
     <header className="nav">
       <div className="nav-in">
-        <a className="brand" href="#top" aria-label="iconimotion home">
+        <a className="brand" href="/" aria-label="iconimotion home">
           <SparklesIcon size={22} trigger={["mount", "hover"]} />
           <span>iconimotion</span>
           <small>v{VERSION}</small>
         </a>
         <nav aria-label="Main">
-          <a href="#icons">Icons</a>
-          <a href="#docs">Docs</a>
-          <a href="#faq">FAQ</a>
+          <a href="/#icons">Icons</a>
+          <a href="/#docs">Docs</a>
+          <a href="/#faq">FAQ</a>
           <a href={REPO_URL} className="hide-sm">
             GitHub
           </a>
@@ -201,7 +204,7 @@ function Spotlight({ onPick }: { onPick: (n: IconName) => void }) {
   const [tick, setTick] = React.useState(-1);
   const [paused, setPaused] = React.useState(false);
   React.useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (paused || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     const id = setInterval(() => setTick((t) => (t + 1) % (SPOTLIGHT.length + 14)), 170);
     return () => clearInterval(id);
   }, [paused]);
@@ -282,40 +285,90 @@ function Controls({ s, set }: { s: Settings; set: <K extends keyof Settings>(k: 
   );
 }
 
-function Detail({
-  name,
-  s,
-  onClose,
-  onPick,
-}: { name: IconName | null; s: Settings; onClose: () => void; onPick: (n: IconName) => void }) {
-  const ref = React.useRef<HTMLDialogElement>(null);
-  const svg = React.useRef<SVGSVGElement>(null);
+/** The body shared by the detail sheet and the standalone icon page. */
+function IconDetail({ name, s, onPick, headingLevel = 2 }: { name: IconName; s: Settings; onPick?: (n: IconName) => void; headingLevel?: 1 | 2 }) {
   const [replay, setReplay] = React.useState(0);
   const [on, setOn] = React.useState(false);
   const [tab, setTab] = React.useState<"component" | "by name">("component");
-  const [accent, setAccent] = React.useState("");
+  const Icon = icons[name];
+  const related = iconNames.filter((n) => n !== name && categoryOf(n) === categoryOf(name)).slice(0, 10);
+  const code = tab === "component" ? jsxSnippet(name, s) : byNameSnippet(name, s);
+  const Heading = headingLevel === 1 ? "h1" : "h2";
+  return (
+    <>
+      <div className="detail-head">
+        <Heading id="detail-title">{componentName(name)}</Heading>
+        <p className="meta">
+          <span className="tag">{categoryOf(name)}</span>
+          <span className="tag soft">accent: {Icon.accent}</span>
+        </p>
+      </div>
+      <IconiMotionProvider variant={s.variant} color={s.color ?? undefined} strokeWidth={s.strokeWidth} easing={s.easing} duration={s.duration}>
+        <button type="button" className="stage" key={`${name}-${replay}-${s.variant}`} onClick={() => setReplay((r) => r + 1)} aria-label="Replay the entrance">
+          <IconiMotion name={name} size={132} trigger={["mount", "hover"]} />
+          <span className="stage-hint">Tap to replay</span>
+        </button>
+        <div className="variants">
+          {(["outline", "duotone", "filled"] as const).map((v) => (
+            <div key={v} className="variant" data-im-group>
+              <IconiMotion name={name} variant={v} size={36} />
+              <span>{v}</span>
+            </div>
+          ))}
+        </div>
+        <div className="try">
+          <button type="button" className="btn">
+            <IconiMotion name={name} size={18} /> Hover me
+          </button>
+          <button type="button" className="btn" aria-pressed={on} onClick={() => setOn((x) => !x)}>
+            <IconiMotion name={name} size={18} active={on} /> {on ? "Active" : "Set active"}
+          </button>
+          <span className="btn static">
+            <IconiMotion name={name} size={18} trigger="loop" /> Loop
+          </span>
+        </div>
+      </IconiMotionProvider>
+      <div className="code-tabs" role="tablist" aria-label="Code style">
+        {(["component", "by name"] as const).map((t) => (
+          <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)}>
+            {t}
+          </button>
+        ))}
+      </div>
+      <Code code={code} />
+      {related.length > 0 && (
+        <>
+          <h3 className="sub">More in {categoryOf(name)}</h3>
+          <div className="related">
+            {related.map((n) => (
+              <a
+                key={n}
+                href={iconPath(n)}
+                aria-label={`${n} icon`}
+                onClick={(e) => {
+                  if (!onPick || e.metaKey || e.ctrlKey || e.shiftKey) return;
+                  e.preventDefault();
+                  onPick(n);
+                }}
+              >
+                <IconiMotion name={n} size={24} variant={s.variant} />
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+    </>
+  );
+}
 
+function Detail({ name, s, onClose, onPick }: { name: IconName | null; s: Settings; onClose: () => void; onPick: (n: IconName) => void }) {
+  const ref = React.useRef<HTMLDialogElement>(null);
   React.useEffect(() => {
     const d = ref.current;
     if (!d) return;
     if (name && !d.open) d.showModal();
     if (!name && d.open) d.close();
   }, [name]);
-  React.useEffect(() => {
-    setAccent(svg.current?.getAttribute("data-im-accent") ?? "");
-  }, [name, replay]);
-
-  const shown = name ?? "bell";
-  const related = iconNames.filter((n) => n !== shown && categoryOf(n) === categoryOf(shown)).slice(0, 10);
-  const code = tab === "component" ? jsxSnippet(shown, s) : byNameSnippet(shown, s);
-  const provider = {
-    variant: s.variant,
-    color: s.color ?? undefined,
-    strokeWidth: s.strokeWidth,
-    easing: s.easing,
-    duration: s.duration,
-  };
-
   return (
     <dialog
       ref={ref}
@@ -328,74 +381,13 @@ function Detail({
     >
       {name && (
         <div className="sheet-in">
-          <div className="sheet-head">
-            <div>
-              <h2 id="detail-title">{componentName(shown)}</h2>
-              <p className="meta">
-                <span className="tag">{categoryOf(shown)}</span>
-                {accent && <span className="tag soft">accent: {accent}</span>}
-              </p>
-            </div>
-            <button type="button" className="icon-btn" onClick={onClose} aria-label="Close">
-              <XIcon size={20} />
-            </button>
-          </div>
-
-          <IconiMotionProvider {...provider}>
-            <button
-              type="button"
-              className="stage"
-              key={`${shown}-${replay}-${s.variant}`}
-              onClick={() => setReplay((r) => r + 1)}
-              aria-label="Replay the entrance"
-            >
-              <IconiMotion ref={svg} name={shown} size={132} trigger={["mount", "hover"]} />
-              <span className="stage-hint">Tap to replay</span>
-            </button>
-
-            <div className="variants">
-              {(["outline", "duotone", "filled"] as const).map((v) => (
-                <div key={v} className="variant" data-im-group>
-                  <IconiMotion name={shown} variant={v} size={36} />
-                  <span>{v}</span>
-                </div>
-              ))}
-            </div>
-
-            <div className="try">
-              <button type="button" className="btn">
-                <IconiMotion name={shown} size={18} /> Hover me
-              </button>
-              <button type="button" className="btn" aria-pressed={on} onClick={() => setOn((x) => !x)}>
-                <IconiMotion name={shown} size={18} active={on} /> {on ? "Active" : "Set active"}
-              </button>
-              <span className="btn static">
-                <IconiMotion name={shown} size={18} trigger="loop" /> Loop
-              </span>
-            </div>
-          </IconiMotionProvider>
-
-          <div className="code-tabs" role="tablist" aria-label="Code style">
-            {(["component", "by name"] as const).map((t) => (
-              <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)}>
-                {t}
-              </button>
-            ))}
-          </div>
-          <Code code={code} />
-
-          {related.length > 0 && (
-            <>
-              <h3 className="sub">More in {categoryOf(shown)}</h3>
-              <div className="related">
-                {related.map((n) => (
-                  <button key={n} type="button" onClick={() => onPick(n)} aria-label={n}>
-                    <IconiMotion name={n} size={24} variant={s.variant} />
-                  </button>
-                ))}
-              </div>
-            </>
-          )}
+          <button type="button" className="icon-btn close" onClick={onClose} aria-label="Close">
+            <XIcon size={20} />
+          </button>
+          <IconDetail name={name} s={s} onPick={onPick} />
+          <a className="link page-link" href={iconPath(name)}>
+            Open the {name} page <ArrowRightIcon size={16} />
+          </a>
         </div>
       )}
     </dialog>
@@ -502,10 +494,19 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
               <ul className="grid">
                 {shown.map((n) => (
                   <li key={n}>
-                    <button type="button" className="tile" aria-pressed={picked === n} onClick={() => setPicked(n)}>
+                    <a
+                      className="tile"
+                      href={iconPath(n)}
+                      aria-current={picked === n ? "true" : undefined}
+                      onClick={(e) => {
+                        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                        e.preventDefault();
+                        setPicked(n);
+                      }}
+                    >
                       <IconiMotion name={n} />
                       <span>{n}</span>
-                    </button>
+                    </a>
                   </li>
                 ))}
               </ul>
@@ -515,6 +516,84 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
       </div>
 
       <Detail name={picked} s={s} onClose={() => setPicked(null)} onPick={setPicked} />
+    </section>
+  );
+}
+
+function IconPage({ name }: { name: IconName }) {
+  const [s, setS] = React.useState<Settings>(DEFAULT_SETTINGS);
+  const comp = componentName(name);
+  const cat = categoryOf(name);
+  return (
+    <section className="icon-page band">
+      <div>
+        <nav className="crumbs" aria-label="Breadcrumb">
+          <a href="/">iconimotion</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#icons">Icons</a>
+          <span aria-hidden="true">/</span>
+          <span>{name}</span>
+        </nav>
+        <div className="icon-page-grid">
+          <div className="icon-page-main">
+            <IconDetail name={name} s={s} headingLevel={1} />
+          </div>
+          <aside className="icon-page-side">
+            <p className="lede small">
+              {comp} is an animated {name.replace(/-/g, " ")} icon for React from iconimotion's {cat} set. Its strokes
+              draw in on mount and it plays a {icons[name].accent} accent on hover or focus, in outline, duotone and
+              filled.
+            </p>
+            <div className="ctl">
+              <span className="ctl-label">Variant</span>
+              <Segmented label="Variant" options={VARIANTS} value={s.variant} onChange={(v) => setS((p) => ({ ...p, variant: v }))} />
+            </div>
+            <div className="ctl">
+              <span className="ctl-label">Colour</span>
+              <div className="swatches">
+                <button type="button" className="swatch auto" aria-pressed={s.color === null} onClick={() => setS((p) => ({ ...p, color: null }))} aria-label="Text colour">
+                  Aa
+                </button>
+                {SWATCHES.map((c) => (
+                  <button key={c} type="button" className="swatch" style={{ background: c }} aria-pressed={s.color === c} onClick={() => setS((p) => ({ ...p, color: c }))} aria-label={c} />
+                ))}
+              </div>
+            </div>
+            <dl className="facts">
+              <div><dt>Component</dt><dd><code>{comp}</code></dd></div>
+              <div><dt>Name</dt><dd><code>{name}</code></dd></div>
+              <div><dt>Category</dt><dd>{cat}</dd></div>
+              <div><dt>Accent</dt><dd>{icons[name].accent}</dd></div>
+              <div><dt>Grid</dt><dd>24 × 24</dd></div>
+              <div><dt>License</dt><dd>MIT</dd></div>
+            </dl>
+            <Install />
+            <a className="btn" href="/#icons">
+              <ArrowLeftIcon size={18} /> All {iconNames.length} icons
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function NotFound() {
+  return (
+    <section className="band notfound">
+      <div>
+        <IconiMotion name="compass" size={64} trigger={["mount", "loop"]} />
+        <h1>This page wandered off</h1>
+        <p className="lede">The address may be mistyped, or the icon may have a different name.</p>
+        <div className="cta">
+          <a className="btn primary" href="/#icons">
+            Browse icons <ArrowRightIcon size={18} />
+          </a>
+          <a className="btn" href="/">
+            Home
+          </a>
+        </div>
+      </div>
     </section>
   );
 }
@@ -636,7 +715,7 @@ function Footer() {
     <footer className="foot band">
       <div className="foot-in">
         <div>
-          <a className="brand" href="#top">
+          <a className="brand" href="/">
             <SparklesIcon size={22} />
             <span>iconimotion</span>
           </a>
@@ -653,17 +732,62 @@ function Footer() {
   );
 }
 
-export function App() {
-  const [picked, setPicked] = React.useState<IconName | null>(null);
+export function App({ path }: { path: string }) {
+  const [route, setRoute] = React.useState<Route>(() => parseRoute(path));
+  const [picked, setPickedState] = React.useState<IconName | null>(null);
+  const pushed = React.useRef(false);
+
+  const setPicked = React.useCallback((n: IconName | null) => {
+    if (n) {
+      try {
+        if (pushed.current) history.replaceState({ im: n }, "", iconPath(n));
+        else history.pushState({ im: n }, "", iconPath(n));
+        pushed.current = true;
+      } catch {}
+      document.title = metaFor({ kind: "icon", name: n }).title;
+    } else {
+      if (pushed.current) {
+        pushed.current = false;
+        try {
+          history.back();
+        } catch {}
+      }
+      document.title = metaFor({ kind: "home" }).title;
+    }
+    setPickedState(n);
+  }, []);
+
+  React.useEffect(() => {
+    if (route.kind !== "home") return;
+    const onPop = () => {
+      const r = parseRoute(location.pathname);
+      if (r.kind === "icon") {
+        pushed.current = true;
+        setPickedState(r.name);
+      } else if (r.kind === "home") {
+        pushed.current = false;
+        setPickedState(null);
+      } else setRoute(r);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [route.kind]);
+
   return (
-    <IconiMotionProvider>
+    <IconiMotionProvider injectStyles={false}>
       <Header />
       <main>
-        <Hero />
-        <Spotlight onPick={setPicked} />
-        <Browser picked={picked} setPicked={setPicked} />
-        <Docs />
-        <Faq />
+        {route.kind === "home" && (
+          <>
+            <Hero />
+            <Spotlight onPick={setPicked} />
+            <Browser picked={picked} setPicked={setPicked} />
+            <Docs />
+            <Faq />
+          </>
+        )}
+        {route.kind === "icon" && <IconPage name={route.name} />}
+        {route.kind === "404" && <NotFound />}
       </main>
       <Footer />
     </IconiMotionProvider>

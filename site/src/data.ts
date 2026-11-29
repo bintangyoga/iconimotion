@@ -1,6 +1,7 @@
 import { type EasingPreset, type IconName, type Trigger, type Variant, iconNames, icons } from "iconimotion";
+import { version } from "../../package.json";
 
-export const VERSION = "2.0.0";
+export const VERSION = version;
 export const SITE_URL = "https://iconimotion.bintangyoga.dev";
 export const REPO_URL = "https://github.com/bintangyoga/iconimotion";
 export const NPM_URL = "https://www.npmjs.com/package/iconimotion";

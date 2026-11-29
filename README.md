@@ -1,5 +1,7 @@
 # iconimotion
 
+[Browse all icons and try them live](https://iconimotion.bintangyoga.dev)
+
 Animated icons for React, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
 - 345 icons in 17 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
@@ -183,7 +185,11 @@ bun install            # or npm install
 npm run dev            # playground at http://localhost:5173
 npm run check          # typecheck, tests, build
 npm run new-icon -- rocket lift   # scaffold src/icons/rocket.ts
+npm run site:dev       # showcase site at http://localhost:5173
+npm run site:build     # prerender the showcase into site/dist
 ```
+
+The showcase at iconimotion.bintangyoga.dev deploys from `main` through `.github/workflows/deploy-site.yml`.
 
 ## Upgrading from 0.0.x
 

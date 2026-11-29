@@ -44,12 +44,16 @@
     "check": "npm run typecheck && npm run test && npm run build",
     "new-icon": "node scripts/new-icon.mjs",
     "dev": "vite --config playground/vite.config.ts",
-    "build:playground": "vite build --config playground/vite.config.ts"
+    "build:playground": "vite build --config playground/vite.config.ts",
+    "site:dev": "vite --config site/vite.config.ts",
+    "site:build": "node site/scripts/build.mjs",
+    "site:og": "node site/scripts/og.mjs"
   },
   "peerDependencies": {
     "react": ">=18"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@testing-library/dom": "^10",
     "@testing-library/react": "^16",
     "@types/node": "^22",
@@ -68,7 +72,7 @@
     "type": "git",
     "url": "git+https://github.com/bintangyoga/iconimotion.git"
   },
-  "homepage": "https://github.com/bintangyoga/iconimotion#readme",
+  "homepage": "https://iconimotion.bintangyoga.dev",
   "bugs": {
     "url": "https://github.com/bintangyoga/iconimotion/issues"
   },

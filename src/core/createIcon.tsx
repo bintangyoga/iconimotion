@@ -284,6 +284,7 @@ export function createIcon(definition: IconDefinition): IconComponent {
   Icon.displayName = `${kebabToPascal(definition.name)}Icon`;
   Icon.iconName = definition.name;
   Icon.category = definition.category;
+  Icon.accent = definition.accent;
   return Icon;
 }
 

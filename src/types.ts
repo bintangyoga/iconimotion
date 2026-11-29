@@ -97,7 +97,7 @@ export interface IconProps
 
 export type IconComponent = React.ForwardRefExoticComponent<
   IconProps & React.RefAttributes<SVGSVGElement>
-> & { iconName: string; category: string | undefined };
+> & { iconName: string; category: string | undefined; accent: AccentName };
 
 /** One stroke of an icon, drawn on a 24 × 24 grid. */
 export interface IconNode {
