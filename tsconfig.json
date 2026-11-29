@@ -18,5 +18,5 @@
     "noEmit": true,
     "paths": { "iconimotion": ["./src/index.ts"] }
   },
-  "include": ["src", "test", "playground", "tsup.config.ts", "vitest.config.ts"]
+  "include": ["src", "test", "playground", "site/src", "site/vite.config.ts", "tsup.config.ts", "vitest.config.ts"]
 }

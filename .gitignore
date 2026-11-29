@@ -2,3 +2,5 @@ node_modules
 dist
 playground-dist
 *.log
+site/dist
+site/.ssr
