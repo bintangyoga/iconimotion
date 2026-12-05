@@ -1,8 +1,8 @@
-# iconimotion
+# iconimotion: animated SVG icons for React
 
-[Browse all icons and try them live](https://iconimotion.bintangyoga.dev)
+[![npm](https://img.shields.io/npm/v/iconimotion)](https://www.npmjs.com/package/iconimotion) [![license](https://img.shields.io/npm/l/iconimotion)](LICENSE) · [Browse all icons and try them live](https://iconimotion.bintangyoga.dev) · [Compare with Lucide and Heroicons](https://iconimotion.bintangyoga.dev/alternatives)
 
-Animated icons for React, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
+iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
 - 345 icons in 17 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)

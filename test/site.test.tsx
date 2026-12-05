@@ -8,7 +8,7 @@ import { headTags, metaFor, parseRoute } from "../site/src/seo";
 (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
 describe("showcase site", () => {
-  for (const path of ["/", "/icons/bell", "/icons/wallet", "/nope"]) {
+  for (const path of ["/", "/icons/bell", "/icons/wallet", "/categories/sports", "/alternatives", "/nope"]) {
     test(`prerendered ${path} hydrates without a mismatch`, async () => {
       const root = document.createElement("div");
       root.innerHTML = renderToString(<App path={path} />);
@@ -30,8 +30,17 @@ describe("showcase site", () => {
   test("routes and head tags", () => {
     expect(parseRoute("/icons/bell.html")).toEqual({ kind: "icon", name: "bell" });
     expect(parseRoute("/icons/not-an-icon").kind).toBe("404");
+    expect(parseRoute("/categories/sports")).toEqual({ kind: "category", id: "sports" });
+    expect(parseRoute("/categories/nope").kind).toBe("404");
+    expect(parseRoute("/alternatives/").kind).toBe("alternatives");
     const head = headTags(metaFor(parseRoute("/icons/bell")));
     expect(head).toContain('<link rel="canonical" href="https://iconimotion.bintangyoga.dev/icons/bell" />');
+    expect(head).toContain('"item":"https://iconimotion.bintangyoga.dev/categories/');
+    for (const path of ["/categories/sports", "/alternatives"]) {
+      const h = headTags(metaFor(parseRoute(path)));
+      expect(h).toContain(`<link rel="canonical" href="https://iconimotion.bintangyoga.dev${path}" />`);
+      for (const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) expect(() => JSON.parse(m[1] ?? "")).not.toThrow();
+    }
     for (const m of head.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) expect(() => JSON.parse(m[1] ?? "")).not.toThrow();
   });
 });
