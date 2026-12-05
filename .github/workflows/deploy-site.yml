@@ -48,4 +48,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # The action's default (3.90) can't read wrangler.jsonc or deploy an assets-only Worker.
+          wranglerVersion: "4.171.0"
           command: deploy

@@ -4,6 +4,9 @@ import { renderToString } from "react-dom/server";
 import { App } from "../site/src/App";
 import { headTags, metaFor, parseRoute } from "../site/src/seo";
 
+// Tell React this is a test environment, so act() doesn't warn.
+(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
+
 describe("showcase site", () => {
   for (const path of ["/", "/icons/bell", "/icons/wallet", "/nope"]) {
     test(`prerendered ${path} hydrates without a mismatch`, async () => {
@@ -12,10 +15,13 @@ describe("showcase site", () => {
       document.body.appendChild(root);
       const errors: unknown[] = [];
       const spy = vi.spyOn(console, "error").mockImplementation((...a) => errors.push(a));
+      let app: ReturnType<typeof hydrateRoot> | undefined;
       await act(async () => {
-        hydrateRoot(root, <App path={path} />, { onRecoverableError: (e) => errors.push(e) });
+        app = hydrateRoot(root, <App path={path} />, { onRecoverableError: (e) => errors.push(e) });
       });
       spy.mockRestore();
+      // Unmount so timers from this page can't update after the test ends.
+      act(() => app?.unmount());
       root.remove();
       expect(errors.map(String)).toEqual([]);
     });
