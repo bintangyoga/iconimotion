@@ -87,7 +87,7 @@ export function jsxSnippet(name: IconName, s: Settings): string {
   const tag = componentName(name);
   const props = propList(s);
   const open = props.length > 2 ? `<${tag}\n  ${props.join("\n  ")}\n/>` : `<${tag}${props.length ? ` ${props.join(" ")}` : ""} />`;
-  return `import { ${tag} } from "iconimotion";\n\n${open}`;
+  return `import { ${tag} } from "iconimotion/${categoryOf(name)}";\n\n${open}`;
 }
 
 export const byNameSnippet = (name: IconName, s: Settings) => {
@@ -105,7 +105,11 @@ export const PACKAGE_MANAGERS = [
 export const FAQ: { q: string; a: string }[] = [
   {
     q: "What is iconimotion?",
-    a: "iconimotion is an open-source library of 345 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover or focus. It comes in outline, duotone and filled variants.",
+    a: "iconimotion is an open-source library of 410 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover or focus. It comes in outline, duotone and filled variants.",
+  },
+  {
+    q: "Can I import only one category?",
+    a: "Yes. Every category has its own entry point, such as iconimotion/sports or iconimotion/food, so import { BadmintonIcon } from \"iconimotion/sports\" loads only the sports icons. Production bundlers already tree-shake the main entry, so this helps most in dev servers, CommonJS and bundlers without tree-shaking. iconimotion/core has the provider and helpers without any icons.",
   },
   {
     q: "Is iconimotion free to use?",
@@ -113,7 +117,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Does it need Framer Motion or another animation library?",
-    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 345 icons are about 31 kB gzipped, and a single icon costs about 4.5 kB.",
+    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 410 icons are about 38 kB gzipped, and a single icon costs about 4.5 kB.",
   },
   {
     q: "Does it work with Next.js and server rendering?",

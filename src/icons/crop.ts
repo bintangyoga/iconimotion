@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const CropIcon = /* @__PURE__ */ createIcon({
   name: "crop",
-  category: "theme",
+  category: "design",
   accent: "pulse",
   nodes: [
     { d: "M6.5 3L6.5 15.5Q6.5 17.5 8.5 17.5L21 17.5" },

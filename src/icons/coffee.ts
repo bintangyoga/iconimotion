@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const CoffeeIcon = /* @__PURE__ */ createIcon({
   name: "coffee",
-  category: "general",
+  category: "food",
   accent: "redraw",
   nodes: [
     { d: "M4.5 9.5h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5Z", shape: "solid" },

@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const WandIcon = /* @__PURE__ */ createIcon({
   name: "wand",
-  category: "theme",
+  category: "design",
   accent: "pop",
   nodes: [
     { d: "M3.5 20.5L14.5 9.5" },

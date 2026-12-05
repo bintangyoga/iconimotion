@@ -623,9 +623,13 @@ function Docs() {
         </li>
         <li>
           <h3>Import an icon</h3>
-          <p>Inside a button or link, the accent plays when the parent is hovered or focused.</p>
+          <p>
+            Import from a category such as <code>iconimotion/navigation</code> to load only that group, or from{" "}
+            <code>iconimotion</code> for every icon. Inside a button or link, the accent plays when the parent is hovered
+            or focused.
+          </p>
           <Code
-            code={`import { ArrowRightIcon } from "iconimotion";
+            code={`import { ArrowRightIcon } from "iconimotion/navigation";
 
 <button>
   Continue <ArrowRightIcon size={18} />

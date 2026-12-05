@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const AlignJustifyIcon = /* @__PURE__ */ createIcon({
   name: "align-justify",
-  category: "theme",
+  category: "text",
   accent: "redraw",
   nodes: [
     { d: "M4 6L20 6" },

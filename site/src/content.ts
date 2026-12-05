@@ -16,7 +16,6 @@ const COPY: Record<string, CategoryCopy> = {
   finance: { label: "finance and payment", blurb: "Wallets, cards, coins, banks, invoices and currency signs.", uses: "fintech apps, checkout flows, billing pages and banking dashboards" },
   commerce: { label: "e-commerce and shopping", blurb: "Carts, bags, packages, delivery trucks, stores, tickets and codes.", uses: "online stores, order tracking and point-of-sale screens" },
   actions: { label: "action and UI control", blurb: "Add, edit, copy, delete, filter, share and settings controls.", uses: "toolbars, buttons, menus and table actions" },
-  theme: { label: "theme and text editor", blurb: "Light and dark mode, colour, palette and text formatting controls.", uses: "theme toggles, editors and design tools" },
   text: { label: "text and editor", blurb: "Text formatting, alignment and typography controls.", uses: "rich text editors, CMS screens and writing apps" },
   design: { label: "design tool", blurb: "Palettes, brushes, pipettes, crop and other design controls.", uses: "design tools, theme settings and image editors" },
   sports: { label: "sports and fitness", blurb: "Balls, rackets, gym gear, trophies, medals and games.", uses: "sports apps, fitness trackers, scoreboards and gaming UIs" },
@@ -31,10 +30,10 @@ const COPY: Record<string, CategoryCopy> = {
   weather: { label: "weather", blurb: "Sun, clouds, rain, snow, wind, thermometers and umbrellas.", uses: "weather widgets, forecasts and smart home apps" },
   security: { label: "security and privacy", blurb: "Locks, keys, fingerprints, face scans, shields and ID cards.", uses: "sign-in screens, two-factor flows and privacy settings" },
   people: { label: "user and people", blurb: "Single users, groups and user status.", uses: "profiles, team pages and member lists" },
-  food: { label: "food and drink", blurb: "Meals, drinks and kitchen items.", uses: "restaurant, recipe and food delivery apps" },
-  health: { label: "health and medical", blurb: "Medical, care and wellbeing symbols.", uses: "health apps, clinics and fitness tracking" },
-  education: { label: "education and school", blurb: "Books, classes, study and school items.", uses: "learning platforms, school apps and course pages" },
-  nature: { label: "nature and outdoors", blurb: "Plants, leaves, trees and outdoor symbols.", uses: "sustainability pages, gardening and outdoor apps" },
+  food: { label: "food and drink", blurb: "Fruit, pizza, burgers, cakes, drinks, soup and cutlery.", uses: "restaurant, recipe and food delivery apps" },
+  health: { label: "health and medical", blurb: "Stethoscopes, pills, syringes, first aid, hospitals, teeth and DNA.", uses: "health apps, clinics and fitness tracking" },
+  education: { label: "education and school", blurb: "Graduation caps, books, notebooks, labs, atoms, rulers and chalkboards.", uses: "learning platforms, school apps and course pages" },
+  nature: { label: "nature and outdoors", blurb: "Trees, flowers, leaves, mountains, waves, animals and bugs.", uses: "sustainability pages, gardening and outdoor apps" },
 };
 
 export function categoryCopy(id: string): CategoryCopy {

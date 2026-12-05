@@ -1,6 +1,6 @@
 {
   "name": "iconimotion",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Animated SVG icon library for React: outline, duotone and filled icons that draw in and play a hover accent with pure CSS, no animation runtime. Themeable with props, a provider or CSS variables.",
   "license": "MIT",
   "type": "module",
@@ -17,6 +17,236 @@
       "require": {
         "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
+      }
+    },
+    "./core": {
+      "import": {
+        "types": "./dist/core.d.ts",
+        "default": "./dist/core.js"
+      },
+      "require": {
+        "types": "./dist/core.d.cts",
+        "default": "./dist/core.cjs"
+      }
+    },
+    "./actions": {
+      "import": {
+        "types": "./dist/actions.d.ts",
+        "default": "./dist/actions.js"
+      },
+      "require": {
+        "types": "./dist/actions.d.cts",
+        "default": "./dist/actions.cjs"
+      }
+    },
+    "./commerce": {
+      "import": {
+        "types": "./dist/commerce.d.ts",
+        "default": "./dist/commerce.js"
+      },
+      "require": {
+        "types": "./dist/commerce.d.cts",
+        "default": "./dist/commerce.cjs"
+      }
+    },
+    "./communication": {
+      "import": {
+        "types": "./dist/communication.d.ts",
+        "default": "./dist/communication.js"
+      },
+      "require": {
+        "types": "./dist/communication.d.cts",
+        "default": "./dist/communication.cjs"
+      }
+    },
+    "./dashboard": {
+      "import": {
+        "types": "./dist/dashboard.d.ts",
+        "default": "./dist/dashboard.js"
+      },
+      "require": {
+        "types": "./dist/dashboard.d.cts",
+        "default": "./dist/dashboard.cjs"
+      }
+    },
+    "./design": {
+      "import": {
+        "types": "./dist/design.d.ts",
+        "default": "./dist/design.js"
+      },
+      "require": {
+        "types": "./dist/design.d.cts",
+        "default": "./dist/design.cjs"
+      }
+    },
+    "./devices": {
+      "import": {
+        "types": "./dist/devices.d.ts",
+        "default": "./dist/devices.js"
+      },
+      "require": {
+        "types": "./dist/devices.d.cts",
+        "default": "./dist/devices.cjs"
+      }
+    },
+    "./education": {
+      "import": {
+        "types": "./dist/education.d.ts",
+        "default": "./dist/education.js"
+      },
+      "require": {
+        "types": "./dist/education.d.cts",
+        "default": "./dist/education.cjs"
+      }
+    },
+    "./files": {
+      "import": {
+        "types": "./dist/files.d.ts",
+        "default": "./dist/files.js"
+      },
+      "require": {
+        "types": "./dist/files.d.cts",
+        "default": "./dist/files.cjs"
+      }
+    },
+    "./finance": {
+      "import": {
+        "types": "./dist/finance.d.ts",
+        "default": "./dist/finance.js"
+      },
+      "require": {
+        "types": "./dist/finance.d.cts",
+        "default": "./dist/finance.cjs"
+      }
+    },
+    "./food": {
+      "import": {
+        "types": "./dist/food.d.ts",
+        "default": "./dist/food.js"
+      },
+      "require": {
+        "types": "./dist/food.d.cts",
+        "default": "./dist/food.cjs"
+      }
+    },
+    "./general": {
+      "import": {
+        "types": "./dist/general.d.ts",
+        "default": "./dist/general.js"
+      },
+      "require": {
+        "types": "./dist/general.d.cts",
+        "default": "./dist/general.cjs"
+      }
+    },
+    "./health": {
+      "import": {
+        "types": "./dist/health.d.ts",
+        "default": "./dist/health.js"
+      },
+      "require": {
+        "types": "./dist/health.d.cts",
+        "default": "./dist/health.cjs"
+      }
+    },
+    "./media": {
+      "import": {
+        "types": "./dist/media.d.ts",
+        "default": "./dist/media.js"
+      },
+      "require": {
+        "types": "./dist/media.d.cts",
+        "default": "./dist/media.cjs"
+      }
+    },
+    "./nature": {
+      "import": {
+        "types": "./dist/nature.d.ts",
+        "default": "./dist/nature.js"
+      },
+      "require": {
+        "types": "./dist/nature.d.cts",
+        "default": "./dist/nature.cjs"
+      }
+    },
+    "./navigation": {
+      "import": {
+        "types": "./dist/navigation.d.ts",
+        "default": "./dist/navigation.js"
+      },
+      "require": {
+        "types": "./dist/navigation.d.cts",
+        "default": "./dist/navigation.cjs"
+      }
+    },
+    "./people": {
+      "import": {
+        "types": "./dist/people.d.ts",
+        "default": "./dist/people.js"
+      },
+      "require": {
+        "types": "./dist/people.d.cts",
+        "default": "./dist/people.cjs"
+      }
+    },
+    "./security": {
+      "import": {
+        "types": "./dist/security.d.ts",
+        "default": "./dist/security.js"
+      },
+      "require": {
+        "types": "./dist/security.d.cts",
+        "default": "./dist/security.cjs"
+      }
+    },
+    "./sports": {
+      "import": {
+        "types": "./dist/sports.d.ts",
+        "default": "./dist/sports.js"
+      },
+      "require": {
+        "types": "./dist/sports.d.cts",
+        "default": "./dist/sports.cjs"
+      }
+    },
+    "./status": {
+      "import": {
+        "types": "./dist/status.d.ts",
+        "default": "./dist/status.js"
+      },
+      "require": {
+        "types": "./dist/status.d.cts",
+        "default": "./dist/status.cjs"
+      }
+    },
+    "./text": {
+      "import": {
+        "types": "./dist/text.d.ts",
+        "default": "./dist/text.js"
+      },
+      "require": {
+        "types": "./dist/text.d.cts",
+        "default": "./dist/text.cjs"
+      }
+    },
+    "./travel": {
+      "import": {
+        "types": "./dist/travel.d.ts",
+        "default": "./dist/travel.js"
+      },
+      "require": {
+        "types": "./dist/travel.d.cts",
+        "default": "./dist/travel.cjs"
+      }
+    },
+    "./weather": {
+      "import": {
+        "types": "./dist/weather.d.ts",
+        "default": "./dist/weather.js"
+      },
+      "require": {
+        "types": "./dist/weather.d.cts",
+        "default": "./dist/weather.cjs"
       }
     },
     "./styles.css": "./dist/styles.css",
@@ -52,7 +282,7 @@
     "build": "tsup && node scripts/build-css.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "check": "npm run typecheck && npm run test && npm run build",
+    "check": "npm run typecheck && npm run test && npm run build && node scripts/check-exports.mjs",
     "new-icon": "node scripts/new-icon.mjs",
     "dev": "vite --config playground/vite.config.ts",
     "build:playground": "vite build --config playground/vite.config.ts",
@@ -90,5 +320,78 @@
   "publishConfig": {
     "access": "public",
     "provenance": true
+  },
+  "typesVersions": {
+    "*": {
+      "core": [
+        "./dist/core.d.ts"
+      ],
+      "actions": [
+        "./dist/actions.d.ts"
+      ],
+      "commerce": [
+        "./dist/commerce.d.ts"
+      ],
+      "communication": [
+        "./dist/communication.d.ts"
+      ],
+      "dashboard": [
+        "./dist/dashboard.d.ts"
+      ],
+      "design": [
+        "./dist/design.d.ts"
+      ],
+      "devices": [
+        "./dist/devices.d.ts"
+      ],
+      "education": [
+        "./dist/education.d.ts"
+      ],
+      "files": [
+        "./dist/files.d.ts"
+      ],
+      "finance": [
+        "./dist/finance.d.ts"
+      ],
+      "food": [
+        "./dist/food.d.ts"
+      ],
+      "general": [
+        "./dist/general.d.ts"
+      ],
+      "health": [
+        "./dist/health.d.ts"
+      ],
+      "media": [
+        "./dist/media.d.ts"
+      ],
+      "nature": [
+        "./dist/nature.d.ts"
+      ],
+      "navigation": [
+        "./dist/navigation.d.ts"
+      ],
+      "people": [
+        "./dist/people.d.ts"
+      ],
+      "security": [
+        "./dist/security.d.ts"
+      ],
+      "sports": [
+        "./dist/sports.d.ts"
+      ],
+      "status": [
+        "./dist/status.d.ts"
+      ],
+      "text": [
+        "./dist/text.d.ts"
+      ],
+      "travel": [
+        "./dist/travel.d.ts"
+      ],
+      "weather": [
+        "./dist/weather.d.ts"
+      ]
+    }
   }
 }

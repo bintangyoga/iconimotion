@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const UnderlineIcon = /* @__PURE__ */ createIcon({
   name: "underline",
-  category: "theme",
+  category: "text",
   accent: "redraw",
   nodes: [
     { d: "M7 4v6a5 5 0 0 0 10 0V4" },

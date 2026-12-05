@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const PipetteIcon = /* @__PURE__ */ createIcon({
   name: "pipette",
-  category: "theme",
+  category: "design",
   accent: "tilt",
   nodes: [
     { d: "M14.5 6.5l2.6-2.6a2.1 2.1 0 0 1 3 3l-2.6 2.6", shape: "solid" },

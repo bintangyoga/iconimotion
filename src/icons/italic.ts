@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const ItalicIcon = /* @__PURE__ */ createIcon({
   name: "italic",
-  category: "theme",
+  category: "text",
   accent: "tilt",
   nodes: [
     { d: "M10 4.5L18 4.5" },

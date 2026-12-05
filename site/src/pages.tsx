@@ -69,10 +69,13 @@ export function CategoryPage({ id }: { id: string }) {
         <div className="landing-split">
           <div>
             <h2>Use them</h2>
-            <p>Install the package, then import the icons you need. Unused icons are dropped from your bundle.</p>
+            <p>
+              Install the package, then import the icons you need from <code>iconimotion/{id}</code>, which loads only
+              this category. Unused icons are dropped from your bundle.
+            </p>
             <Install />
             <Code
-              code={`import { ${sample.join(", ")} } from "iconimotion";
+              code={`import { ${sample.join(", ")} } from "iconimotion/${id}";
 
 <${sample[0] ?? "BellIcon"} size={24} />
 <${sample[1] ?? sample[0] ?? "BellIcon"} variant="duotone" color="#00a862" />`}

@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const PaintbrushIcon = /* @__PURE__ */ createIcon({
   name: "paintbrush",
-  category: "theme",
+  category: "design",
   accent: "tilt",
   nodes: [
     { d: "M18.4 3.8a1.9 1.9 0 0 1 2.7 2.7L13 14.6l-2.7-2.7Z", shape: "solid" },
