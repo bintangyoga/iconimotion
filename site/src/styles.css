@@ -189,6 +189,9 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .variants { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .variant { display: grid; justify-items: center; gap: 6px; padding: 14px 6px 10px; border: 1px solid var(--line); border-radius: 14px; font-size: 13px; color: var(--muted); }
 .variant svg { color: var(--ink); }
+.svg-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.svg-copy p { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .svg-copy .btn { flex: 1 1 100%; justify-content: center; } }
 .try { display: flex; flex-wrap: wrap; gap: 8px; }
 .try .btn { flex: 1 1 auto; justify-content: center; }
 .code-tabs { display: flex; gap: 4px; margin-bottom: -8px; }
