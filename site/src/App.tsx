@@ -448,8 +448,8 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
           <kbd className="hide-sm">/</kbd>
         </div>
         <Segmented label="Variant" options={VARIANTS} value={s.variant} onChange={(v) => set("variant", v)} />
-        <button type="button" className="btn customize" aria-expanded={panel} aria-controls="controls" onClick={() => setPanel((p) => !p)}>
-          <SlidersIcon size={18} active={panel} /> Customize
+        <button type="button" className="btn customize" aria-expanded={panel} aria-controls="controls" aria-label={changed ? "Customize, settings changed" : "Customize"} onClick={() => setPanel((p) => !p)}>
+          <SlidersIcon size={18} active={panel} /> <span className="label">Customize</span>
           {changed && <i className="dot" aria-label="changed" />}
         </button>
       </div>

@@ -60,7 +60,7 @@ export function CategoryPage({ id }: { id: string }) {
           {names.map((n: IconName) => (
             <li key={n}>
               <a className="tile" href={iconPath(n)} aria-label={`${componentName(n)}, animated ${n.replace(/-/g, " ")} icon`}>
-                <IconiMotion name={n} />
+                <IconiMotion name={n} size={28} strokeWidth={1.75} />
                 <span>{n}</span>
               </a>
             </li>
