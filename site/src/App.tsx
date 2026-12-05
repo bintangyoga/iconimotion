@@ -384,6 +384,9 @@ function Detail({ name, s, onClose, onPick }: { name: IconName | null; s: Settin
           <button type="button" className="icon-btn close" onClick={onClose} aria-label="Close">
             <XIcon size={20} />
           </button>
+          <p className="esc-hint" aria-hidden="true">
+            Press <kbd>Esc</kbd> to close
+          </p>
           <IconDetail name={name} s={s} onPick={onPick} />
           <a className="link page-link" href={iconPath(name)}>
             Open the {name} page <ArrowRightIcon size={16} />
