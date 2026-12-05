@@ -1,4 +1,5 @@
-// Scaffolds a new icon: `npm run new-icon -- rocket [accent]`
+// Scaffolds a new icon: `npm run new-icon -- rocket [accent] [category]`
+// The category is also its import path (`iconimotion/<category>`).
 // Draw on a 24 × 24 grid, stroke only, keep strokes inside 3–21, and use
 // <path> elements only so every stroke can be drawn in.
 import { existsSync, writeFileSync } from "node:fs";
@@ -6,9 +7,9 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 
-const [name, accent = "pulse"] = process.argv.slice(2);
+const [name, accent = "pulse", category = "general"] = process.argv.slice(2);
 if (!name || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name)) {
-  console.error("Usage: npm run new-icon -- <kebab-case-name> [accent]");
+  console.error("Usage: npm run new-icon -- <kebab-case-name> [accent] [category]");
   process.exit(1);
 }
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -25,7 +26,7 @@ writeFileSync(
 
 export const ${pascal}Icon = /* @__PURE__ */ createIcon({
   name: "${name}",
-  category: "general",
+  category: "${category}",
   accent: "${accent}",
   nodes: [
     // One entry per stroke, in drawing order. Paste the \`d\` of each <path>.

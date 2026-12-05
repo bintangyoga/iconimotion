@@ -1,3 +1,6 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import * as React from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -360,5 +363,37 @@ describe("stylesheet", () => {
 
   it("keeps base styles at zero specificity so host classes win", () => {
     expect(iconimotionCss.startsWith(":where(.im){")).toBe(true);
+  });
+});
+
+describe("category entry points", () => {
+  const dir = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "categories");
+  const categories = readdirSync(dir)
+    .filter((f) => f.endsWith(".ts"))
+    .map((f) => f.slice(0, -3));
+  const camel = (s: string) => s.replace(/-(\w)/g, (_, c: string) => c.toUpperCase());
+
+  it("puts every icon in exactly one category, under its own category", async () => {
+    const seen = new Map<string, string>();
+    for (const cat of categories) {
+      const mod = (await import(`../src/categories/${cat}.ts`)) as Record<string, unknown>;
+      const map = mod[`${camel(cat)}Icons`] as Record<string, (typeof icons)[keyof typeof icons]>;
+      const names = mod[`${camel(cat)}IconNames`] as string[];
+      expect(Object.keys(map)).toEqual(names);
+      for (const name of names) {
+        expect(seen.has(name)).toBe(false);
+        seen.set(name, cat);
+        expect(map[name]).toBe(icons[name as keyof typeof icons]);
+        expect(map[name]?.category).toBe(cat);
+      }
+    }
+    expect(seen.size).toBe(iconNames.length);
+  });
+
+  it("keeps the category list in sync with the icons", () => {
+    const counts = JSON.parse(readFileSync(join(dir, "list.json"), "utf8")) as Record<string, number>;
+    expect(Object.keys(counts).sort()).toEqual([...categories].sort());
+    const fromIcons = new Set(iconNames.map((n) => icons[n].category));
+    expect([...fromIcons].sort()).toEqual([...categories].sort());
   });
 });

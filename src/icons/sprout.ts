@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const SproutIcon = /* @__PURE__ */ createIcon({
   name: "sprout",
-  category: "general",
+  category: "nature",
   accent: "wiggle",
   nodes: [
     { d: "M12 21L12 11" },

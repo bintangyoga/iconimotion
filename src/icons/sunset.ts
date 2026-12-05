@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const SunsetIcon = /* @__PURE__ */ createIcon({
   name: "sunset",
-  category: "theme",
+  category: "weather",
   accent: "nudge-down",
   nodes: [
     { d: "M7.5 17.5A4.5 4.5 0 0 1 16.5 17.5", shape: "solid" },

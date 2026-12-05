@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const AlignLeftIcon = /* @__PURE__ */ createIcon({
   name: "align-left",
-  category: "theme",
+  category: "text",
   accent: "redraw",
   nodes: [
     { d: "M4 6L20 6" },

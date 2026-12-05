@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const SparklesIcon = /* @__PURE__ */ createIcon({
   name: "sparkles",
-  category: "theme",
+  category: "design",
   accent: "pop",
   nodes: [
     { d: "M10 7.88C10.5 11.55 12.45 13.5 16.12 14C12.45 14.5 10.5 16.45 10 20.12C9.5 16.45 7.55 14.5 3.88 14C7.55 13.5 9.5 11.55 10 7.88Z", fillable: true, shape: "solid" },

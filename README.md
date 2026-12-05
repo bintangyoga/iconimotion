@@ -4,10 +4,10 @@
 
 Animated icons for React, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
-- 345 icons in 17 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
+- 410 icons in 22 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)
 - Colour, size, stroke width, line cap / join, fill, timing and easing are all configurable
-- Pure CSS and SVG animation, no animation runtime. About 31 kB gzipped for all 345 icons; one icon costs about 4.5 kB
+- Pure CSS and SVG animation, no animation runtime. About 38 kB gzipped for all 410 icons; one icon costs about 4.5 kB
 - Respects `prefers-reduced-motion`, works with server rendering, React 18 and 19
 
 ## Install
@@ -26,30 +26,50 @@ import { ArrowRightIcon, BellIcon } from "iconimotion";
 </button>;
 ```
 
+### Import per category
+
+Every category has its own entry point, so you can load just one group:
+
+```tsx
+import { BadmintonIcon, sportsIcons, sportsIconNames } from "iconimotion/sports";
+import { IconiMotionProvider } from "iconimotion/core";
+```
+
+- `iconimotion/<category>` exports that category's icons, plus a name map (`sportsIcons`) and a name list (`sportsIconNames`) for pickers and galleries.
+- `iconimotion/core` has the provider, `createIcon` and the styles, without any icons.
+- `iconimotion` still exports everything, so existing imports keep working.
+
+All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 8 kB gzipped from `iconimotion/sports`, about 35 kB from `iconimotion`).
+
 Icons inside a `button`, `a`, `label`, `summary`, `[role=button]` or any element with `data-im-group` play their accent when that parent is hovered or focused, so you get the motion without extra wiring.
 
 Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders any built-in icon. It includes the full set, so prefer named imports when bundle size matters.
 
 ## Icons
 
-| Category | Count | Examples |
+| Category (import path `iconimotion/<category>`) | Count | Examples |
 |---|---|---|
 | dashboard | 39 | bar-chart, line-chart, pie-chart, donut-chart, candlestick, gauge, kanban, table, database, kpi-card |
+| sports | 33 | football, basketball, tennis-ball, volleyball, badminton, golf, dumbbell, bicycle, trophy, medal, podium, gamepad |
+| general | 27 | heart, star, thumbs-up, crown, gem, rocket, wrench, flame, lightbulb |
 | finance | 26 | wallet, banknote, coins, credit-card, bank, piggy-bank, receipt, transfer, rupiah, bitcoin, invoice |
 | commerce | 26 | shopping-cart, package, package-check, truck, store, ticket, qr-code, barcode, warehouse |
 | actions | 26 | plus, edit, copy, trash, filter, share, settings, toggle-left |
-| theme | 24 | sun, moon, moon-star, contrast, palette, paintbrush, pipette, type, align-left, wand, sparkles |
-| sports | 33 | football, basketball, tennis-ball, volleyball, badminton, golf, dumbbell, bicycle, trophy, medal, podium, gamepad |
-| general | 30 | heart, star, thumbs-up, crown, gem, rocket, leaf, coffee, wrench, flame |
 | navigation | 19 | arrow-right, chevron-down, menu, external-link, log-in |
+| nature | 19 | tree, tree-pine, flower, leaf, sprout, mountain, cactus, mushroom, waves, paw-print, bird, fish |
+| food | 18 | apple, pizza, burger, coffee, cake, ice-cream, cookie, donut, soup, utensils, wine, chef-hat |
 | devices | 18 | monitor, smartphone, laptop, wifi, bluetooth, battery, printer, keyboard, cpu |
 | files | 18 | file, file-plus, folder-open, cloud-upload, cloud-download, save |
 | communication | 17 | mail, inbox, message-typing, phone-call, bell-ring, megaphone |
+| health | 16 | stethoscope, pill, syringe, heart-pulse, first-aid-kit, hospital, tooth, dna, virus, ambulance |
+| education | 16 | graduation-cap, book-open, notebook, school, microscope, flask, atom, chalkboard, certificate, ruler |
 | media | 16 | play, pause, video-off, mic-off, film, shuffle |
-| travel | 15 | plane, car, bus, train, map, compass, luggage, bed, mountain, fuel |
+| weather | 16 | sun, moon, sunrise, sunset, cloud, cloud-rain, cloud-snow, wind, thermometer, umbrella, rainbow |
+| travel | 14 | plane, car, bus, train, map, compass, luggage, bed, fuel |
 | status | 13 | check-circle, alert-triangle, loader, timer, hourglass, badge-check |
-| weather | 10 | cloud, cloud-rain, cloud-snow, wind, thermometer, umbrella, rainbow |
+| design | 10 | palette, paintbrush, pipette, crop, eraser, contrast, blend, wand, sparkles |
 | security | 9 | lock, key, fingerprint, shield-alert, scan-face, id-card |
+| text | 8 | bold, italic, underline, type, align-left, align-center |
 | people | 6 | user, users, user-check, user-x |
 
 `iconNames` lists them all and `Icon.category` tells you where each belongs.

@@ -340,6 +340,7 @@ icon("layers", "lift", P(poly((3, 12), (12, 16.5), (21, 12), r=1.2)), P(poly((3,
 
 
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_more.py')).read())
+exec(open(os.path.join(os.path.dirname(__file__), 'icons_round4.py')).read())
 
 
 def pascal(n):
@@ -350,10 +351,16 @@ def pascal(n):
 RECAT = {
     "bar-chart": "dashboard", "trending-up": "dashboard",
     "credit-card": "finance",
-    "sun": "theme", "moon": "theme",
     "headphones": "devices", "cloud": "weather",
     "globe": "travel", "map-pin": "travel",
     "lock": "security", "unlock": "security", "shield-check": "security",
+    # Round 4: categories became import paths (iconimotion/<category>), so the
+    # old catch-all "theme" was split and a few icons moved to where people look.
+    **{n: "text" for n in ("align-center", "align-justify", "align-left", "align-right", "bold", "italic", "underline", "type")},
+    **{n: "design" for n in ("blend", "contrast", "crop", "droplet", "eraser", "paintbrush", "palette", "pipette", "wand", "sparkles")},
+    **{n: "weather" for n in ("sun", "sun-dim", "moon", "moon-star", "sunrise", "sunset")},
+    "leaf": "nature", "sprout": "nature", "mountain": "nature",
+    "coffee": "food",
 }
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

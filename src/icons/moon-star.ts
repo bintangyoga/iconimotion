@@ -2,7 +2,7 @@ import { createIcon } from "../core/createIcon";
 
 export const MoonStarIcon = /* @__PURE__ */ createIcon({
   name: "moon-star",
-  category: "theme",
+  category: "weather",
   accent: "pop",
   nodes: [
     { d: "M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z", shape: "solid" },
