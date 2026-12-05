@@ -93,6 +93,13 @@ describe("copy SVG and saved settings", () => {
     expect(errors.map(String)).toEqual([]);
     expect(root.querySelector(".stage svg")?.getAttribute("stroke-width")).toBe("1");
     expect(root.textContent).toContain("stroke 1");
+    // The svg tab fills in with the saved stroke width.
+    const svgTab = Array.from(root.querySelectorAll<HTMLButtonElement>('[role="tab"]')).find((b) => b.textContent === "svg");
+    await act(async () => {
+      svgTab?.click();
+      await new Promise((r) => setTimeout(r, 20));
+    });
+    expect(root.querySelector(".code code")?.textContent).toContain('stroke-width="1"');
     act(() => app?.unmount());
     root.remove();
     localStorage.removeItem("iconimotion:settings");

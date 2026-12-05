@@ -305,8 +305,11 @@ function IconDetail({ name, s, onPick, headingLevel = 2 }: { name: IconName; s: 
   const look = { variant: s.variant, size: s.size, strokeWidth: s.strokeWidth, color: s.color };
   const lookKey = JSON.stringify(look);
   // SVG markup needs the DOM, so it is built after render, only while its tab is open.
+  // It renders through React, which can't flush inside an effect, so it waits a task.
   React.useEffect(() => {
-    if (tab === "svg") setSvg(iconSvg(name, look));
+    if (tab !== "svg") return;
+    const id = setTimeout(() => setSvg(iconSvg(name, JSON.parse(lookKey))), 0);
+    return () => clearTimeout(id);
   }, [tab, name, lookKey]);
   const code = tab === "component" ? jsxSnippet(name, s) : tab === "by name" ? byNameSnippet(name, s) : svg;
   const Heading = headingLevel === 1 ? "h1" : "h2";
