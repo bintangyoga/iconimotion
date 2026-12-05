@@ -6,6 +6,16 @@ import { headTags, metaFor, parseRoute } from "./seo";
 export { iconNames } from "iconimotion";
 export { CATEGORIES, FAQ, PROPS_TABLE, SITE_URL, VERSION, categoryOf, componentName } from "./data";
 export { icons } from "iconimotion";
+export {
+  ALTERNATIVES_INTRO,
+  ALTERNATIVES_PATH,
+  COMPARE_COLUMNS,
+  COMPARE_ROWS,
+  PICK_ICONIMOTION,
+  PICK_OTHER,
+  categoryCopy,
+  categoryPath,
+} from "./content";
 
 /** Matches the id iconimotion's injectStyles looks for, so the client does not add a second copy. */
 const STYLE_ID = "iconimotion-styles";

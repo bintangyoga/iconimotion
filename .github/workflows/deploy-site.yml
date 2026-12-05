@@ -51,3 +51,7 @@ jobs:
           # The action's default (3.90) can't read wrangler.jsonc or deploy an assets-only Worker.
           wranglerVersion: "4.171.0"
           command: deploy
+      - name: Ask search engines to recrawl (IndexNow)
+        if: steps.cf.outputs.ready == 'true'
+        continue-on-error: true
+        run: node site/scripts/indexnow.mjs

@@ -1,19 +1,35 @@
 import { type IconName, iconNames, icons } from "iconimotion";
-import { CATEGORIES, FAQ, NPM_URL, REPO_URL, SITE_URL, VERSION, componentName } from "./data";
+import { ALTERNATIVES_PATH, categoryCopy, categoryPath } from "./content";
+import { CATEGORIES, FAQ, NPM_URL, REPO_URL, SITE_URL, VERSION, categoryOf, componentName } from "./data";
 
-export type Route = { kind: "home" } | { kind: "icon"; name: IconName } | { kind: "404" };
+export type Route =
+  | { kind: "home" }
+  | { kind: "icon"; name: IconName }
+  | { kind: "category"; id: string }
+  | { kind: "alternatives" }
+  | { kind: "404" };
 
 export function parseRoute(path: string): Route {
   const p = path.replace(/\.html$/, "").replace(/\/+$/, "") || "/";
   if (p === "/" || p === "/index") return { kind: "home" };
   const m = /^\/icons\/([a-z0-9-]+)$/.exec(p);
   if (m && (iconNames as string[]).includes(m[1] ?? "")) return { kind: "icon", name: m[1] as IconName };
+  const c = /^\/categories\/([a-z0-9-]+)$/.exec(p);
+  if (c && CATEGORIES.some((x) => x.id !== "all" && x.id === c[1])) return { kind: "category", id: c[1] as string };
+  if (p === ALTERNATIVES_PATH) return { kind: "alternatives" };
   return { kind: "404" };
 }
 
 export const iconPath = (n: string) => `/icons/${n}`;
 
 const human = (n: string) => n.replace(/-/g, " ");
+const cap = (s: string) => `${s[0]?.toUpperCase() ?? ""}${s.slice(1)}`;
+
+const crumbs = (items: [string, string][]) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${SITE_URL}${path}` })),
+});
 
 export interface Meta {
   title: string;
@@ -36,7 +52,9 @@ const SOURCE_CODE = {
   runtimePlatform: "React 18, React 19",
   license: "https://opensource.org/licenses/MIT",
   version: VERSION,
-  keywords: "react icons, animated icons, svg icons, icon library, duotone icons, motion",
+  image: OG_IMAGE,
+  isAccessibleForFree: true,
+  keywords: "react icons, animated icons, animated svg icons, react icon library, svg icons, duotone icons, css animation, lucide alternative, heroicons alternative",
   author: { "@type": "Person", name: "bintangyoga", url: "https://github.com/bintangyoga" },
   sameAs: [REPO_URL, NPM_URL],
 };
@@ -46,27 +64,78 @@ export function metaFor(route: Route): Meta {
     const n = route.name;
     const Icon = icons[n];
     const comp = componentName(n);
+    const cat = categoryOf(n);
+    const copy = categoryCopy(cat);
     return {
-      title: `${human(n)[0]?.toUpperCase()}${human(n).slice(1)} animated icon for React (${comp}) · iconimotion`,
-      description: `${comp} is a free animated ${human(n)} icon for React from iconimotion. It draws in on mount and plays a ${Icon.accent} accent on hover, in outline, duotone and filled.`,
+      title: `${cap(human(n))} animated icon for React (${comp}) · iconimotion`,
+      description: `${comp} is a free animated ${human(n)} icon for React from iconimotion. It draws in on mount and plays a ${Icon.accent} accent on hover, in outline, duotone and filled. MIT licensed.`,
       path: iconPath(n),
       jsonLd: [
-        {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "iconimotion", item: `${SITE_URL}/` },
-            { "@type": "ListItem", position: 2, name: "Icons", item: `${SITE_URL}/#icons` },
-            { "@type": "ListItem", position: 3, name: comp, item: `${SITE_URL}${iconPath(n)}` },
-          ],
-        },
+        crumbs([
+          ["iconimotion", "/"],
+          [`${cap(copy.label)} icons`, categoryPath(cat)],
+          [comp, iconPath(n)],
+        ]),
         {
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: `${comp} animated icon`,
+          name: `${comp}: animated ${human(n)} icon for React`,
           url: `${SITE_URL}${iconPath(n)}`,
           about: { "@id": `${SITE_URL}/#software` },
           isPartOf: { "@id": `${SITE_URL}/#website` },
+          inLanguage: "en",
+        },
+      ],
+    };
+  }
+  if (route.kind === "category") {
+    const copy = categoryCopy(route.id);
+    const names = iconNames.filter((n) => categoryOf(n) === route.id);
+    const path = categoryPath(route.id);
+    return {
+      title: `${names.length} animated ${copy.label} icons for React · iconimotion`,
+      description: `Free animated ${copy.label} icons for React. ${copy.blurb} Outline, duotone and filled, pure CSS motion, MIT licensed. For ${copy.uses}.`,
+      path,
+      jsonLd: [
+        crumbs([
+          ["iconimotion", "/"],
+          [`${cap(copy.label)} icons`, path],
+        ]),
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: `Animated ${copy.label} icons for React`,
+          url: `${SITE_URL}${path}`,
+          about: { "@id": `${SITE_URL}/#software` },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          inLanguage: "en",
+          mainEntity: {
+            "@type": "ItemList",
+            numberOfItems: names.length,
+            itemListElement: names.map((n, i) => ({ "@type": "ListItem", position: i + 1, name: componentName(n), url: `${SITE_URL}${iconPath(n)}` })),
+          },
+        },
+      ],
+    };
+  }
+  if (route.kind === "alternatives") {
+    return {
+      title: "iconimotion vs Lucide, Heroicons and lucide-animated",
+      description: `How iconimotion compares with Lucide, Heroicons and lucide-animated: animation, runtime, install, styles and license. iconimotion has ${iconNames.length} animated React icons with no animation library.`,
+      path: ALTERNATIVES_PATH,
+      jsonLd: [
+        crumbs([
+          ["iconimotion", "/"],
+          ["Alternatives", ALTERNATIVES_PATH],
+        ]),
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          name: "iconimotion vs Lucide, Heroicons and lucide-animated",
+          url: `${SITE_URL}${ALTERNATIVES_PATH}`,
+          about: { "@id": `${SITE_URL}/#software` },
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          inLanguage: "en",
         },
       ],
     };
