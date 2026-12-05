@@ -38,6 +38,8 @@ import {
 import { ALTERNATIVES_PATH, categoryCopy, categoryPath } from "./content";
 import { AlternativesPage, CategoryPage } from "./pages";
 import { type Route, iconPath, metaFor, parseRoute } from "./seo";
+import { useSettings } from "./settings";
+import { iconSvg } from "./svg";
 
 /* ---------- small pieces ---------- */
 
@@ -64,12 +66,17 @@ function useCopy() {
   return { copied, copy };
 }
 
-function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) {
+function CopyButton({
+  text,
+  label = "Copy",
+  className = "copy",
+  iconSize = 16,
+}: { text: string | (() => string); label?: string; className?: string; iconSize?: number }) {
   const { copied, copy } = useCopy();
   const done = copied !== null;
   return (
-    <button type="button" className="copy" onClick={() => copy(text)} aria-label={done ? "Copied" : label}>
-      {done ? <CheckIcon size={16} trigger="mount" /> : <CopyIcon size={16} />}
+    <button type="button" className={className} onClick={() => copy(typeof text === "function" ? text() : text)} aria-label={done ? "Copied" : label}>
+      {done ? <CheckIcon size={iconSize} trigger="mount" /> : <CopyIcon size={iconSize} />}
       <span>{done ? "Copied" : label}</span>
     </button>
   );
@@ -261,7 +268,7 @@ function Controls({ s, set }: { s: Settings; set: <K extends keyof Settings>(k: 
         <span className="ctl-label">
           Stroke <b>{s.strokeWidth}</b>
         </span>
-        <input type="range" min={0.75} max={3} step={0.25} value={s.strokeWidth} onChange={(e) => set("strokeWidth", +e.target.value)} />
+        <input type="range" min={0.5} max={3} step={0.25} value={s.strokeWidth} onChange={(e) => set("strokeWidth", +e.target.value)} />
       </label>
       <div className="ctl">
         <span className="ctl-label">Plays on</span>
@@ -291,10 +298,17 @@ function Controls({ s, set }: { s: Settings; set: <K extends keyof Settings>(k: 
 function IconDetail({ name, s, onPick, headingLevel = 2 }: { name: IconName; s: Settings; onPick?: (n: IconName) => void; headingLevel?: 1 | 2 }) {
   const [replay, setReplay] = React.useState(0);
   const [on, setOn] = React.useState(false);
-  const [tab, setTab] = React.useState<"component" | "by name">("component");
+  const [tab, setTab] = React.useState<"component" | "by name" | "svg">("component");
+  const [svg, setSvg] = React.useState("");
   const Icon = icons[name];
   const related = iconNames.filter((n) => n !== name && categoryOf(n) === categoryOf(name)).slice(0, 10);
-  const code = tab === "component" ? jsxSnippet(name, s) : byNameSnippet(name, s);
+  const look = { variant: s.variant, size: s.size, strokeWidth: s.strokeWidth, color: s.color };
+  const lookKey = JSON.stringify(look);
+  // SVG markup needs the DOM, so it is built after render, only while its tab is open.
+  React.useEffect(() => {
+    if (tab === "svg") setSvg(iconSvg(name, look));
+  }, [tab, name, lookKey]);
+  const code = tab === "component" ? jsxSnippet(name, s) : tab === "by name" ? byNameSnippet(name, s) : svg;
   const Heading = headingLevel === 1 ? "h1" : "h2";
   return (
     <>
@@ -318,6 +332,12 @@ function IconDetail({ name, s, onPick, headingLevel = 2 }: { name: IconName; s: 
             </div>
           ))}
         </div>
+        <div className="svg-copy">
+          <CopyButton className="btn primary" iconSize={18} label="Copy SVG" text={() => iconSvg(name, look)} />
+          <p>
+            {s.size}px · stroke {s.strokeWidth} · {s.variant} · {s.color ?? "currentColor"}
+          </p>
+        </div>
         <div className="try">
           <button type="button" className="btn">
             <IconiMotion name={name} size={18} /> Hover me
@@ -331,13 +351,13 @@ function IconDetail({ name, s, onPick, headingLevel = 2 }: { name: IconName; s: 
         </div>
       </IconiMotionProvider>
       <div className="code-tabs" role="tablist" aria-label="Code style">
-        {(["component", "by name"] as const).map((t) => (
+        {(["component", "by name", "svg"] as const).map((t) => (
           <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)}>
             {t}
           </button>
         ))}
       </div>
-      <Code code={code} />
+      <Code code={code} lang={tab === "svg" ? "svg" : "tsx"} />
       {related.length > 0 && (
         <>
           <h3 className="sub">More in {categoryOf(name)}</h3>
@@ -400,13 +420,11 @@ function Detail({ name, s, onClose, onPick }: { name: IconName | null; s: Settin
 }
 
 function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n: IconName | null) => void }) {
-  const [s, setS] = React.useState<Settings>(DEFAULT_SETTINGS);
+  const { s, setS, set } = useSettings();
   const [query, setQuery] = React.useState("");
   const [category, setCategory] = React.useState("all");
   const [panel, setPanel] = React.useState(false);
   const search = React.useRef<HTMLInputElement>(null);
-  const set = React.useCallback(<K extends keyof Settings>(k: K, v: Settings[K]) => setS((p) => ({ ...p, [k]: v })), []);
-
   React.useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement | null;
@@ -526,7 +544,7 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
 }
 
 function IconPage({ name }: { name: IconName }) {
-  const [s, setS] = React.useState<Settings>(DEFAULT_SETTINGS);
+  const { s, set } = useSettings();
   const comp = componentName(name);
   const cat = categoryOf(name);
   return (
@@ -551,19 +569,31 @@ function IconPage({ name }: { name: IconName }) {
             </p>
             <div className="ctl">
               <span className="ctl-label">Variant</span>
-              <Segmented label="Variant" options={VARIANTS} value={s.variant} onChange={(v) => setS((p) => ({ ...p, variant: v }))} />
+              <Segmented label="Variant" options={VARIANTS} value={s.variant} onChange={(v) => set("variant", v)} />
             </div>
             <div className="ctl">
               <span className="ctl-label">Colour</span>
               <div className="swatches">
-                <button type="button" className="swatch auto" aria-pressed={s.color === null} onClick={() => setS((p) => ({ ...p, color: null }))} aria-label="Text colour">
+                <button type="button" className="swatch auto" aria-pressed={s.color === null} onClick={() => set("color", null)} aria-label="Text colour">
                   Aa
                 </button>
                 {SWATCHES.map((c) => (
-                  <button key={c} type="button" className="swatch" style={{ background: c }} aria-pressed={s.color === c} onClick={() => setS((p) => ({ ...p, color: c }))} aria-label={c} />
+                  <button key={c} type="button" className="swatch" style={{ background: c }} aria-pressed={s.color === c} onClick={() => set("color", c)} aria-label={c} />
                 ))}
               </div>
             </div>
+            <label className="ctl">
+              <span className="ctl-label">
+                Size <b>{s.size}px</b>
+              </span>
+              <input type="range" min={16} max={48} value={s.size} onChange={(e) => set("size", +e.target.value)} />
+            </label>
+            <label className="ctl">
+              <span className="ctl-label">
+                Stroke <b>{s.strokeWidth}</b>
+              </span>
+              <input type="range" min={0.5} max={3} step={0.25} value={s.strokeWidth} onChange={(e) => set("strokeWidth", +e.target.value)} />
+            </label>
             <dl className="facts">
               <div><dt>Component</dt><dd><code>{comp}</code></dd></div>
               <div><dt>Name</dt><dd><code>{name}</code></dd></div>
