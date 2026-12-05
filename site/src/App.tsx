@@ -35,6 +35,8 @@ import {
   componentName,
   jsxSnippet,
 } from "./data";
+import { ALTERNATIVES_PATH, categoryCopy, categoryPath } from "./content";
+import { AlternativesPage, CategoryPage } from "./pages";
 import { type Route, iconPath, metaFor, parseRoute } from "./seo";
 
 /* ---------- small pieces ---------- */
@@ -73,7 +75,7 @@ function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) 
   );
 }
 
-function Code({ code, lang = "tsx" }: { code: string; lang?: string }) {
+export function Code({ code, lang = "tsx" }: { code: string; lang?: string }) {
   return (
     <div className="code">
       <div className="code-bar">
@@ -128,7 +130,7 @@ function Header() {
   );
 }
 
-function Install() {
+export function Install() {
   const [pm, setPm] = React.useState<(typeof PACKAGE_MANAGERS)[number]["id"]>("npm");
   const cmd = PACKAGE_MANAGERS.find((p) => p.id === pm)?.cmd ?? "";
   return (
@@ -533,7 +535,7 @@ function IconPage({ name }: { name: IconName }) {
         <nav className="crumbs" aria-label="Breadcrumb">
           <a href="/">iconimotion</a>
           <span aria-hidden="true">/</span>
-          <a href="/#icons">Icons</a>
+          <a href={categoryPath(cat)}>{categoryCopy(cat).label} icons</a>
           <span aria-hidden="true">/</span>
           <span>{name}</span>
         </nav>
@@ -545,7 +547,7 @@ function IconPage({ name }: { name: IconName }) {
             <p className="lede small">
               {comp} is an animated {name.replace(/-/g, " ")} icon for React from iconimotion's {cat} set. Its strokes
               draw in on mount and it plays a {icons[name].accent} accent on hover or focus, in outline, duotone and
-              filled.
+              filled. Use it in {categoryCopy(cat).uses}.
             </p>
             <div className="ctl">
               <span className="ctl-label">Variant</span>
@@ -565,7 +567,7 @@ function IconPage({ name }: { name: IconName }) {
             <dl className="facts">
               <div><dt>Component</dt><dd><code>{comp}</code></dd></div>
               <div><dt>Name</dt><dd><code>{name}</code></dd></div>
-              <div><dt>Category</dt><dd>{cat}</dd></div>
+              <div><dt>Category</dt><dd><a href={categoryPath(cat)}>{cat}</a></dd></div>
               <div><dt>Accent</dt><dd>{icons[name].accent}</dd></div>
               <div><dt>Grid</dt><dd>24 × 24</dd></div>
               <div><dt>License</dt><dd>MIT</dd></div>
@@ -728,7 +730,15 @@ function Footer() {
           </a>
           <p>MIT licensed. Made by bintangyoga.</p>
         </div>
+        <nav aria-label="Categories" className="foot-cats">
+          {CATEGORIES.filter((c) => c.id !== "all").map((c) => (
+            <a key={c.id} href={categoryPath(c.id)}>
+              {categoryCopy(c.id).label} icons
+            </a>
+          ))}
+        </nav>
         <nav aria-label="Links">
+          <a href={ALTERNATIVES_PATH}>vs Lucide and Heroicons</a>
           <a href={REPO_URL}>GitHub</a>
           <a href={NPM_URL}>npm</a>
           <a href={`${REPO_URL}/releases`}>Releases</a>
@@ -794,6 +804,8 @@ export function App({ path }: { path: string }) {
           </>
         )}
         {route.kind === "icon" && <IconPage name={route.name} />}
+        {route.kind === "category" && <CategoryPage id={route.id} />}
+        {route.kind === "alternatives" && <AlternativesPage />}
         {route.kind === "404" && <NotFound />}
       </main>
       <Footer />
