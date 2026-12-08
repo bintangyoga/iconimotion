@@ -1,4 +1,5 @@
 import { type IconName, iconNames, icons } from "iconimotion";
+import { aliasesOf } from "./aliases";
 import { ALTERNATIVES_PATH, categoryCopy, categoryPath } from "./content";
 import { CATEGORIES, FAQ, NPM_URL, REPO_URL, SITE_URL, VERSION, categoryOf, componentName } from "./data";
 
@@ -41,6 +42,11 @@ export interface Meta {
 
 const OG_IMAGE = `${SITE_URL}/og.png`;
 
+const AUTHOR = { "@type": "Person", name: "bintangyoga", url: "https://github.com/bintangyoga" };
+
+/** Named in full on every page, since the WebSite node itself is only on the home page. */
+const WEBSITE_REF = { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "iconimotion", url: `${SITE_URL}/` };
+
 const SOURCE_CODE = {
   "@type": "SoftwareSourceCode",
   "@id": `${SITE_URL}/#software`,
@@ -55,7 +61,7 @@ const SOURCE_CODE = {
   image: OG_IMAGE,
   isAccessibleForFree: true,
   keywords: "react icons, animated icons, animated svg icons, react icon library, svg icons, duotone icons, css animation, lucide alternative, heroicons alternative",
-  author: { "@type": "Person", name: "bintangyoga", url: "https://github.com/bintangyoga" },
+  author: AUTHOR,
   sameAs: [REPO_URL, NPM_URL],
 };
 
@@ -66,9 +72,11 @@ export function metaFor(route: Route): Meta {
     const comp = componentName(n);
     const cat = categoryOf(n);
     const copy = categoryCopy(cat);
+    const aka = aliasesOf(n);
+    const svgUrl = `${SITE_URL}${iconPath(n)}.svg`;
     return {
       title: `${cap(human(n))} animated icon for React (${comp}) · iconimotion`,
-      description: `${comp} is a free animated ${human(n)} icon for React from iconimotion. It draws in on mount and plays a ${Icon.accent} accent on hover, in outline, duotone and filled. MIT licensed.`,
+      description: `${comp} is a free animated ${human(n)} icon for React${aka.length ? ` (${aka.slice(0, 3).join(", ")})` : ""}. It draws in on mount and plays a ${Icon.accent} accent on hover, in outline, duotone and filled. MIT licensed, with a free SVG download.`,
       path: iconPath(n),
       jsonLd: [
         crumbs([
@@ -82,8 +90,26 @@ export function metaFor(route: Route): Meta {
           name: `${comp}: animated ${human(n)} icon for React`,
           url: `${SITE_URL}${iconPath(n)}`,
           about: { "@id": `${SITE_URL}/#software` },
-          isPartOf: { "@id": `${SITE_URL}/#website` },
+          isPartOf: WEBSITE_REF,
           inLanguage: "en",
+          primaryImageOfPage: { "@id": `${svgUrl}#image` },
+          ...(aka.length ? { keywords: aka.join(", ") } : {}),
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "ImageObject",
+          "@id": `${svgUrl}#image`,
+          name: `${human(n)} icon (${comp})`,
+          description: `${cap(human(n))} icon from iconimotion, outline variant, 24 × 24 SVG.`,
+          contentUrl: svgUrl,
+          encodingFormat: "image/svg+xml",
+          width: 24,
+          height: 24,
+          license: "https://opensource.org/licenses/MIT",
+          acquireLicensePage: `${REPO_URL}/blob/main/LICENSE`,
+          creditText: "iconimotion",
+          copyrightNotice: "iconimotion, MIT License",
+          creator: AUTHOR,
         },
       ],
     };
@@ -107,7 +133,7 @@ export function metaFor(route: Route): Meta {
           name: `Animated ${copy.label} icons for React`,
           url: `${SITE_URL}${path}`,
           about: { "@id": `${SITE_URL}/#software` },
-          isPartOf: { "@id": `${SITE_URL}/#website` },
+          isPartOf: WEBSITE_REF,
           inLanguage: "en",
           mainEntity: {
             "@type": "ItemList",
@@ -134,7 +160,7 @@ export function metaFor(route: Route): Meta {
           name: "iconimotion vs Lucide, Heroicons and lucide-animated",
           url: `${SITE_URL}${ALTERNATIVES_PATH}`,
           about: { "@id": `${SITE_URL}/#software` },
-          isPartOf: { "@id": `${SITE_URL}/#website` },
+          isPartOf: WEBSITE_REF,
           inLanguage: "en",
         },
       ],

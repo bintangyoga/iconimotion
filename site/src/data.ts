@@ -136,6 +136,14 @@ export const FAQ: { q: string; a: string }[] = [
     a: "React 18 and React 19. React is a peer dependency, so iconimotion adds no copy of its own.",
   },
   {
+    q: "Can I download an icon as an SVG file?",
+    a: "Yes. Every icon has a static SVG at iconimotion.bintangyoga.dev/icons/<name>.svg, such as /icons/bell.svg, and a Copy SVG button on its page that uses the colour, size and stroke you picked. The static file has no motion, so it works in Figma, HTML and design tools.",
+  },
+  {
+    q: "Is there an animated alternative to Lucide or Heroicons?",
+    a: "iconimotion is one: its icons use a similar 24 × 24 stroke style, and each one animates with plain CSS, so you can use them next to Lucide or Heroicons. lucide-animated is another option; it animates Lucide icons with Motion and copies each icon into your project with the shadcn CLI.",
+  },
+  {
     q: "Can I add my own icons?",
     a: "Yes. createIcon takes a name, an accent and a list of SVG paths on a 24 × 24 grid, and returns a component with the same props, variants and motion as the built-in icons.",
   },

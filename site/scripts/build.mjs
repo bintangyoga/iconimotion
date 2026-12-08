@@ -3,6 +3,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { JSDOM } from "jsdom";
 import { build } from "vite";
 
 const site = fileURLToPath(new URL("..", import.meta.url));
@@ -14,7 +15,7 @@ await build({ configFile: config, logLevel: "warn" });
 await build({ configFile: config, logLevel: "warn", build: { ssr: "src/entry-server.tsx", outDir: ssrDir, emptyOutDir: true } });
 
 const ssr = await import(pathToFileURL(`${ssrDir}/entry-server.js`).href);
-const { render, iconNames, icons, CATEGORIES, SITE_URL, VERSION, categoryOf, componentName, categoryCopy, categoryPath, ALTERNATIVES_PATH, ALTERNATIVES_INTRO, COMPARE_COLUMNS, COMPARE_ROWS, PICK_ICONIMOTION, PICK_OTHER } = ssr;
+const { render, iconSvg, staticSvg, ALIASES, iconNames, icons, CATEGORIES, SITE_URL, VERSION, categoryOf, componentName, categoryCopy, categoryPath, ALTERNATIVES_PATH, ALTERNATIVES_INTRO, COMPARE_COLUMNS, COMPARE_ROWS, PICK_ICONIMOTION, PICK_OTHER } = ssr;
 const template = readFileSync(`${dist}/index.html`, "utf8");
 
 const page = (path) => {
@@ -26,6 +27,15 @@ writeFileSync(`${dist}/index.html`, page("/"));
 writeFileSync(`${dist}/404.html`, page("/404"));
 mkdirSync(`${dist}/icons`, { recursive: true });
 for (const n of iconNames) writeFileSync(`${dist}/icons/${n}.html`, page(`/icons/${n}`));
+
+// A plain, static SVG file per icon (outline, currentColor), the same markup as the
+// site's Copy SVG. Linked from each icon page and named in its ImageObject.
+const { document } = new JSDOM("").window;
+for (const n of iconNames) {
+  const host = document.createElement("div");
+  host.innerHTML = iconSvg(n, { entrance: "none" });
+  writeFileSync(`${dist}/icons/${n}.svg`, `${staticSvg(host.querySelector("svg"), n, "currentColor")}\n`);
+}
 const cats = CATEGORIES.filter((c) => c.id !== "all");
 mkdirSync(`${dist}/categories`, { recursive: true });
 for (const c of cats) writeFileSync(`${dist}${categoryPath(c.id)}.html`, page(categoryPath(c.id)));
@@ -39,8 +49,11 @@ try {
 const urls = ["/", ALTERNATIVES_PATH, ...cats.map((c) => categoryPath(c.id)), ...iconNames.map((n) => `/icons/${n}`)];
 writeFileSync(
   `${dist}/sitemap.xml`,
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
-    .map((u) => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${lastmod}</lastmod></url>`)
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls
+    .map((u) => {
+      const image = u.startsWith("/icons/") ? `<image:image><image:loc>${SITE_URL}${u}.svg</image:loc></image:image>` : "";
+      return `  <url><loc>${SITE_URL}${u}</loc><lastmod>${lastmod}</lastmod>${image}</url>`;
+    })
     .join("\n")}\n</urlset>\n`,
 );
 
@@ -54,6 +67,7 @@ const facts = [
   `Import paths: "iconimotion" (every icon), "iconimotion/<category>" (one category, e.g. "iconimotion/sports"), "iconimotion/core" (provider and helpers, no icons)`,
   "Works with server rendering and React Server Components (bundle is marked \"use client\")",
   "Respects prefers-reduced-motion by default",
+  `Static SVG of any icon: ${SITE_URL}/icons/<name>.svg (outline, currentColor), e.g. ${SITE_URL}/icons/bell.svg`,
   "Author: bintangyoga. License: MIT",
 ];
 const llms = `# iconimotion
@@ -116,14 +130,14 @@ More: ${SITE_URL}${ALTERNATIVES_PATH}
 
 ## All ${iconNames.length} icons
 
-Each line gives the icon name (for \`<IconiMotion name="..." />\`), the component to import, its accent, and its page.
+Each line gives the icon name (for \`<IconiMotion name="..." />\`), the component to import, its accent, other words people search for it with, and its page.
 
 ${cats
   .map(
     (c) =>
       `### ${c.id} (${c.count}): ${categoryCopy(c.id).label} icons, ${SITE_URL}${categoryPath(c.id)}\n\n${categoryCopy(c.id).blurb} For ${categoryCopy(c.id).uses}.\n\n${iconNames
         .filter((n) => categoryOf(n) === c.id)
-        .map((n) => `- ${n}: \`${componentName(n)}\`, accent ${icons[n].accent}, ${SITE_URL}/icons/${n}`)
+        .map((n) => `- ${n}: \`${componentName(n)}\` from "iconimotion/${c.id}", accent ${icons[n].accent}${ALIASES[n] ? `, also: ${ALIASES[n].join(", ")}` : ""}, ${SITE_URL}/icons/${n}`)
         .join("\n")}`,
   )
   .join("\n\n")}

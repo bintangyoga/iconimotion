@@ -1,0 +1,4 @@
+# Old paths that moved. Cloudflare serves these as permanent redirects.
+# v2.1.0 split the "theme" category into "text" and "design".
+/categories/theme /categories/text 301
+/categories/theme.html /categories/text 301
