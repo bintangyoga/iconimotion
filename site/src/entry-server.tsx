@@ -3,6 +3,9 @@ import { renderToStaticMarkup, renderToString } from "react-dom/server";
 import { App } from "./App";
 import { headTags, metaFor, parseRoute } from "./seo";
 
+export { ALIASES } from "./aliases";
+export { staticSvg } from "./svg";
+
 export { iconNames } from "iconimotion";
 export { CATEGORIES, FAQ, PROPS_TABLE, SITE_URL, VERSION, categoryOf, componentName } from "./data";
 export { icons } from "iconimotion";

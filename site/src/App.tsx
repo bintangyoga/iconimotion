@@ -3,6 +3,7 @@ import {
   ArrowRightIcon,
   CheckIcon,
   CopyIcon,
+  DownloadIcon,
   IconiMotion,
   IconiMotionProvider,
   type IconName,
@@ -35,6 +36,7 @@ import {
   componentName,
   jsxSnippet,
 } from "./data";
+import { aliasesOf } from "./aliases";
 import { ALTERNATIVES_PATH, categoryCopy, categoryPath } from "./content";
 import { AlternativesPage, CategoryPage } from "./pages";
 import { type Route, iconPath, metaFor, parseRoute } from "./seo";
@@ -440,9 +442,12 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const q = query.trim().toLowerCase().replace(/\s+/g, "-");
+  const words = query.trim().toLowerCase().replace(/\s+/g, " ");
+  const q = words.replace(/ /g, "-");
   const shown = iconNames.filter(
-    (n) => (category === "all" || categoryOf(n) === category) && (!q || n.includes(q) || categoryOf(n).includes(q)),
+    (n) =>
+      (category === "all" || categoryOf(n) === category) &&
+      (!q || n.includes(q) || categoryOf(n).includes(q) || aliasesOf(n).some((a) => a.includes(words))),
   );
   const changed = JSON.stringify(s) !== JSON.stringify(DEFAULT_SETTINGS);
 
@@ -570,6 +575,7 @@ function IconPage({ name }: { name: IconName }) {
               draw in on mount and it plays a {icons[name].accent} accent on hover or focus, in outline, duotone and
               filled. Use it in {categoryCopy(cat).uses}.
             </p>
+            {aliasesOf(name).length > 0 && <p className="aka">Also searched as {aliasesOf(name).join(", ")}.</p>}
             <div className="ctl">
               <span className="ctl-label">Variant</span>
               <Segmented label="Variant" options={VARIANTS} value={s.variant} onChange={(v) => set("variant", v)} />
@@ -606,9 +612,14 @@ function IconPage({ name }: { name: IconName }) {
               <div><dt>License</dt><dd>MIT</dd></div>
             </dl>
             <Install />
-            <a className="btn" href="/#icons">
-              <ArrowLeftIcon size={18} /> All {iconNames.length} icons
-            </a>
+            <p className="side-links">
+              <a className="btn" href={`${iconPath(name)}.svg`} download={`${name}.svg`}>
+                <DownloadIcon size={18} /> {name}.svg
+              </a>
+              <a className="btn" href="/#icons">
+                <ArrowLeftIcon size={18} /> All {iconNames.length} icons
+              </a>
+            </p>
           </aside>
         </div>
       </div>

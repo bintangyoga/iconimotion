@@ -1,5 +1,5 @@
 import { act } from "react";
-import { hydrateRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { App } from "../site/src/App";
 import { headTags, metaFor, parseRoute } from "../site/src/seo";
@@ -42,6 +42,35 @@ describe("showcase site", () => {
       for (const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) expect(() => JSON.parse(m[1] ?? "")).not.toThrow();
     }
     for (const m of head.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) expect(() => JSON.parse(m[1] ?? "")).not.toThrow();
+  });
+
+  test("icon pages name their SVG file, its license and search aliases", () => {
+    const blocks = metaFor(parseRoute("/icons/bell")).jsonLd as Record<string, unknown>[];
+    const image = blocks.find((b) => b["@type"] === "ImageObject");
+    expect(image).toMatchObject({
+      contentUrl: "https://iconimotion.bintangyoga.dev/icons/bell.svg",
+      license: "https://opensource.org/licenses/MIT",
+    });
+    expect(metaFor(parseRoute("/icons/bell")).description).toContain("notification");
+  });
+
+  test("search finds icons by other words", async () => {
+    const root = document.createElement("div");
+    document.body.appendChild(root);
+    const app = createRoot(root);
+    await act(async () => app.render(<App path="/" />));
+    const input = root.querySelector<HTMLInputElement>("#icon-search");
+    if (!input) throw new Error("no search box");
+    await act(async () => {
+      const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value")?.set;
+      set?.call(input, "notification");
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    const names = Array.from(root.querySelectorAll("#icons .tile span"), (el) => el.textContent);
+    expect(names.length).toBeLessThan(20);
+    expect(names).toContain("bell");
+    act(() => app.unmount());
+    root.remove();
   });
 });
 

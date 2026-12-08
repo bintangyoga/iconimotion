@@ -281,6 +281,8 @@ details p { margin: 0 0 18px; color: var(--muted); max-width: 68ch; }
 .facts dt { font-size: 12px; color: var(--muted); }
 .facts dd { margin: 2px 0 0; font-size: 15px; overflow-wrap: anywhere; }
 .icon-page-side > .btn { justify-self: start; }
+.side-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.aka { margin: -8px 0 0; font-size: 14px; color: var(--muted); }
 .notfound > div { display: grid; justify-items: start; gap: 16px; padding-block: 8vh; }
 .notfound h1 { font-size: clamp(36px, 5vw, 56px); }
 .tile { text-decoration: none; color: inherit; }
