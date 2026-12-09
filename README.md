@@ -4,10 +4,10 @@
 
 iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
-- 410 icons in 22 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
+- 470 icons in 27 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)
 - Colour, size, stroke width, line cap / join, fill, timing and easing are all configurable
-- Pure CSS and SVG animation, no animation runtime. About 38 kB gzipped for all 410 icons; one icon costs about 4.5 kB
+- Pure CSS and SVG animation, no animation runtime. About 45 kB gzipped for all 470 icons; one icon costs about 4.5 kB
 - Respects `prefers-reduced-motion`, works with server rendering, React 18 and 19
 
 ## Install
@@ -39,7 +39,7 @@ import { IconiMotionProvider } from "iconimotion/core";
 - `iconimotion/core` has the provider, `createIcon` and the styles, without any icons.
 - `iconimotion` still exports everything, so existing imports keep working.
 
-All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 8 kB gzipped from `iconimotion/sports`, about 35 kB from `iconimotion`).
+All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 8 kB gzipped from `iconimotion/sports`, about 42 kB from `iconimotion`).
 
 Icons inside a `button`, `a`, `label`, `summary`, `[role=button]` or any element with `data-im-group` play their accent when that parent is hovered or focused, so you get the motion without extra wiring.
 
@@ -67,6 +67,11 @@ Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders
 | weather | 16 | sun, moon, sunrise, sunset, cloud, cloud-rain, cloud-snow, wind, thermometer, umbrella, rainbow |
 | travel | 14 | plane, car, bus, train, map, compass, luggage, bed, fuel |
 | status | 13 | check-circle, alert-triangle, loader, timer, hourglass, badge-check |
+| music | 12 | guitar, piano, drum, trumpet, mic-vocal, vinyl, cassette, metronome, audio-waveform, radio, music-note, playlist |
+| developer | 12 | git-branch, git-commit, git-merge, git-pull-request, git-fork, braces, variable, regex, function-square, binary, workflow, cloud-code |
+| household | 12 | sofa, lamp, fan, bathtub, shower, washing-machine, fridge, oven, faucet, door, window, potted-plant |
+| construction | 12 | screwdriver, saw, drill, tape-measure, paint-roller, spirit-level, nut, toolbox, hard-hat, brick-wall, shovel, traffic-cone |
+| baby | 12 | baby-bottle, pacifier, stroller, crib, rattle, baby, onesie, teddy-bear, toy-blocks, footprints, bib, rubber-duck |
 | design | 10 | palette, paintbrush, pipette, crop, eraser, contrast, blend, wand, sparkles |
 | security | 9 | lock, key, fingerprint, shield-alert, scan-face, id-card |
 | text | 8 | bold, italic, underline, type, align-left, align-center |

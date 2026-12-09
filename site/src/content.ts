@@ -34,6 +34,11 @@ const COPY: Record<string, CategoryCopy> = {
   health: { label: "health and medical", blurb: "Stethoscopes, pills, syringes, first aid, hospitals, teeth and DNA.", uses: "health apps, clinics and fitness tracking" },
   education: { label: "education and school", blurb: "Graduation caps, books, notebooks, labs, atoms, rulers and chalkboards.", uses: "learning platforms, school apps and course pages" },
   nature: { label: "nature and outdoors", blurb: "Trees, flowers, leaves, mountains, waves, animals and bugs.", uses: "sustainability pages, gardening and outdoor apps" },
+  music: { label: "music and instrument", blurb: "Guitars, pianos, drums, trumpets, microphones, vinyl, cassettes, waveforms and playlists.", uses: "music players, streaming apps, music lessons and event pages" },
+  developer: { label: "developer and git", blurb: "Branches, commits, merges, pull requests, forks, braces, regex, functions and workflows.", uses: "developer tools, docs, CI dashboards and code review apps" },
+  household: { label: "home and household", blurb: "Sofas, lamps, fans, bathtubs, showers, washing machines, fridges, ovens, doors and windows.", uses: "smart home apps, property listings, home services and furniture stores" },
+  construction: { label: "tools and construction", blurb: "Screwdrivers, saws, drills, tape measures, paint rollers, levels, toolboxes, hard hats and traffic cones.", uses: "repair and renovation apps, contractor tools and under-construction pages" },
+  baby: { label: "baby and parenting", blurb: "Baby bottles, pacifiers, strollers, cribs, rattles, onesies, teddy bears, toy blocks and footprints.", uses: "pregnancy and parenting apps, baby stores and childcare services" },
 };
 
 export function categoryCopy(id: string): CategoryCopy {
