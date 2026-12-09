@@ -1,6 +1,6 @@
 {
   "name": "iconimotion",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Animated SVG icon library for React: outline, duotone and filled icons that draw in and play a hover accent with pure CSS, no animation runtime. Themeable with props, a provider or CSS variables.",
   "license": "MIT",
   "type": "module",
@@ -39,6 +39,16 @@
         "default": "./dist/actions.cjs"
       }
     },
+    "./baby": {
+      "import": {
+        "types": "./dist/baby.d.ts",
+        "default": "./dist/baby.js"
+      },
+      "require": {
+        "types": "./dist/baby.d.cts",
+        "default": "./dist/baby.cjs"
+      }
+    },
     "./commerce": {
       "import": {
         "types": "./dist/commerce.d.ts",
@@ -59,6 +69,16 @@
         "default": "./dist/communication.cjs"
       }
     },
+    "./construction": {
+      "import": {
+        "types": "./dist/construction.d.ts",
+        "default": "./dist/construction.js"
+      },
+      "require": {
+        "types": "./dist/construction.d.cts",
+        "default": "./dist/construction.cjs"
+      }
+    },
     "./dashboard": {
       "import": {
         "types": "./dist/dashboard.d.ts",
@@ -77,6 +97,16 @@
       "require": {
         "types": "./dist/design.d.cts",
         "default": "./dist/design.cjs"
+      }
+    },
+    "./developer": {
+      "import": {
+        "types": "./dist/developer.d.ts",
+        "default": "./dist/developer.js"
+      },
+      "require": {
+        "types": "./dist/developer.d.cts",
+        "default": "./dist/developer.cjs"
       }
     },
     "./devices": {
@@ -149,6 +179,16 @@
         "default": "./dist/health.cjs"
       }
     },
+    "./household": {
+      "import": {
+        "types": "./dist/household.d.ts",
+        "default": "./dist/household.js"
+      },
+      "require": {
+        "types": "./dist/household.d.cts",
+        "default": "./dist/household.cjs"
+      }
+    },
     "./media": {
       "import": {
         "types": "./dist/media.d.ts",
@@ -157,6 +197,16 @@
       "require": {
         "types": "./dist/media.d.cts",
         "default": "./dist/media.cjs"
+      }
+    },
+    "./music": {
+      "import": {
+        "types": "./dist/music.d.ts",
+        "default": "./dist/music.js"
+      },
+      "require": {
+        "types": "./dist/music.d.cts",
+        "default": "./dist/music.cjs"
       }
     },
     "./nature": {
@@ -329,17 +379,26 @@
       "actions": [
         "./dist/actions.d.ts"
       ],
+      "baby": [
+        "./dist/baby.d.ts"
+      ],
       "commerce": [
         "./dist/commerce.d.ts"
       ],
       "communication": [
         "./dist/communication.d.ts"
       ],
+      "construction": [
+        "./dist/construction.d.ts"
+      ],
       "dashboard": [
         "./dist/dashboard.d.ts"
       ],
       "design": [
         "./dist/design.d.ts"
+      ],
+      "developer": [
+        "./dist/developer.d.ts"
       ],
       "devices": [
         "./dist/devices.d.ts"
@@ -362,8 +421,14 @@
       "health": [
         "./dist/health.d.ts"
       ],
+      "household": [
+        "./dist/household.d.ts"
+      ],
       "media": [
         "./dist/media.d.ts"
+      ],
+      "music": [
+        "./dist/music.d.ts"
       ],
       "nature": [
         "./dist/nature.d.ts"

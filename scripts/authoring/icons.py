@@ -341,6 +341,7 @@ icon("layers", "lift", P(poly((3, 12), (12, 16.5), (21, 12), r=1.2)), P(poly((3,
 
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_more.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_round4.py')).read())
+exec(open(os.path.join(os.path.dirname(__file__), 'icons_round5.py')).read())
 
 
 def pascal(n):

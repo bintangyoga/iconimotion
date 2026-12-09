@@ -23,7 +23,10 @@ import { ArrowUpDownIcon } from "./arrow-up-down";
 import { ArrowUpRightIcon } from "./arrow-up-right";
 import { AtSignIcon } from "./at-sign";
 import { AtomIcon } from "./atom";
+import { AudioWaveformIcon } from "./audio-waveform";
 import { AwardIcon } from "./award";
+import { BabyIcon } from "./baby";
+import { BabyBottleIcon } from "./baby-bottle";
 import { BackpackIcon } from "./backpack";
 import { BadgeCheckIcon } from "./badge-check";
 import { BadgePercentIcon } from "./badge-percent";
@@ -37,13 +40,16 @@ import { BarChartHorizontalIcon } from "./bar-chart-horizontal";
 import { BarcodeIcon } from "./barcode";
 import { BaseballIcon } from "./baseball";
 import { BasketballIcon } from "./basketball";
+import { BathtubIcon } from "./bathtub";
 import { BatteryIcon } from "./battery";
 import { BatteryLowIcon } from "./battery-low";
 import { BedIcon } from "./bed";
 import { BellIcon } from "./bell";
 import { BellOffIcon } from "./bell-off";
 import { BellRingIcon } from "./bell-ring";
+import { BibIcon } from "./bib";
 import { BicycleIcon } from "./bicycle";
+import { BinaryIcon } from "./binary";
 import { BirdIcon } from "./bird";
 import { BitcoinIcon } from "./bitcoin";
 import { BlendIcon } from "./blend";
@@ -54,7 +60,9 @@ import { BookOpenIcon } from "./book-open";
 import { BookmarkIcon } from "./bookmark";
 import { BowlingIcon } from "./bowling";
 import { BoxingIcon } from "./boxing";
+import { BracesIcon } from "./braces";
 import { BreadIcon } from "./bread";
+import { BrickWallIcon } from "./brick-wall";
 import { BugIcon } from "./bug";
 import { BurgerIcon } from "./burger";
 import { BusIcon } from "./bus";
@@ -68,6 +76,7 @@ import { CarIcon } from "./car";
 import { CarrotIcon } from "./carrot";
 import { CartCheckIcon } from "./cart-check";
 import { CartPlusIcon } from "./cart-plus";
+import { CassetteIcon } from "./cassette";
 import { CertificateIcon } from "./certificate";
 import { ChalkboardIcon } from "./chalkboard";
 import { ChartColumnIcon } from "./chart-column";
@@ -92,6 +101,7 @@ import { ClipboardListIcon } from "./clipboard-list";
 import { ClipboardPlusIcon } from "./clipboard-plus";
 import { ClockIcon } from "./clock";
 import { CloudIcon } from "./cloud";
+import { CloudCodeIcon } from "./cloud-code";
 import { CloudDownloadIcon } from "./cloud-download";
 import { CloudLightningIcon } from "./cloud-lightning";
 import { CloudRainIcon } from "./cloud-rain";
@@ -110,6 +120,7 @@ import { CookieIcon } from "./cookie";
 import { CopyIcon } from "./copy";
 import { CpuIcon } from "./cpu";
 import { CreditCardIcon } from "./credit-card";
+import { CribIcon } from "./crib";
 import { CricketIcon } from "./cricket";
 import { CropIcon } from "./crop";
 import { CrownIcon } from "./crown";
@@ -120,8 +131,11 @@ import { DnaIcon } from "./dna";
 import { DollarSignIcon } from "./dollar-sign";
 import { DonutIcon } from "./donut";
 import { DonutChartIcon } from "./donut-chart";
+import { DoorIcon } from "./door";
 import { DownloadIcon } from "./download";
+import { DrillIcon } from "./drill";
 import { DropletIcon } from "./droplet";
+import { DrumIcon } from "./drum";
 import { DumbbellIcon } from "./dumbbell";
 import { EditIcon } from "./edit";
 import { EggIcon } from "./egg";
@@ -132,6 +146,8 @@ import { ExternalLinkIcon } from "./external-link";
 import { EyeIcon } from "./eye";
 import { EyeOffIcon } from "./eye-off";
 import { FaceMaskIcon } from "./face-mask";
+import { FanIcon } from "./fan";
+import { FaucetIcon } from "./faucet";
 import { FeatherIcon } from "./feather";
 import { FileIcon } from "./file";
 import { FileChartIcon } from "./file-chart";
@@ -155,19 +171,29 @@ import { FolderIcon } from "./folder";
 import { FolderOpenIcon } from "./folder-open";
 import { FolderPlusIcon } from "./folder-plus";
 import { FootballIcon } from "./football";
+import { FootprintsIcon } from "./footprints";
 import { ForwardIcon } from "./forward";
+import { FridgeIcon } from "./fridge";
 import { FuelIcon } from "./fuel";
+import { FunctionSquareIcon } from "./function-square";
 import { GamepadIcon } from "./gamepad";
 import { GaugeIcon } from "./gauge";
 import { GemIcon } from "./gem";
 import { GiftIcon } from "./gift";
+import { GitBranchIcon } from "./git-branch";
+import { GitCommitIcon } from "./git-commit";
+import { GitForkIcon } from "./git-fork";
+import { GitMergeIcon } from "./git-merge";
+import { GitPullRequestIcon } from "./git-pull-request";
 import { GlobeIcon } from "./globe";
 import { GoalIcon } from "./goal";
 import { GolfIcon } from "./golf";
 import { GraduationCapIcon } from "./graduation-cap";
 import { GridIcon } from "./grid";
+import { GuitarIcon } from "./guitar";
 import { HammerIcon } from "./hammer";
 import { HardDriveIcon } from "./hard-drive";
+import { HardHatIcon } from "./hard-hat";
 import { HashIcon } from "./hash";
 import { HeadphonesIcon } from "./headphones";
 import { HeartIcon } from "./heart";
@@ -191,6 +217,7 @@ import { KettlebellIcon } from "./kettlebell";
 import { KeyIcon } from "./key";
 import { KeyboardIcon } from "./keyboard";
 import { KpiCardIcon } from "./kpi-card";
+import { LampIcon } from "./lamp";
 import { LaptopIcon } from "./laptop";
 import { LayersIcon } from "./layers";
 import { LayoutColumnsIcon } from "./layout-columns";
@@ -225,8 +252,10 @@ import { MessageCircleIcon } from "./message-circle";
 import { MessagePlusIcon } from "./message-plus";
 import { MessageSquareIcon } from "./message-square";
 import { MessageTypingIcon } from "./message-typing";
+import { MetronomeIcon } from "./metronome";
 import { MicIcon } from "./mic";
 import { MicOffIcon } from "./mic-off";
+import { MicVocalIcon } from "./mic-vocal";
 import { MicroscopeIcon } from "./microscope";
 import { MinimizeIcon } from "./minimize";
 import { MinusIcon } from "./minus";
@@ -239,13 +268,19 @@ import { MountainIcon } from "./mountain";
 import { MouseIcon } from "./mouse";
 import { MushroomIcon } from "./mushroom";
 import { MusicIcon } from "./music";
+import { MusicNoteIcon } from "./music-note";
 import { NavigationIcon } from "./navigation";
 import { NotebookIcon } from "./notebook";
+import { NutIcon } from "./nut";
+import { OnesieIcon } from "./onesie";
+import { OvenIcon } from "./oven";
+import { PacifierIcon } from "./pacifier";
 import { PackageIcon } from "./package";
 import { PackageCheckIcon } from "./package-check";
 import { PackagePlusIcon } from "./package-plus";
 import { PackageReturnIcon } from "./package-return";
 import { PackageXIcon } from "./package-x";
+import { PaintRollerIcon } from "./paint-roller";
 import { PaintbrushIcon } from "./paintbrush";
 import { PaletteIcon } from "./palette";
 import { PalmTreeIcon } from "./palm-tree";
@@ -259,6 +294,7 @@ import { PenNibIcon } from "./pen-nib";
 import { PercentIcon } from "./percent";
 import { PhoneIcon } from "./phone";
 import { PhoneCallIcon } from "./phone-call";
+import { PianoIcon } from "./piano";
 import { PieChartIcon } from "./pie-chart";
 import { PiggyBankIcon } from "./piggy-bank";
 import { PillIcon } from "./pill";
@@ -268,10 +304,12 @@ import { PipetteIcon } from "./pipette";
 import { PizzaIcon } from "./pizza";
 import { PlaneIcon } from "./plane";
 import { PlayIcon } from "./play";
+import { PlaylistIcon } from "./playlist";
 import { PlugIcon } from "./plug";
 import { PlusIcon } from "./plus";
 import { PlusCircleIcon } from "./plus-circle";
 import { PodiumIcon } from "./podium";
+import { PottedPlantIcon } from "./potted-plant";
 import { PoundIcon } from "./pound";
 import { PowerIcon } from "./power";
 import { PresentationIcon } from "./presentation";
@@ -279,24 +317,30 @@ import { PrinterIcon } from "./printer";
 import { QrCodeIcon } from "./qr-code";
 import { QuoteIcon } from "./quote";
 import { RaceFlagIcon } from "./race-flag";
+import { RadioIcon } from "./radio";
 import { RainbowIcon } from "./rainbow";
+import { RattleIcon } from "./rattle";
 import { ReceiptIcon } from "./receipt";
 import { RedoIcon } from "./redo";
 import { RefreshIcon } from "./refresh";
+import { RegexIcon } from "./regex";
 import { RepeatIcon } from "./repeat";
 import { ReplyIcon } from "./reply";
 import { RocketIcon } from "./rocket";
 import { RouteIcon } from "./route";
+import { RubberDuckIcon } from "./rubber-duck";
 import { RugbyIcon } from "./rugby";
 import { RulerIcon } from "./ruler";
 import { RupiahIcon } from "./rupiah";
 import { SaveIcon } from "./save";
+import { SawIcon } from "./saw";
 import { ScaleIcon } from "./scale";
 import { ScanIcon } from "./scan";
 import { ScanFaceIcon } from "./scan-face";
 import { ScatterChartIcon } from "./scatter-chart";
 import { SchoolIcon } from "./school";
 import { ScissorsIcon } from "./scissors";
+import { ScrewdriverIcon } from "./screwdriver";
 import { SearchIcon } from "./search";
 import { SendIcon } from "./send";
 import { ServerIcon } from "./server";
@@ -310,6 +354,8 @@ import { ShipIcon } from "./ship";
 import { ShoppingBagIcon } from "./shopping-bag";
 import { ShoppingBasketIcon } from "./shopping-basket";
 import { ShoppingCartIcon } from "./shopping-cart";
+import { ShovelIcon } from "./shovel";
+import { ShowerIcon } from "./shower";
 import { ShuffleIcon } from "./shuffle";
 import { SidebarIcon } from "./sidebar";
 import { SigmaIcon } from "./sigma";
@@ -323,18 +369,21 @@ import { SnailIcon } from "./snail";
 import { SneakerIcon } from "./sneaker";
 import { SnowflakeIcon } from "./snowflake";
 import { SodaIcon } from "./soda";
+import { SofaIcon } from "./sofa";
 import { SortAscIcon } from "./sort-asc";
 import { SortDescIcon } from "./sort-desc";
 import { SoupIcon } from "./soup";
 import { SparkleIcon } from "./sparkle";
 import { SparklesIcon } from "./sparkles";
 import { SpeakerIcon } from "./speaker";
+import { SpiritLevelIcon } from "./spirit-level";
 import { SproutIcon } from "./sprout";
 import { StadiumIcon } from "./stadium";
 import { StarIcon } from "./star";
 import { StethoscopeIcon } from "./stethoscope";
 import { StopIcon } from "./stop";
 import { StoreIcon } from "./store";
+import { StrollerIcon } from "./stroller";
 import { SunIcon } from "./sun";
 import { SunDimIcon } from "./sun-dim";
 import { SunriseIcon } from "./sunrise";
@@ -345,7 +394,9 @@ import { TableIcon } from "./table";
 import { TableTennisIcon } from "./table-tennis";
 import { TabletIcon } from "./tablet";
 import { TagIcon } from "./tag";
+import { TapeMeasureIcon } from "./tape-measure";
 import { TargetIcon } from "./target";
+import { TeddyBearIcon } from "./teddy-bear";
 import { TelescopeIcon } from "./telescope";
 import { TennisBallIcon } from "./tennis-ball";
 import { TennisRacketIcon } from "./tennis-racket";
@@ -360,7 +411,10 @@ import { TicketPercentIcon } from "./ticket-percent";
 import { TimerIcon } from "./timer";
 import { ToggleLeftIcon } from "./toggle-left";
 import { ToggleRightIcon } from "./toggle-right";
+import { ToolboxIcon } from "./toolbox";
 import { ToothIcon } from "./tooth";
+import { ToyBlocksIcon } from "./toy-blocks";
+import { TrafficConeIcon } from "./traffic-cone";
 import { TrainIcon } from "./train";
 import { TransferIcon } from "./transfer";
 import { TrashIcon } from "./trash";
@@ -370,6 +424,7 @@ import { TrendingDownIcon } from "./trending-down";
 import { TrendingUpIcon } from "./trending-up";
 import { TrophyIcon } from "./trophy";
 import { TruckIcon } from "./truck";
+import { TrumpetIcon } from "./trumpet";
 import { TulipIcon } from "./tulip";
 import { TvIcon } from "./tv";
 import { TypeIcon } from "./type";
@@ -385,9 +440,11 @@ import { UserPlusIcon } from "./user-plus";
 import { UserXIcon } from "./user-x";
 import { UsersIcon } from "./users";
 import { UtensilsIcon } from "./utensils";
+import { VariableIcon } from "./variable";
 import { VaultIcon } from "./vault";
 import { VideoIcon } from "./video";
 import { VideoOffIcon } from "./video-off";
+import { VinylIcon } from "./vinyl";
 import { VirusIcon } from "./virus";
 import { VolleyballIcon } from "./volleyball";
 import { VolumeIcon } from "./volume";
@@ -395,13 +452,16 @@ import { VolumeXIcon } from "./volume-x";
 import { WalletIcon } from "./wallet";
 import { WandIcon } from "./wand";
 import { WarehouseIcon } from "./warehouse";
+import { WashingMachineIcon } from "./washing-machine";
 import { WatchIcon } from "./watch";
 import { WavesIcon } from "./waves";
 import { WhistleIcon } from "./whistle";
 import { WidgetIcon } from "./widget";
 import { WifiIcon } from "./wifi";
 import { WindIcon } from "./wind";
+import { WindowIcon } from "./window";
 import { WineIcon } from "./wine";
+import { WorkflowIcon } from "./workflow";
 import { WrenchIcon } from "./wrench";
 import { XIcon } from "./x";
 import { XCircleIcon } from "./x-circle";
@@ -435,7 +495,10 @@ export {
   ArrowUpRightIcon,
   AtSignIcon,
   AtomIcon,
+  AudioWaveformIcon,
   AwardIcon,
+  BabyIcon,
+  BabyBottleIcon,
   BackpackIcon,
   BadgeCheckIcon,
   BadgePercentIcon,
@@ -449,13 +512,16 @@ export {
   BarcodeIcon,
   BaseballIcon,
   BasketballIcon,
+  BathtubIcon,
   BatteryIcon,
   BatteryLowIcon,
   BedIcon,
   BellIcon,
   BellOffIcon,
   BellRingIcon,
+  BibIcon,
   BicycleIcon,
+  BinaryIcon,
   BirdIcon,
   BitcoinIcon,
   BlendIcon,
@@ -466,7 +532,9 @@ export {
   BookmarkIcon,
   BowlingIcon,
   BoxingIcon,
+  BracesIcon,
   BreadIcon,
+  BrickWallIcon,
   BugIcon,
   BurgerIcon,
   BusIcon,
@@ -480,6 +548,7 @@ export {
   CarrotIcon,
   CartCheckIcon,
   CartPlusIcon,
+  CassetteIcon,
   CertificateIcon,
   ChalkboardIcon,
   ChartColumnIcon,
@@ -504,6 +573,7 @@ export {
   ClipboardPlusIcon,
   ClockIcon,
   CloudIcon,
+  CloudCodeIcon,
   CloudDownloadIcon,
   CloudLightningIcon,
   CloudRainIcon,
@@ -522,6 +592,7 @@ export {
   CopyIcon,
   CpuIcon,
   CreditCardIcon,
+  CribIcon,
   CricketIcon,
   CropIcon,
   CrownIcon,
@@ -532,8 +603,11 @@ export {
   DollarSignIcon,
   DonutIcon,
   DonutChartIcon,
+  DoorIcon,
   DownloadIcon,
+  DrillIcon,
   DropletIcon,
+  DrumIcon,
   DumbbellIcon,
   EditIcon,
   EggIcon,
@@ -544,6 +618,8 @@ export {
   EyeIcon,
   EyeOffIcon,
   FaceMaskIcon,
+  FanIcon,
+  FaucetIcon,
   FeatherIcon,
   FileIcon,
   FileChartIcon,
@@ -567,19 +643,29 @@ export {
   FolderOpenIcon,
   FolderPlusIcon,
   FootballIcon,
+  FootprintsIcon,
   ForwardIcon,
+  FridgeIcon,
   FuelIcon,
+  FunctionSquareIcon,
   GamepadIcon,
   GaugeIcon,
   GemIcon,
   GiftIcon,
+  GitBranchIcon,
+  GitCommitIcon,
+  GitForkIcon,
+  GitMergeIcon,
+  GitPullRequestIcon,
   GlobeIcon,
   GoalIcon,
   GolfIcon,
   GraduationCapIcon,
   GridIcon,
+  GuitarIcon,
   HammerIcon,
   HardDriveIcon,
+  HardHatIcon,
   HashIcon,
   HeadphonesIcon,
   HeartIcon,
@@ -603,6 +689,7 @@ export {
   KeyIcon,
   KeyboardIcon,
   KpiCardIcon,
+  LampIcon,
   LaptopIcon,
   LayersIcon,
   LayoutColumnsIcon,
@@ -637,8 +724,10 @@ export {
   MessagePlusIcon,
   MessageSquareIcon,
   MessageTypingIcon,
+  MetronomeIcon,
   MicIcon,
   MicOffIcon,
+  MicVocalIcon,
   MicroscopeIcon,
   MinimizeIcon,
   MinusIcon,
@@ -651,13 +740,19 @@ export {
   MouseIcon,
   MushroomIcon,
   MusicIcon,
+  MusicNoteIcon,
   NavigationIcon,
   NotebookIcon,
+  NutIcon,
+  OnesieIcon,
+  OvenIcon,
+  PacifierIcon,
   PackageIcon,
   PackageCheckIcon,
   PackagePlusIcon,
   PackageReturnIcon,
   PackageXIcon,
+  PaintRollerIcon,
   PaintbrushIcon,
   PaletteIcon,
   PalmTreeIcon,
@@ -671,6 +766,7 @@ export {
   PercentIcon,
   PhoneIcon,
   PhoneCallIcon,
+  PianoIcon,
   PieChartIcon,
   PiggyBankIcon,
   PillIcon,
@@ -680,10 +776,12 @@ export {
   PizzaIcon,
   PlaneIcon,
   PlayIcon,
+  PlaylistIcon,
   PlugIcon,
   PlusIcon,
   PlusCircleIcon,
   PodiumIcon,
+  PottedPlantIcon,
   PoundIcon,
   PowerIcon,
   PresentationIcon,
@@ -691,24 +789,30 @@ export {
   QrCodeIcon,
   QuoteIcon,
   RaceFlagIcon,
+  RadioIcon,
   RainbowIcon,
+  RattleIcon,
   ReceiptIcon,
   RedoIcon,
   RefreshIcon,
+  RegexIcon,
   RepeatIcon,
   ReplyIcon,
   RocketIcon,
   RouteIcon,
+  RubberDuckIcon,
   RugbyIcon,
   RulerIcon,
   RupiahIcon,
   SaveIcon,
+  SawIcon,
   ScaleIcon,
   ScanIcon,
   ScanFaceIcon,
   ScatterChartIcon,
   SchoolIcon,
   ScissorsIcon,
+  ScrewdriverIcon,
   SearchIcon,
   SendIcon,
   ServerIcon,
@@ -722,6 +826,8 @@ export {
   ShoppingBagIcon,
   ShoppingBasketIcon,
   ShoppingCartIcon,
+  ShovelIcon,
+  ShowerIcon,
   ShuffleIcon,
   SidebarIcon,
   SigmaIcon,
@@ -735,18 +841,21 @@ export {
   SneakerIcon,
   SnowflakeIcon,
   SodaIcon,
+  SofaIcon,
   SortAscIcon,
   SortDescIcon,
   SoupIcon,
   SparkleIcon,
   SparklesIcon,
   SpeakerIcon,
+  SpiritLevelIcon,
   SproutIcon,
   StadiumIcon,
   StarIcon,
   StethoscopeIcon,
   StopIcon,
   StoreIcon,
+  StrollerIcon,
   SunIcon,
   SunDimIcon,
   SunriseIcon,
@@ -757,7 +866,9 @@ export {
   TableTennisIcon,
   TabletIcon,
   TagIcon,
+  TapeMeasureIcon,
   TargetIcon,
+  TeddyBearIcon,
   TelescopeIcon,
   TennisBallIcon,
   TennisRacketIcon,
@@ -772,7 +883,10 @@ export {
   TimerIcon,
   ToggleLeftIcon,
   ToggleRightIcon,
+  ToolboxIcon,
   ToothIcon,
+  ToyBlocksIcon,
+  TrafficConeIcon,
   TrainIcon,
   TransferIcon,
   TrashIcon,
@@ -782,6 +896,7 @@ export {
   TrendingUpIcon,
   TrophyIcon,
   TruckIcon,
+  TrumpetIcon,
   TulipIcon,
   TvIcon,
   TypeIcon,
@@ -797,9 +912,11 @@ export {
   UserXIcon,
   UsersIcon,
   UtensilsIcon,
+  VariableIcon,
   VaultIcon,
   VideoIcon,
   VideoOffIcon,
+  VinylIcon,
   VirusIcon,
   VolleyballIcon,
   VolumeIcon,
@@ -807,13 +924,16 @@ export {
   WalletIcon,
   WandIcon,
   WarehouseIcon,
+  WashingMachineIcon,
   WatchIcon,
   WavesIcon,
   WhistleIcon,
   WidgetIcon,
   WifiIcon,
   WindIcon,
+  WindowIcon,
   WineIcon,
+  WorkflowIcon,
   WrenchIcon,
   XIcon,
   XCircleIcon,
@@ -849,7 +969,10 @@ export const icons = {
   "arrow-up-right": ArrowUpRightIcon,
   "at-sign": AtSignIcon,
   "atom": AtomIcon,
+  "audio-waveform": AudioWaveformIcon,
   "award": AwardIcon,
+  "baby": BabyIcon,
+  "baby-bottle": BabyBottleIcon,
   "backpack": BackpackIcon,
   "badge-check": BadgeCheckIcon,
   "badge-percent": BadgePercentIcon,
@@ -863,13 +986,16 @@ export const icons = {
   "barcode": BarcodeIcon,
   "baseball": BaseballIcon,
   "basketball": BasketballIcon,
+  "bathtub": BathtubIcon,
   "battery": BatteryIcon,
   "battery-low": BatteryLowIcon,
   "bed": BedIcon,
   "bell": BellIcon,
   "bell-off": BellOffIcon,
   "bell-ring": BellRingIcon,
+  "bib": BibIcon,
   "bicycle": BicycleIcon,
+  "binary": BinaryIcon,
   "bird": BirdIcon,
   "bitcoin": BitcoinIcon,
   "blend": BlendIcon,
@@ -880,7 +1006,9 @@ export const icons = {
   "bookmark": BookmarkIcon,
   "bowling": BowlingIcon,
   "boxing": BoxingIcon,
+  "braces": BracesIcon,
   "bread": BreadIcon,
+  "brick-wall": BrickWallIcon,
   "bug": BugIcon,
   "burger": BurgerIcon,
   "bus": BusIcon,
@@ -894,6 +1022,7 @@ export const icons = {
   "carrot": CarrotIcon,
   "cart-check": CartCheckIcon,
   "cart-plus": CartPlusIcon,
+  "cassette": CassetteIcon,
   "certificate": CertificateIcon,
   "chalkboard": ChalkboardIcon,
   "chart-column": ChartColumnIcon,
@@ -918,6 +1047,7 @@ export const icons = {
   "clipboard-plus": ClipboardPlusIcon,
   "clock": ClockIcon,
   "cloud": CloudIcon,
+  "cloud-code": CloudCodeIcon,
   "cloud-download": CloudDownloadIcon,
   "cloud-lightning": CloudLightningIcon,
   "cloud-rain": CloudRainIcon,
@@ -936,6 +1066,7 @@ export const icons = {
   "copy": CopyIcon,
   "cpu": CpuIcon,
   "credit-card": CreditCardIcon,
+  "crib": CribIcon,
   "cricket": CricketIcon,
   "crop": CropIcon,
   "crown": CrownIcon,
@@ -946,8 +1077,11 @@ export const icons = {
   "dollar-sign": DollarSignIcon,
   "donut": DonutIcon,
   "donut-chart": DonutChartIcon,
+  "door": DoorIcon,
   "download": DownloadIcon,
+  "drill": DrillIcon,
   "droplet": DropletIcon,
+  "drum": DrumIcon,
   "dumbbell": DumbbellIcon,
   "edit": EditIcon,
   "egg": EggIcon,
@@ -958,6 +1092,8 @@ export const icons = {
   "eye": EyeIcon,
   "eye-off": EyeOffIcon,
   "face-mask": FaceMaskIcon,
+  "fan": FanIcon,
+  "faucet": FaucetIcon,
   "feather": FeatherIcon,
   "file": FileIcon,
   "file-chart": FileChartIcon,
@@ -981,19 +1117,29 @@ export const icons = {
   "folder-open": FolderOpenIcon,
   "folder-plus": FolderPlusIcon,
   "football": FootballIcon,
+  "footprints": FootprintsIcon,
   "forward": ForwardIcon,
+  "fridge": FridgeIcon,
   "fuel": FuelIcon,
+  "function-square": FunctionSquareIcon,
   "gamepad": GamepadIcon,
   "gauge": GaugeIcon,
   "gem": GemIcon,
   "gift": GiftIcon,
+  "git-branch": GitBranchIcon,
+  "git-commit": GitCommitIcon,
+  "git-fork": GitForkIcon,
+  "git-merge": GitMergeIcon,
+  "git-pull-request": GitPullRequestIcon,
   "globe": GlobeIcon,
   "goal": GoalIcon,
   "golf": GolfIcon,
   "graduation-cap": GraduationCapIcon,
   "grid": GridIcon,
+  "guitar": GuitarIcon,
   "hammer": HammerIcon,
   "hard-drive": HardDriveIcon,
+  "hard-hat": HardHatIcon,
   "hash": HashIcon,
   "headphones": HeadphonesIcon,
   "heart": HeartIcon,
@@ -1017,6 +1163,7 @@ export const icons = {
   "key": KeyIcon,
   "keyboard": KeyboardIcon,
   "kpi-card": KpiCardIcon,
+  "lamp": LampIcon,
   "laptop": LaptopIcon,
   "layers": LayersIcon,
   "layout-columns": LayoutColumnsIcon,
@@ -1051,8 +1198,10 @@ export const icons = {
   "message-plus": MessagePlusIcon,
   "message-square": MessageSquareIcon,
   "message-typing": MessageTypingIcon,
+  "metronome": MetronomeIcon,
   "mic": MicIcon,
   "mic-off": MicOffIcon,
+  "mic-vocal": MicVocalIcon,
   "microscope": MicroscopeIcon,
   "minimize": MinimizeIcon,
   "minus": MinusIcon,
@@ -1065,13 +1214,19 @@ export const icons = {
   "mouse": MouseIcon,
   "mushroom": MushroomIcon,
   "music": MusicIcon,
+  "music-note": MusicNoteIcon,
   "navigation": NavigationIcon,
   "notebook": NotebookIcon,
+  "nut": NutIcon,
+  "onesie": OnesieIcon,
+  "oven": OvenIcon,
+  "pacifier": PacifierIcon,
   "package": PackageIcon,
   "package-check": PackageCheckIcon,
   "package-plus": PackagePlusIcon,
   "package-return": PackageReturnIcon,
   "package-x": PackageXIcon,
+  "paint-roller": PaintRollerIcon,
   "paintbrush": PaintbrushIcon,
   "palette": PaletteIcon,
   "palm-tree": PalmTreeIcon,
@@ -1085,6 +1240,7 @@ export const icons = {
   "percent": PercentIcon,
   "phone": PhoneIcon,
   "phone-call": PhoneCallIcon,
+  "piano": PianoIcon,
   "pie-chart": PieChartIcon,
   "piggy-bank": PiggyBankIcon,
   "pill": PillIcon,
@@ -1094,10 +1250,12 @@ export const icons = {
   "pizza": PizzaIcon,
   "plane": PlaneIcon,
   "play": PlayIcon,
+  "playlist": PlaylistIcon,
   "plug": PlugIcon,
   "plus": PlusIcon,
   "plus-circle": PlusCircleIcon,
   "podium": PodiumIcon,
+  "potted-plant": PottedPlantIcon,
   "pound": PoundIcon,
   "power": PowerIcon,
   "presentation": PresentationIcon,
@@ -1105,24 +1263,30 @@ export const icons = {
   "qr-code": QrCodeIcon,
   "quote": QuoteIcon,
   "race-flag": RaceFlagIcon,
+  "radio": RadioIcon,
   "rainbow": RainbowIcon,
+  "rattle": RattleIcon,
   "receipt": ReceiptIcon,
   "redo": RedoIcon,
   "refresh": RefreshIcon,
+  "regex": RegexIcon,
   "repeat": RepeatIcon,
   "reply": ReplyIcon,
   "rocket": RocketIcon,
   "route": RouteIcon,
+  "rubber-duck": RubberDuckIcon,
   "rugby": RugbyIcon,
   "ruler": RulerIcon,
   "rupiah": RupiahIcon,
   "save": SaveIcon,
+  "saw": SawIcon,
   "scale": ScaleIcon,
   "scan": ScanIcon,
   "scan-face": ScanFaceIcon,
   "scatter-chart": ScatterChartIcon,
   "school": SchoolIcon,
   "scissors": ScissorsIcon,
+  "screwdriver": ScrewdriverIcon,
   "search": SearchIcon,
   "send": SendIcon,
   "server": ServerIcon,
@@ -1136,6 +1300,8 @@ export const icons = {
   "shopping-bag": ShoppingBagIcon,
   "shopping-basket": ShoppingBasketIcon,
   "shopping-cart": ShoppingCartIcon,
+  "shovel": ShovelIcon,
+  "shower": ShowerIcon,
   "shuffle": ShuffleIcon,
   "sidebar": SidebarIcon,
   "sigma": SigmaIcon,
@@ -1149,18 +1315,21 @@ export const icons = {
   "sneaker": SneakerIcon,
   "snowflake": SnowflakeIcon,
   "soda": SodaIcon,
+  "sofa": SofaIcon,
   "sort-asc": SortAscIcon,
   "sort-desc": SortDescIcon,
   "soup": SoupIcon,
   "sparkle": SparkleIcon,
   "sparkles": SparklesIcon,
   "speaker": SpeakerIcon,
+  "spirit-level": SpiritLevelIcon,
   "sprout": SproutIcon,
   "stadium": StadiumIcon,
   "star": StarIcon,
   "stethoscope": StethoscopeIcon,
   "stop": StopIcon,
   "store": StoreIcon,
+  "stroller": StrollerIcon,
   "sun": SunIcon,
   "sun-dim": SunDimIcon,
   "sunrise": SunriseIcon,
@@ -1171,7 +1340,9 @@ export const icons = {
   "table-tennis": TableTennisIcon,
   "tablet": TabletIcon,
   "tag": TagIcon,
+  "tape-measure": TapeMeasureIcon,
   "target": TargetIcon,
+  "teddy-bear": TeddyBearIcon,
   "telescope": TelescopeIcon,
   "tennis-ball": TennisBallIcon,
   "tennis-racket": TennisRacketIcon,
@@ -1186,7 +1357,10 @@ export const icons = {
   "timer": TimerIcon,
   "toggle-left": ToggleLeftIcon,
   "toggle-right": ToggleRightIcon,
+  "toolbox": ToolboxIcon,
   "tooth": ToothIcon,
+  "toy-blocks": ToyBlocksIcon,
+  "traffic-cone": TrafficConeIcon,
   "train": TrainIcon,
   "transfer": TransferIcon,
   "trash": TrashIcon,
@@ -1196,6 +1370,7 @@ export const icons = {
   "trending-up": TrendingUpIcon,
   "trophy": TrophyIcon,
   "truck": TruckIcon,
+  "trumpet": TrumpetIcon,
   "tulip": TulipIcon,
   "tv": TvIcon,
   "type": TypeIcon,
@@ -1211,9 +1386,11 @@ export const icons = {
   "user-x": UserXIcon,
   "users": UsersIcon,
   "utensils": UtensilsIcon,
+  "variable": VariableIcon,
   "vault": VaultIcon,
   "video": VideoIcon,
   "video-off": VideoOffIcon,
+  "vinyl": VinylIcon,
   "virus": VirusIcon,
   "volleyball": VolleyballIcon,
   "volume": VolumeIcon,
@@ -1221,13 +1398,16 @@ export const icons = {
   "wallet": WalletIcon,
   "wand": WandIcon,
   "warehouse": WarehouseIcon,
+  "washing-machine": WashingMachineIcon,
   "watch": WatchIcon,
   "waves": WavesIcon,
   "whistle": WhistleIcon,
   "widget": WidgetIcon,
   "wifi": WifiIcon,
   "wind": WindIcon,
+  "window": WindowIcon,
   "wine": WineIcon,
+  "workflow": WorkflowIcon,
   "wrench": WrenchIcon,
   "x": XIcon,
   "x-circle": XCircleIcon,
