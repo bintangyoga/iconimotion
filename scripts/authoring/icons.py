@@ -342,6 +342,10 @@ icon("layers", "lift", P(poly((3, 12), (12, 16.5), (21, 12), r=1.2)), P(poly((3,
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_more.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_round4.py')).read())
 exec(open(os.path.join(os.path.dirname(__file__), 'icons_round5.py')).read())
+# Round 6: every category filled up to at least 50 icons, one file per category.
+for _r6 in sorted(os.listdir(os.path.join(os.path.dirname(__file__), 'round6'))):
+    if _r6.endswith('.py'):
+        exec(open(os.path.join(os.path.dirname(__file__), 'round6', _r6)).read())
 
 
 def pascal(n):

@@ -2,16 +2,23 @@
 // import { ActivityIcon } from "iconimotion/dashboard";
 import { ActivityIcon } from "../icons/activity";
 import { AreaChartIcon } from "../icons/area-chart";
+import { AreaChartStackedIcon } from "../icons/area-chart-stacked";
 import { ArrowUpDownIcon } from "../icons/arrow-up-down";
 import { BarChartIcon } from "../icons/bar-chart";
 import { BarChartHorizontalIcon } from "../icons/bar-chart-horizontal";
+import { BarChartStackedIcon } from "../icons/bar-chart-stacked";
+import { BubbleChartIcon } from "../icons/bubble-chart";
 import { CandlestickIcon } from "../icons/candlestick";
 import { ChartColumnIcon } from "../icons/chart-column";
+import { ComboChartIcon } from "../icons/combo-chart";
 import { DatabaseIcon } from "../icons/database";
 import { DonutChartIcon } from "../icons/donut-chart";
 import { FileChartIcon } from "../icons/file-chart";
+import { FunnelChartIcon } from "../icons/funnel-chart";
+import { GanttChartIcon } from "../icons/gantt-chart";
 import { GaugeIcon } from "../icons/gauge";
 import { HashIcon } from "../icons/hash";
+import { HeatmapIcon } from "../icons/heatmap";
 import { KanbanIcon } from "../icons/kanban";
 import { KpiCardIcon } from "../icons/kpi-card";
 import { LayoutColumnsIcon } from "../icons/layout-columns";
@@ -27,15 +34,19 @@ import { PanelTopIcon } from "../icons/panel-top";
 import { PercentIcon } from "../icons/percent";
 import { PieChartIcon } from "../icons/pie-chart";
 import { PresentationIcon } from "../icons/presentation";
+import { RadarChartIcon } from "../icons/radar-chart";
 import { ScatterChartIcon } from "../icons/scatter-chart";
 import { ServerIcon } from "../icons/server";
 import { SigmaIcon } from "../icons/sigma";
 import { SortAscIcon } from "../icons/sort-asc";
 import { SortDescIcon } from "../icons/sort-desc";
+import { SplineChartIcon } from "../icons/spline-chart";
 import { TableIcon } from "../icons/table";
 import { TargetIcon } from "../icons/target";
+import { TreemapIcon } from "../icons/treemap";
 import { TrendingDownIcon } from "../icons/trending-down";
 import { TrendingUpIcon } from "../icons/trending-up";
+import { WaterfallChartIcon } from "../icons/waterfall-chart";
 import { WidgetIcon } from "../icons/widget";
 import { ZoomInIcon } from "../icons/zoom-in";
 import { ZoomOutIcon } from "../icons/zoom-out";
@@ -43,16 +54,23 @@ import { ZoomOutIcon } from "../icons/zoom-out";
 export {
   ActivityIcon,
   AreaChartIcon,
+  AreaChartStackedIcon,
   ArrowUpDownIcon,
   BarChartIcon,
   BarChartHorizontalIcon,
+  BarChartStackedIcon,
+  BubbleChartIcon,
   CandlestickIcon,
   ChartColumnIcon,
+  ComboChartIcon,
   DatabaseIcon,
   DonutChartIcon,
   FileChartIcon,
+  FunnelChartIcon,
+  GanttChartIcon,
   GaugeIcon,
   HashIcon,
+  HeatmapIcon,
   KanbanIcon,
   KpiCardIcon,
   LayoutColumnsIcon,
@@ -68,15 +86,19 @@ export {
   PercentIcon,
   PieChartIcon,
   PresentationIcon,
+  RadarChartIcon,
   ScatterChartIcon,
   ServerIcon,
   SigmaIcon,
   SortAscIcon,
   SortDescIcon,
+  SplineChartIcon,
   TableIcon,
   TargetIcon,
+  TreemapIcon,
   TrendingDownIcon,
   TrendingUpIcon,
+  WaterfallChartIcon,
   WidgetIcon,
   ZoomInIcon,
   ZoomOutIcon,
@@ -86,16 +108,23 @@ export {
 export const dashboardIcons = {
   "activity": ActivityIcon,
   "area-chart": AreaChartIcon,
+  "area-chart-stacked": AreaChartStackedIcon,
   "arrow-up-down": ArrowUpDownIcon,
   "bar-chart": BarChartIcon,
   "bar-chart-horizontal": BarChartHorizontalIcon,
+  "bar-chart-stacked": BarChartStackedIcon,
+  "bubble-chart": BubbleChartIcon,
   "candlestick": CandlestickIcon,
   "chart-column": ChartColumnIcon,
+  "combo-chart": ComboChartIcon,
   "database": DatabaseIcon,
   "donut-chart": DonutChartIcon,
   "file-chart": FileChartIcon,
+  "funnel-chart": FunnelChartIcon,
+  "gantt-chart": GanttChartIcon,
   "gauge": GaugeIcon,
   "hash": HashIcon,
+  "heatmap": HeatmapIcon,
   "kanban": KanbanIcon,
   "kpi-card": KpiCardIcon,
   "layout-columns": LayoutColumnsIcon,
@@ -111,15 +140,19 @@ export const dashboardIcons = {
   "percent": PercentIcon,
   "pie-chart": PieChartIcon,
   "presentation": PresentationIcon,
+  "radar-chart": RadarChartIcon,
   "scatter-chart": ScatterChartIcon,
   "server": ServerIcon,
   "sigma": SigmaIcon,
   "sort-asc": SortAscIcon,
   "sort-desc": SortDescIcon,
+  "spline-chart": SplineChartIcon,
   "table": TableIcon,
   "target": TargetIcon,
+  "treemap": TreemapIcon,
   "trending-down": TrendingDownIcon,
   "trending-up": TrendingUpIcon,
+  "waterfall-chart": WaterfallChartIcon,
   "widget": WidgetIcon,
   "zoom-in": ZoomInIcon,
   "zoom-out": ZoomOutIcon,

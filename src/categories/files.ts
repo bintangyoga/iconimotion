@@ -6,18 +6,52 @@ import { BookmarkIcon } from "../icons/bookmark";
 import { CloudDownloadIcon } from "../icons/cloud-download";
 import { CloudUploadIcon } from "../icons/cloud-upload";
 import { FileIcon } from "../icons/file";
+import { FileArchiveIcon } from "../icons/file-archive";
+import { FileAudioIcon } from "../icons/file-audio";
 import { FileCheckIcon } from "../icons/file-check";
+import { FileClockIcon } from "../icons/file-clock";
 import { FileCodeIcon } from "../icons/file-code";
+import { FileDiffIcon } from "../icons/file-diff";
+import { FileDownIcon } from "../icons/file-down";
+import { FileHeartIcon } from "../icons/file-heart";
 import { FileImageIcon } from "../icons/file-image";
+import { FileJsonIcon } from "../icons/file-json";
+import { FileLockIcon } from "../icons/file-lock";
 import { FileMinusIcon } from "../icons/file-minus";
+import { FilePenIcon } from "../icons/file-pen";
 import { FilePlusIcon } from "../icons/file-plus";
+import { FileQuestionIcon } from "../icons/file-question";
+import { FileSearchIcon } from "../icons/file-search";
+import { FileSpreadsheetIcon } from "../icons/file-spreadsheet";
+import { FileStarIcon } from "../icons/file-star";
+import { FileSymlinkIcon } from "../icons/file-symlink";
+import { FileTerminalIcon } from "../icons/file-terminal";
 import { FileTextIcon } from "../icons/file-text";
+import { FileUpIcon } from "../icons/file-up";
+import { FileUserIcon } from "../icons/file-user";
+import { FileVideoIcon } from "../icons/file-video";
+import { FileWarningIcon } from "../icons/file-warning";
 import { FileXIcon } from "../icons/file-x";
+import { FilesIcon } from "../icons/files";
 import { FolderIcon } from "../icons/folder";
+import { FolderCheckIcon } from "../icons/folder-check";
+import { FolderClockIcon } from "../icons/folder-clock";
+import { FolderDownIcon } from "../icons/folder-down";
+import { FolderHeartIcon } from "../icons/folder-heart";
+import { FolderLockIcon } from "../icons/folder-lock";
+import { FolderMinusIcon } from "../icons/folder-minus";
 import { FolderOpenIcon } from "../icons/folder-open";
 import { FolderPlusIcon } from "../icons/folder-plus";
+import { FolderSearchIcon } from "../icons/folder-search";
+import { FolderTreeIcon } from "../icons/folder-tree";
+import { FolderUpIcon } from "../icons/folder-up";
+import { FolderXIcon } from "../icons/folder-x";
+import { FoldersIcon } from "../icons/folders";
+import { NotepadTextIcon } from "../icons/notepad-text";
 import { PaperclipIcon } from "../icons/paperclip";
 import { SaveIcon } from "../icons/save";
+import { ScrollIcon } from "../icons/scroll";
+import { StickyNoteIcon } from "../icons/sticky-note";
 
 export {
   ArchiveIcon,
@@ -26,18 +60,52 @@ export {
   CloudDownloadIcon,
   CloudUploadIcon,
   FileIcon,
+  FileArchiveIcon,
+  FileAudioIcon,
   FileCheckIcon,
+  FileClockIcon,
   FileCodeIcon,
+  FileDiffIcon,
+  FileDownIcon,
+  FileHeartIcon,
   FileImageIcon,
+  FileJsonIcon,
+  FileLockIcon,
   FileMinusIcon,
+  FilePenIcon,
   FilePlusIcon,
+  FileQuestionIcon,
+  FileSearchIcon,
+  FileSpreadsheetIcon,
+  FileStarIcon,
+  FileSymlinkIcon,
+  FileTerminalIcon,
   FileTextIcon,
+  FileUpIcon,
+  FileUserIcon,
+  FileVideoIcon,
+  FileWarningIcon,
   FileXIcon,
+  FilesIcon,
   FolderIcon,
+  FolderCheckIcon,
+  FolderClockIcon,
+  FolderDownIcon,
+  FolderHeartIcon,
+  FolderLockIcon,
+  FolderMinusIcon,
   FolderOpenIcon,
   FolderPlusIcon,
+  FolderSearchIcon,
+  FolderTreeIcon,
+  FolderUpIcon,
+  FolderXIcon,
+  FoldersIcon,
+  NotepadTextIcon,
   PaperclipIcon,
   SaveIcon,
+  ScrollIcon,
+  StickyNoteIcon,
 };
 
 /** Every icon in the files category by name. Importing this pulls in the whole category, not the full set. */
@@ -48,18 +116,52 @@ export const filesIcons = {
   "cloud-download": CloudDownloadIcon,
   "cloud-upload": CloudUploadIcon,
   "file": FileIcon,
+  "file-archive": FileArchiveIcon,
+  "file-audio": FileAudioIcon,
   "file-check": FileCheckIcon,
+  "file-clock": FileClockIcon,
   "file-code": FileCodeIcon,
+  "file-diff": FileDiffIcon,
+  "file-down": FileDownIcon,
+  "file-heart": FileHeartIcon,
   "file-image": FileImageIcon,
+  "file-json": FileJsonIcon,
+  "file-lock": FileLockIcon,
   "file-minus": FileMinusIcon,
+  "file-pen": FilePenIcon,
   "file-plus": FilePlusIcon,
+  "file-question": FileQuestionIcon,
+  "file-search": FileSearchIcon,
+  "file-spreadsheet": FileSpreadsheetIcon,
+  "file-star": FileStarIcon,
+  "file-symlink": FileSymlinkIcon,
+  "file-terminal": FileTerminalIcon,
   "file-text": FileTextIcon,
+  "file-up": FileUpIcon,
+  "file-user": FileUserIcon,
+  "file-video": FileVideoIcon,
+  "file-warning": FileWarningIcon,
   "file-x": FileXIcon,
+  "files": FilesIcon,
   "folder": FolderIcon,
+  "folder-check": FolderCheckIcon,
+  "folder-clock": FolderClockIcon,
+  "folder-down": FolderDownIcon,
+  "folder-heart": FolderHeartIcon,
+  "folder-lock": FolderLockIcon,
+  "folder-minus": FolderMinusIcon,
   "folder-open": FolderOpenIcon,
   "folder-plus": FolderPlusIcon,
+  "folder-search": FolderSearchIcon,
+  "folder-tree": FolderTreeIcon,
+  "folder-up": FolderUpIcon,
+  "folder-x": FolderXIcon,
+  "folders": FoldersIcon,
+  "notepad-text": NotepadTextIcon,
   "paperclip": PaperclipIcon,
   "save": SaveIcon,
+  "scroll": ScrollIcon,
+  "sticky-note": StickyNoteIcon,
 } as const;
 
 export type FilesIconName = keyof typeof filesIcons;

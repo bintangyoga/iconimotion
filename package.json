@@ -1,6 +1,6 @@
 {
   "name": "iconimotion",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Animated SVG icon library for React: outline, duotone and filled icons that draw in and play a hover accent with pure CSS, no animation runtime. Themeable with props, a provider or CSS variables.",
   "license": "MIT",
   "type": "module",

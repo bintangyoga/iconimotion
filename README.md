@@ -4,10 +4,10 @@
 
 iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
-- 470 icons in 27 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
+- 1,369 icons in 27 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)
 - Colour, size, stroke width, line cap / join, fill, timing and easing are all configurable
-- Pure CSS and SVG animation, no animation runtime. About 45 kB gzipped for all 470 icons; one icon costs about 4.5 kB
+- Pure CSS and SVG animation, no animation runtime. About 125 kB gzipped for all 1,369 icons; one icon costs about 4.5 kB
 - Respects `prefers-reduced-motion`, works with server rendering, React 18 and 19
 
 ## Install
@@ -39,7 +39,7 @@ import { IconiMotionProvider } from "iconimotion/core";
 - `iconimotion/core` has the provider, `createIcon` and the styles, without any icons.
 - `iconimotion` still exports everything, so existing imports keep working.
 
-All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 8 kB gzipped from `iconimotion/sports`, about 42 kB from `iconimotion`).
+All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 9 kB gzipped from `iconimotion/sports`, about 115 kB from `iconimotion`).
 
 Icons inside a `button`, `a`, `label`, `summary`, `[role=button]` or any element with `data-im-group` play their accent when that parent is hovered or focused, so you get the motion without extra wiring.
 
@@ -49,33 +49,33 @@ Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders
 
 | Category (import path `iconimotion/<category>`) | Count | Examples |
 |---|---|---|
-| dashboard | 39 | bar-chart, line-chart, pie-chart, donut-chart, candlestick, gauge, kanban, table, database, kpi-card |
-| sports | 33 | football, basketball, tennis-ball, volleyball, badminton, golf, dumbbell, bicycle, trophy, medal, podium, gamepad |
-| general | 27 | heart, star, thumbs-up, crown, gem, rocket, wrench, flame, lightbulb |
-| finance | 26 | wallet, banknote, coins, credit-card, bank, piggy-bank, receipt, transfer, rupiah, bitcoin, invoice |
-| commerce | 26 | shopping-cart, package, package-check, truck, store, ticket, qr-code, barcode, warehouse |
-| actions | 26 | plus, edit, copy, trash, filter, share, settings, toggle-left |
-| navigation | 19 | arrow-right, chevron-down, menu, external-link, log-in |
-| nature | 19 | tree, tree-pine, flower, leaf, sprout, mountain, cactus, mushroom, waves, paw-print, bird, fish |
-| food | 18 | apple, pizza, burger, coffee, cake, ice-cream, cookie, donut, soup, utensils, wine, chef-hat |
-| devices | 18 | monitor, smartphone, laptop, wifi, bluetooth, battery, printer, keyboard, cpu |
-| files | 18 | file, file-plus, folder-open, cloud-upload, cloud-download, save |
-| communication | 17 | mail, inbox, message-typing, phone-call, bell-ring, megaphone |
-| health | 16 | stethoscope, pill, syringe, heart-pulse, first-aid-kit, hospital, tooth, dna, virus, ambulance |
-| education | 16 | graduation-cap, book-open, notebook, school, microscope, flask, atom, chalkboard, certificate, ruler |
-| media | 16 | play, pause, video-off, mic-off, film, shuffle |
-| weather | 16 | sun, moon, sunrise, sunset, cloud, cloud-rain, cloud-snow, wind, thermometer, umbrella, rainbow |
-| travel | 14 | plane, car, bus, train, map, compass, luggage, bed, fuel |
-| status | 13 | check-circle, alert-triangle, loader, timer, hourglass, badge-check |
-| music | 12 | guitar, piano, drum, trumpet, mic-vocal, vinyl, cassette, metronome, audio-waveform, radio, music-note, playlist |
-| developer | 12 | git-branch, git-commit, git-merge, git-pull-request, git-fork, braces, variable, regex, function-square, binary, workflow, cloud-code |
-| household | 12 | sofa, lamp, fan, bathtub, shower, washing-machine, fridge, oven, faucet, door, window, potted-plant |
-| construction | 12 | screwdriver, saw, drill, tape-measure, paint-roller, spirit-level, nut, toolbox, hard-hat, brick-wall, shovel, traffic-cone |
-| baby | 12 | baby-bottle, pacifier, stroller, crib, rattle, baby, onesie, teddy-bear, toy-blocks, footprints, bib, rubber-duck |
-| design | 10 | palette, paintbrush, pipette, crop, eraser, contrast, blend, wand, sparkles |
-| security | 9 | lock, key, fingerprint, shield-alert, scan-face, id-card |
-| text | 8 | bold, italic, underline, type, align-left, align-center |
-| people | 6 | user, users, user-check, user-x |
+| devices | 52 | monitor, smartphone, laptop, wifi, bluetooth, battery, printer, keyboard, cpu, router, earbuds, usb-drive, drone |
+| files | 52 | file, file-plus, folder-open, cloud-upload, cloud-download, save, file-spreadsheet, file-lock, folder-search, sticky-note |
+| household | 52 | sofa, lamp, fan, bathtub, shower, washing-machine, fridge, oven, faucet, door, window, potted-plant, armchair, toilet, microwave, kettle |
+| navigation | 52 | arrow-right, chevron-down, menu, external-link, log-in, corner-down-left, circle-arrow-right, chevrons-up-down |
+| security | 52 | lock, key, fingerprint, shield-alert, scan-face, id-card, lock-keyhole, two-factor, cctv, passkey |
+| actions | 51 | plus, edit, copy, trash, filter, share, settings, toggle-left, check-square, mouse-pointer-click, clipboard-paste |
+| communication | 51 | mail, inbox, message-typing, phone-call, bell-ring, megaphone, mail-check, phone-incoming, voicemail, rss |
+| construction | 51 | screwdriver, saw, drill, tape-measure, paint-roller, spirit-level, nut, toolbox, hard-hat, brick-wall, shovel, traffic-cone, pliers, ladder, excavator, crane |
+| education | 51 | graduation-cap, book-open, notebook, school, microscope, flask, atom, chalkboard, certificate, ruler, pencil-ruler, books, exam, school-bus |
+| general | 51 | heart, star, thumbs-up, crown, gem, rocket, wrench, flame, lightbulb, party-popper, ghost, hexagon |
+| health | 51 | stethoscope, pill, syringe, heart-pulse, first-aid-kit, hospital, tooth, dna, virus, ambulance, brain, lungs, iv-drip, hospital-bed |
+| music | 51 | guitar, piano, drum, trumpet, mic-vocal, vinyl, cassette, metronome, audio-waveform, radio, music-note, playlist, violin, saxophone, turntable, clef-treble |
+| text | 51 | bold, italic, underline, type, align-left, align-center, heading-1, strikethrough, list-ordered, pilcrow |
+| travel | 51 | plane, car, bus, train, map, compass, luggage, bed, fuel, plane-takeoff, passport, hotel, sailboat |
+| baby | 50 | baby-bottle, pacifier, stroller, crib, rattle, baby, onesie, teddy-bear, toy-blocks, footprints, bib, rubber-duck, diaper, high-chair, baby-monitor, car-seat |
+| commerce | 50 | shopping-cart, package, package-check, truck, store, ticket, qr-code, barcode, warehouse, gift-card, cash-register, truck-fast |
+| dashboard | 50 | bar-chart, line-chart, pie-chart, donut-chart, candlestick, gauge, kanban, table, database, kpi-card, funnel-chart, radar-chart, heatmap |
+| design | 50 | palette, paintbrush, pipette, crop, eraser, contrast, blend, wand, sparkles, pen-tool, paint-bucket, artboard, boolean-union |
+| developer | 50 | git-branch, git-commit, git-merge, git-pull-request, git-fork, braces, variable, regex, function-square, binary, workflow, cloud-code, git-compare, webhook, container, bot |
+| finance | 50 | wallet, banknote, coins, credit-card, bank, piggy-bank, receipt, transfer, rupiah, bitcoin, invoice, atm, money-bag, hand-coins |
+| food | 50 | apple, pizza, burger, coffee, cake, ice-cream, cookie, donut, soup, utensils, wine, chef-hat, banana, sushi, noodles, tea |
+| media | 50 | play, pause, video-off, mic-off, film, shuffle, rewind, fast-forward, cast, clapperboard |
+| nature | 50 | tree, tree-pine, flower, leaf, sprout, mountain, cactus, mushroom, waves, paw-print, bird, fish, sunflower, butterfly, bee, cat |
+| people | 50 | user, users, user-check, user-x, user-circle, user-cog, family, handshake |
+| sports | 50 | football, basketball, tennis-ball, volleyball, badminton, golf, dumbbell, bicycle, trophy, medal, podium, gamepad, ski, surfboard, kayak |
+| status | 50 | check-circle, alert-triangle, loader, timer, hourglass, badge-check, alert-octagon, ban, progress-half, alarm-clock |
+| weather | 50 | sun, moon, sunrise, sunset, cloud, cloud-rain, cloud-snow, wind, thermometer, umbrella, rainbow, cloud-drizzle, tornado, droplets, moon-half |
 
 `iconNames` lists them all and `Icon.category` tells you where each belongs.
 

@@ -3,37 +3,107 @@
 import { AbacusIcon } from "../icons/abacus";
 import { AtomIcon } from "../icons/atom";
 import { BackpackIcon } from "../icons/backpack";
+import { BeakerIcon } from "../icons/beaker";
+import { BookMarkedIcon } from "../icons/book-marked";
 import { BookOpenIcon } from "../icons/book-open";
+import { BookOpenCheckIcon } from "../icons/book-open-check";
+import { BookOpenTextIcon } from "../icons/book-open-text";
+import { BookSearchIcon } from "../icons/book-search";
+import { BooksIcon } from "../icons/books";
 import { CertificateIcon } from "../icons/certificate";
 import { ChalkboardIcon } from "../icons/chalkboard";
+import { ClassroomIcon } from "../icons/classroom";
+import { CrayonIcon } from "../icons/crayon";
+import { DiplomaIcon } from "../icons/diploma";
+import { ELearningIcon } from "../icons/e-learning";
+import { ExamIcon } from "../icons/exam";
+import { FlashcardsIcon } from "../icons/flashcards";
 import { FlaskIcon } from "../icons/flask";
+import { GeometryIcon } from "../icons/geometry";
+import { GlobeStandIcon } from "../icons/globe-stand";
+import { GlueStickIcon } from "../icons/glue-stick";
 import { GraduationCapIcon } from "../icons/graduation-cap";
+import { HighlighterIcon } from "../icons/highlighter";
+import { InkwellIcon } from "../icons/inkwell";
+import { LanguagesIcon } from "../icons/languages";
+import { LecternIcon } from "../icons/lectern";
 import { LibraryIcon } from "../icons/library";
 import { MagnetIcon } from "../icons/magnet";
+import { MathIcon } from "../icons/math";
 import { MicroscopeIcon } from "../icons/microscope";
 import { NotebookIcon } from "../icons/notebook";
+import { NotebookPenIcon } from "../icons/notebook-pen";
 import { PenNibIcon } from "../icons/pen-nib";
+import { PencilCaseIcon } from "../icons/pencil-case";
+import { PencilRulerIcon } from "../icons/pencil-ruler";
+import { PiIcon } from "../icons/pi";
+import { ProtractorIcon } from "../icons/protractor";
+import { QuizIcon } from "../icons/quiz";
+import { ReportCardIcon } from "../icons/report-card";
 import { RulerIcon } from "../icons/ruler";
 import { SchoolIcon } from "../icons/school";
+import { SchoolBellIcon } from "../icons/school-bell";
+import { SchoolBusIcon } from "../icons/school-bus";
+import { SchoolDeskIcon } from "../icons/school-desk";
+import { SquareRootIcon } from "../icons/square-root";
+import { StudentIcon } from "../icons/student";
+import { StudentCardIcon } from "../icons/student-card";
+import { TeacherIcon } from "../icons/teacher";
 import { TelescopeIcon } from "../icons/telescope";
+import { TimetableIcon } from "../icons/timetable";
 
 export {
   AbacusIcon,
   AtomIcon,
   BackpackIcon,
+  BeakerIcon,
+  BookMarkedIcon,
   BookOpenIcon,
+  BookOpenCheckIcon,
+  BookOpenTextIcon,
+  BookSearchIcon,
+  BooksIcon,
   CertificateIcon,
   ChalkboardIcon,
+  ClassroomIcon,
+  CrayonIcon,
+  DiplomaIcon,
+  ELearningIcon,
+  ExamIcon,
+  FlashcardsIcon,
   FlaskIcon,
+  GeometryIcon,
+  GlobeStandIcon,
+  GlueStickIcon,
   GraduationCapIcon,
+  HighlighterIcon,
+  InkwellIcon,
+  LanguagesIcon,
+  LecternIcon,
   LibraryIcon,
   MagnetIcon,
+  MathIcon,
   MicroscopeIcon,
   NotebookIcon,
+  NotebookPenIcon,
   PenNibIcon,
+  PencilCaseIcon,
+  PencilRulerIcon,
+  PiIcon,
+  ProtractorIcon,
+  QuizIcon,
+  ReportCardIcon,
   RulerIcon,
   SchoolIcon,
+  SchoolBellIcon,
+  SchoolBusIcon,
+  SchoolDeskIcon,
+  SquareRootIcon,
+  StudentIcon,
+  StudentCardIcon,
+  TeacherIcon,
   TelescopeIcon,
+  TimetableIcon,
 };
 
 /** Every icon in the education category by name. Importing this pulls in the whole category, not the full set. */
@@ -41,19 +111,54 @@ export const educationIcons = {
   "abacus": AbacusIcon,
   "atom": AtomIcon,
   "backpack": BackpackIcon,
+  "beaker": BeakerIcon,
+  "book-marked": BookMarkedIcon,
   "book-open": BookOpenIcon,
+  "book-open-check": BookOpenCheckIcon,
+  "book-open-text": BookOpenTextIcon,
+  "book-search": BookSearchIcon,
+  "books": BooksIcon,
   "certificate": CertificateIcon,
   "chalkboard": ChalkboardIcon,
+  "classroom": ClassroomIcon,
+  "crayon": CrayonIcon,
+  "diploma": DiplomaIcon,
+  "e-learning": ELearningIcon,
+  "exam": ExamIcon,
+  "flashcards": FlashcardsIcon,
   "flask": FlaskIcon,
+  "geometry": GeometryIcon,
+  "globe-stand": GlobeStandIcon,
+  "glue-stick": GlueStickIcon,
   "graduation-cap": GraduationCapIcon,
+  "highlighter": HighlighterIcon,
+  "inkwell": InkwellIcon,
+  "languages": LanguagesIcon,
+  "lectern": LecternIcon,
   "library": LibraryIcon,
   "magnet": MagnetIcon,
+  "math": MathIcon,
   "microscope": MicroscopeIcon,
   "notebook": NotebookIcon,
+  "notebook-pen": NotebookPenIcon,
   "pen-nib": PenNibIcon,
+  "pencil-case": PencilCaseIcon,
+  "pencil-ruler": PencilRulerIcon,
+  "pi": PiIcon,
+  "protractor": ProtractorIcon,
+  "quiz": QuizIcon,
+  "report-card": ReportCardIcon,
   "ruler": RulerIcon,
   "school": SchoolIcon,
+  "school-bell": SchoolBellIcon,
+  "school-bus": SchoolBusIcon,
+  "school-desk": SchoolDeskIcon,
+  "square-root": SquareRootIcon,
+  "student": StudentIcon,
+  "student-card": StudentCardIcon,
+  "teacher": TeacherIcon,
   "telescope": TelescopeIcon,
+  "timetable": TimetableIcon,
 } as const;
 
 export type EducationIconName = keyof typeof educationIcons;
