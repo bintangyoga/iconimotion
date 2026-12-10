@@ -4,20 +4,106 @@ import { AlignCenterIcon } from "../icons/align-center";
 import { AlignJustifyIcon } from "../icons/align-justify";
 import { AlignLeftIcon } from "../icons/align-left";
 import { AlignRightIcon } from "../icons/align-right";
+import { AmpersandIcon } from "../icons/ampersand";
+import { AsteriskIcon } from "../icons/asterisk";
+import { BaselineIcon } from "../icons/baseline";
 import { BoldIcon } from "../icons/bold";
+import { CaseUpperIcon } from "../icons/case-upper";
+import { DropCapIcon } from "../icons/drop-cap";
+import { FindReplaceIcon } from "../icons/find-replace";
+import { FontSizeIcon } from "../icons/font-size";
+import { FontSizeDecreaseIcon } from "../icons/font-size-decrease";
+import { FontSizeIncreaseIcon } from "../icons/font-size-increase";
+import { HeadingIcon } from "../icons/heading";
+import { Heading1Icon } from "../icons/heading-1";
+import { Heading2Icon } from "../icons/heading-2";
+import { Heading3Icon } from "../icons/heading-3";
+import { IndentIcon } from "../icons/indent";
 import { ItalicIcon } from "../icons/italic";
+import { LetterCaseIcon } from "../icons/letter-case";
+import { LetterSpacingIcon } from "../icons/letter-spacing";
+import { LineBreakIcon } from "../icons/line-break";
+import { LineHeightIcon } from "../icons/line-height";
+import { ListNestedIcon } from "../icons/list-nested";
+import { ListOrderedIcon } from "../icons/list-ordered";
+import { OutdentIcon } from "../icons/outdent";
+import { PilcrowIcon } from "../icons/pilcrow";
+import { RemoveFormattingIcon } from "../icons/remove-formatting";
+import { ScrollTextIcon } from "../icons/scroll-text";
+import { SignatureIcon } from "../icons/signature";
+import { SpaceIcon } from "../icons/space";
+import { SpellCheckIcon } from "../icons/spell-check";
+import { StrikethroughIcon } from "../icons/strikethrough";
+import { SubscriptIcon } from "../icons/subscript";
+import { SuperscriptIcon } from "../icons/superscript";
+import { TableOfContentsIcon } from "../icons/table-of-contents";
+import { TextBoxIcon } from "../icons/text-box";
+import { TextColorIcon } from "../icons/text-color";
+import { TextColumnsIcon } from "../icons/text-columns";
+import { TextCursorIcon } from "../icons/text-cursor";
+import { TextDirectionLtrIcon } from "../icons/text-direction-ltr";
+import { TextDirectionRtlIcon } from "../icons/text-direction-rtl";
+import { TextImageIcon } from "../icons/text-image";
+import { TextInputIcon } from "../icons/text-input";
+import { TextQuoteIcon } from "../icons/text-quote";
+import { TextSearchIcon } from "../icons/text-search";
+import { TextSelectIcon } from "../icons/text-select";
 import { TypeIcon } from "../icons/type";
 import { UnderlineIcon } from "../icons/underline";
+import { WrapTextIcon } from "../icons/wrap-text";
 
 export {
   AlignCenterIcon,
   AlignJustifyIcon,
   AlignLeftIcon,
   AlignRightIcon,
+  AmpersandIcon,
+  AsteriskIcon,
+  BaselineIcon,
   BoldIcon,
+  CaseUpperIcon,
+  DropCapIcon,
+  FindReplaceIcon,
+  FontSizeIcon,
+  FontSizeDecreaseIcon,
+  FontSizeIncreaseIcon,
+  HeadingIcon,
+  Heading1Icon,
+  Heading2Icon,
+  Heading3Icon,
+  IndentIcon,
   ItalicIcon,
+  LetterCaseIcon,
+  LetterSpacingIcon,
+  LineBreakIcon,
+  LineHeightIcon,
+  ListNestedIcon,
+  ListOrderedIcon,
+  OutdentIcon,
+  PilcrowIcon,
+  RemoveFormattingIcon,
+  ScrollTextIcon,
+  SignatureIcon,
+  SpaceIcon,
+  SpellCheckIcon,
+  StrikethroughIcon,
+  SubscriptIcon,
+  SuperscriptIcon,
+  TableOfContentsIcon,
+  TextBoxIcon,
+  TextColorIcon,
+  TextColumnsIcon,
+  TextCursorIcon,
+  TextDirectionLtrIcon,
+  TextDirectionRtlIcon,
+  TextImageIcon,
+  TextInputIcon,
+  TextQuoteIcon,
+  TextSearchIcon,
+  TextSelectIcon,
   TypeIcon,
   UnderlineIcon,
+  WrapTextIcon,
 };
 
 /** Every icon in the text category by name. Importing this pulls in the whole category, not the full set. */
@@ -26,10 +112,53 @@ export const textIcons = {
   "align-justify": AlignJustifyIcon,
   "align-left": AlignLeftIcon,
   "align-right": AlignRightIcon,
+  "ampersand": AmpersandIcon,
+  "asterisk": AsteriskIcon,
+  "baseline": BaselineIcon,
   "bold": BoldIcon,
+  "case-upper": CaseUpperIcon,
+  "drop-cap": DropCapIcon,
+  "find-replace": FindReplaceIcon,
+  "font-size": FontSizeIcon,
+  "font-size-decrease": FontSizeDecreaseIcon,
+  "font-size-increase": FontSizeIncreaseIcon,
+  "heading": HeadingIcon,
+  "heading-1": Heading1Icon,
+  "heading-2": Heading2Icon,
+  "heading-3": Heading3Icon,
+  "indent": IndentIcon,
   "italic": ItalicIcon,
+  "letter-case": LetterCaseIcon,
+  "letter-spacing": LetterSpacingIcon,
+  "line-break": LineBreakIcon,
+  "line-height": LineHeightIcon,
+  "list-nested": ListNestedIcon,
+  "list-ordered": ListOrderedIcon,
+  "outdent": OutdentIcon,
+  "pilcrow": PilcrowIcon,
+  "remove-formatting": RemoveFormattingIcon,
+  "scroll-text": ScrollTextIcon,
+  "signature": SignatureIcon,
+  "space": SpaceIcon,
+  "spell-check": SpellCheckIcon,
+  "strikethrough": StrikethroughIcon,
+  "subscript": SubscriptIcon,
+  "superscript": SuperscriptIcon,
+  "table-of-contents": TableOfContentsIcon,
+  "text-box": TextBoxIcon,
+  "text-color": TextColorIcon,
+  "text-columns": TextColumnsIcon,
+  "text-cursor": TextCursorIcon,
+  "text-direction-ltr": TextDirectionLtrIcon,
+  "text-direction-rtl": TextDirectionRtlIcon,
+  "text-image": TextImageIcon,
+  "text-input": TextInputIcon,
+  "text-quote": TextQuoteIcon,
+  "text-search": TextSearchIcon,
+  "text-select": TextSelectIcon,
   "type": TypeIcon,
   "underline": UnderlineIcon,
+  "wrap-text": WrapTextIcon,
 } as const;
 
 export type TextIconName = keyof typeof textIcons;

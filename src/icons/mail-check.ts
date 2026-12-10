@@ -1,0 +1,12 @@
+import { createIcon } from "../core/createIcon";
+
+export const MailCheckIcon = /* @__PURE__ */ createIcon({
+  name: "mail-check",
+  category: "communication",
+  accent: "redraw",
+  nodes: [
+    { d: "M12.5 19L6.5 19Q3.5 19 3.5 16L3.5 8Q3.5 5 6.5 5L17.5 5Q20.5 5 20.5 8L20.5 12.5", shape: "solid" },
+    { d: "M4.5 7.5L11.03 12.29Q12 13 12.97 12.29L19.5 7.5", shape: "cut" },
+    { d: "M14.5 18L16.18 19.68Q16.75 20.25 17.32 19.68L21 16", accent: true },
+  ],
+});

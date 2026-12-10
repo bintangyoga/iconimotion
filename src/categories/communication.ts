@@ -2,61 +2,163 @@
 // import { AtSignIcon } from "iconimotion/communication";
 import { AtSignIcon } from "../icons/at-sign";
 import { BellIcon } from "../icons/bell";
+import { BellDotIcon } from "../icons/bell-dot";
 import { BellOffIcon } from "../icons/bell-off";
+import { BellPlusIcon } from "../icons/bell-plus";
 import { BellRingIcon } from "../icons/bell-ring";
 import { ForwardIcon } from "../icons/forward";
 import { InboxIcon } from "../icons/inbox";
 import { MailIcon } from "../icons/mail";
+import { MailCheckIcon } from "../icons/mail-check";
+import { MailClockIcon } from "../icons/mail-clock";
+import { MailHeartIcon } from "../icons/mail-heart";
 import { MailOpenIcon } from "../icons/mail-open";
+import { MailPlusIcon } from "../icons/mail-plus";
+import { MailSearchIcon } from "../icons/mail-search";
+import { MailWarningIcon } from "../icons/mail-warning";
+import { MailXIcon } from "../icons/mail-x";
+import { MailsIcon } from "../icons/mails";
 import { MegaphoneIcon } from "../icons/megaphone";
+import { MessageAlertIcon } from "../icons/message-alert";
+import { MessageCheckIcon } from "../icons/message-check";
 import { MessageCircleIcon } from "../icons/message-circle";
+import { MessageHeartIcon } from "../icons/message-heart";
+import { MessageOffIcon } from "../icons/message-off";
 import { MessagePlusIcon } from "../icons/message-plus";
+import { MessageQuestionIcon } from "../icons/message-question";
+import { MessageQuoteIcon } from "../icons/message-quote";
+import { MessageReplyIcon } from "../icons/message-reply";
+import { MessageSmileIcon } from "../icons/message-smile";
 import { MessageSquareIcon } from "../icons/message-square";
+import { MessageTextIcon } from "../icons/message-text";
 import { MessageTypingIcon } from "../icons/message-typing";
+import { MessageXIcon } from "../icons/message-x";
+import { MessagesIcon } from "../icons/messages";
+import { NewspaperIcon } from "../icons/newspaper";
+import { OutboxIcon } from "../icons/outbox";
 import { PhoneIcon } from "../icons/phone";
 import { PhoneCallIcon } from "../icons/phone-call";
+import { PhoneForwardedIcon } from "../icons/phone-forwarded";
+import { PhoneIncomingIcon } from "../icons/phone-incoming";
+import { PhoneMissedIcon } from "../icons/phone-missed";
+import { PhoneOffIcon } from "../icons/phone-off";
+import { PhoneOutgoingIcon } from "../icons/phone-outgoing";
+import { RadioTowerIcon } from "../icons/radio-tower";
 import { ReplyIcon } from "../icons/reply";
+import { ReplyAllIcon } from "../icons/reply-all";
+import { RssIcon } from "../icons/rss";
+import { SatelliteDishIcon } from "../icons/satellite-dish";
 import { SendIcon } from "../icons/send";
+import { VoicemailIcon } from "../icons/voicemail";
+import { WalkieTalkieIcon } from "../icons/walkie-talkie";
 
 export {
   AtSignIcon,
   BellIcon,
+  BellDotIcon,
   BellOffIcon,
+  BellPlusIcon,
   BellRingIcon,
   ForwardIcon,
   InboxIcon,
   MailIcon,
+  MailCheckIcon,
+  MailClockIcon,
+  MailHeartIcon,
   MailOpenIcon,
+  MailPlusIcon,
+  MailSearchIcon,
+  MailWarningIcon,
+  MailXIcon,
+  MailsIcon,
   MegaphoneIcon,
+  MessageAlertIcon,
+  MessageCheckIcon,
   MessageCircleIcon,
+  MessageHeartIcon,
+  MessageOffIcon,
   MessagePlusIcon,
+  MessageQuestionIcon,
+  MessageQuoteIcon,
+  MessageReplyIcon,
+  MessageSmileIcon,
   MessageSquareIcon,
+  MessageTextIcon,
   MessageTypingIcon,
+  MessageXIcon,
+  MessagesIcon,
+  NewspaperIcon,
+  OutboxIcon,
   PhoneIcon,
   PhoneCallIcon,
+  PhoneForwardedIcon,
+  PhoneIncomingIcon,
+  PhoneMissedIcon,
+  PhoneOffIcon,
+  PhoneOutgoingIcon,
+  RadioTowerIcon,
   ReplyIcon,
+  ReplyAllIcon,
+  RssIcon,
+  SatelliteDishIcon,
   SendIcon,
+  VoicemailIcon,
+  WalkieTalkieIcon,
 };
 
 /** Every icon in the communication category by name. Importing this pulls in the whole category, not the full set. */
 export const communicationIcons = {
   "at-sign": AtSignIcon,
   "bell": BellIcon,
+  "bell-dot": BellDotIcon,
   "bell-off": BellOffIcon,
+  "bell-plus": BellPlusIcon,
   "bell-ring": BellRingIcon,
   "forward": ForwardIcon,
   "inbox": InboxIcon,
   "mail": MailIcon,
+  "mail-check": MailCheckIcon,
+  "mail-clock": MailClockIcon,
+  "mail-heart": MailHeartIcon,
   "mail-open": MailOpenIcon,
+  "mail-plus": MailPlusIcon,
+  "mail-search": MailSearchIcon,
+  "mail-warning": MailWarningIcon,
+  "mail-x": MailXIcon,
+  "mails": MailsIcon,
   "megaphone": MegaphoneIcon,
+  "message-alert": MessageAlertIcon,
+  "message-check": MessageCheckIcon,
   "message-circle": MessageCircleIcon,
+  "message-heart": MessageHeartIcon,
+  "message-off": MessageOffIcon,
   "message-plus": MessagePlusIcon,
+  "message-question": MessageQuestionIcon,
+  "message-quote": MessageQuoteIcon,
+  "message-reply": MessageReplyIcon,
+  "message-smile": MessageSmileIcon,
   "message-square": MessageSquareIcon,
+  "message-text": MessageTextIcon,
   "message-typing": MessageTypingIcon,
+  "message-x": MessageXIcon,
+  "messages": MessagesIcon,
+  "newspaper": NewspaperIcon,
+  "outbox": OutboxIcon,
   "phone": PhoneIcon,
   "phone-call": PhoneCallIcon,
+  "phone-forwarded": PhoneForwardedIcon,
+  "phone-incoming": PhoneIncomingIcon,
+  "phone-missed": PhoneMissedIcon,
+  "phone-off": PhoneOffIcon,
+  "phone-outgoing": PhoneOutgoingIcon,
+  "radio-tower": RadioTowerIcon,
   "reply": ReplyIcon,
+  "reply-all": ReplyAllIcon,
+  "rss": RssIcon,
+  "satellite-dish": SatelliteDishIcon,
   "send": SendIcon,
+  "voicemail": VoicemailIcon,
+  "walkie-talkie": WalkieTalkieIcon,
 } as const;
 
 export type CommunicationIconName = keyof typeof communicationIcons;

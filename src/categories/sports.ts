@@ -8,31 +8,48 @@ import { BasketballIcon } from "../icons/basketball";
 import { BicycleIcon } from "../icons/bicycle";
 import { BowlingIcon } from "../icons/bowling";
 import { BoxingIcon } from "../icons/boxing";
+import { CarabinerIcon } from "../icons/carabiner";
 import { ChessPawnIcon } from "../icons/chess-pawn";
 import { CricketIcon } from "../icons/cricket";
 import { DiceIcon } from "../icons/dice";
 import { DumbbellIcon } from "../icons/dumbbell";
+import { FencingIcon } from "../icons/fencing";
+import { FishingRodIcon } from "../icons/fishing-rod";
 import { FootballIcon } from "../icons/football";
+import { FootballHelmetIcon } from "../icons/football-helmet";
 import { GamepadIcon } from "../icons/gamepad";
 import { GoalIcon } from "../icons/goal";
 import { GolfIcon } from "../icons/golf";
+import { HockeyIcon } from "../icons/hockey";
+import { HorseshoeIcon } from "../icons/horseshoe";
+import { IceSkateIcon } from "../icons/ice-skate";
 import { JerseyIcon } from "../icons/jersey";
+import { JumpRopeIcon } from "../icons/jump-rope";
+import { KayakIcon } from "../icons/kayak";
 import { KettlebellIcon } from "../icons/kettlebell";
 import { MartialArtsIcon } from "../icons/martial-arts";
 import { MedalIcon } from "../icons/medal";
 import { PodiumIcon } from "../icons/podium";
+import { PunchingBagIcon } from "../icons/punching-bag";
 import { RaceFlagIcon } from "../icons/race-flag";
 import { RugbyIcon } from "../icons/rugby";
+import { ScoreboardIcon } from "../icons/scoreboard";
 import { SkateboardIcon } from "../icons/skateboard";
+import { SkiIcon } from "../icons/ski";
+import { SledIcon } from "../icons/sled";
 import { SneakerIcon } from "../icons/sneaker";
+import { SnowboardIcon } from "../icons/snowboard";
 import { StadiumIcon } from "../icons/stadium";
+import { SurfboardIcon } from "../icons/surfboard";
 import { SwimmingIcon } from "../icons/swimming";
 import { TableTennisIcon } from "../icons/table-tennis";
 import { TennisBallIcon } from "../icons/tennis-ball";
 import { TennisRacketIcon } from "../icons/tennis-racket";
 import { TrophyIcon } from "../icons/trophy";
 import { VolleyballIcon } from "../icons/volleyball";
+import { WeightPlateIcon } from "../icons/weight-plate";
 import { WhistleIcon } from "../icons/whistle";
+import { YogaMatIcon } from "../icons/yoga-mat";
 
 export {
   AmericanFootballIcon,
@@ -43,31 +60,48 @@ export {
   BicycleIcon,
   BowlingIcon,
   BoxingIcon,
+  CarabinerIcon,
   ChessPawnIcon,
   CricketIcon,
   DiceIcon,
   DumbbellIcon,
+  FencingIcon,
+  FishingRodIcon,
   FootballIcon,
+  FootballHelmetIcon,
   GamepadIcon,
   GoalIcon,
   GolfIcon,
+  HockeyIcon,
+  HorseshoeIcon,
+  IceSkateIcon,
   JerseyIcon,
+  JumpRopeIcon,
+  KayakIcon,
   KettlebellIcon,
   MartialArtsIcon,
   MedalIcon,
   PodiumIcon,
+  PunchingBagIcon,
   RaceFlagIcon,
   RugbyIcon,
+  ScoreboardIcon,
   SkateboardIcon,
+  SkiIcon,
+  SledIcon,
   SneakerIcon,
+  SnowboardIcon,
   StadiumIcon,
+  SurfboardIcon,
   SwimmingIcon,
   TableTennisIcon,
   TennisBallIcon,
   TennisRacketIcon,
   TrophyIcon,
   VolleyballIcon,
+  WeightPlateIcon,
   WhistleIcon,
+  YogaMatIcon,
 };
 
 /** Every icon in the sports category by name. Importing this pulls in the whole category, not the full set. */
@@ -80,31 +114,48 @@ export const sportsIcons = {
   "bicycle": BicycleIcon,
   "bowling": BowlingIcon,
   "boxing": BoxingIcon,
+  "carabiner": CarabinerIcon,
   "chess-pawn": ChessPawnIcon,
   "cricket": CricketIcon,
   "dice": DiceIcon,
   "dumbbell": DumbbellIcon,
+  "fencing": FencingIcon,
+  "fishing-rod": FishingRodIcon,
   "football": FootballIcon,
+  "football-helmet": FootballHelmetIcon,
   "gamepad": GamepadIcon,
   "goal": GoalIcon,
   "golf": GolfIcon,
+  "hockey": HockeyIcon,
+  "horseshoe": HorseshoeIcon,
+  "ice-skate": IceSkateIcon,
   "jersey": JerseyIcon,
+  "jump-rope": JumpRopeIcon,
+  "kayak": KayakIcon,
   "kettlebell": KettlebellIcon,
   "martial-arts": MartialArtsIcon,
   "medal": MedalIcon,
   "podium": PodiumIcon,
+  "punching-bag": PunchingBagIcon,
   "race-flag": RaceFlagIcon,
   "rugby": RugbyIcon,
+  "scoreboard": ScoreboardIcon,
   "skateboard": SkateboardIcon,
+  "ski": SkiIcon,
+  "sled": SledIcon,
   "sneaker": SneakerIcon,
+  "snowboard": SnowboardIcon,
   "stadium": StadiumIcon,
+  "surfboard": SurfboardIcon,
   "swimming": SwimmingIcon,
   "table-tennis": TableTennisIcon,
   "tennis-ball": TennisBallIcon,
   "tennis-racket": TennisRacketIcon,
   "trophy": TrophyIcon,
   "volleyball": VolleyballIcon,
+  "weight-plate": WeightPlateIcon,
   "whistle": WhistleIcon,
+  "yoga-mat": YogaMatIcon,
 } as const;
 
 export type SportsIconName = keyof typeof sportsIcons;
