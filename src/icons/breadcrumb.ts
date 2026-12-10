@@ -5,8 +5,8 @@ export const BreadcrumbIcon = /* @__PURE__ */ createIcon({
   category: "navigation",
   accent: "nudge-right",
   nodes: [
-    { d: "M4.75 8L5.7 8Q6.5 8 6.98 8.64L9.02 11.36Q9.5 12 9.02 12.64L6.98 15.36Q6.5 16 5.7 16L3.8 16Q3 16 3 15.2L3 8.8Q3 8 3.8 8Z", shape: "solid" },
-    { d: "M12.5 8L14.21 10.73Q15 12 14.21 13.27L12.5 16", accent: true },
-    { d: "M17.5 8L19.21 10.73Q20 12 19.21 13.27L17.5 16", accent: true },
+    { d: "M4.5 7.5H8l3 4.5-3 4.5H4.5A1.5 1.5 0 0 1 3 15V9a1.5 1.5 0 0 1 1.5-1.5Z", shape: "solid" },
+    { d: "M13.5 7.5L15.67 10.75Q16.5 12 15.67 13.25L13.5 16.5", accent: true },
+    { d: "M18 7.5L20.17 10.75Q21 12 20.17 13.25L18 16.5", accent: true },
   ],
 });

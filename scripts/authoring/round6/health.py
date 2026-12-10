@@ -26,10 +26,11 @@ icon("blister-pack", "pop",
 icon("vial", "tilt",
      P(rect(9, 3, 6, 3.5, 1), role="inset"), P(rect(7, 8, 10, 12.5, 2.5), role="solid"),
      P(line(7, 12, 17, 12), role="cut"), A(dot(10.5, 15.5), role="cut"), A(dot(13.5, 17), role="cut"), cat="health")
-icon("pill-organizer", "pop",
-     P(rect(2.5, 7.5, 19, 10, 2.5), role="solid"),
-     P(line(7.25, 7.5, 7.25, 17.5), role="cut"), P(line(12, 7.5, 12, 17.5), role="cut"), P(line(16.75, 7.5, 16.75, 17.5), role="cut"),
-     A(dot(4.9, 12.5), role="cut"), A(dot(9.6, 12.5), role="cut"), A(dot(14.4, 12.5), role="cut"), cat="health")
+icon("pill-organizer", "lid",
+     P(rect(3, 11, 18, 9, 2.5), role="solid"),
+     P(line(9, 11, 9, 20), role="cut"), P(line(15, 11, 15, 20), role="cut"),
+     P(rotate_at(line(11, 15.5, 13, 15.5), -45, 12, 15.5), role="cut"),
+     A(poly((9, 9.5), (10.75, 4), (16.75, 4), (15, 9.5), closed=True, r=1), role="solid"), cat="health")
 icon("prescription", "redraw",
      P(rect(4.5, 3, 15, 18, 2.5), role="solid"),
      A(line(8, 7.5, 16, 7.5), role="cut"), A(line(8, 10.5, 13, 10.5), role="cut"),
@@ -39,9 +40,9 @@ icon("eye-drops", "nudge-down",
      P(poly((10.5, 12.5), (12, 15.5), (13.5, 12.5), closed=True, r=.5), role="solid"),
      A("M12 17c.95 1.15 1.5 1.95 1.5 2.6a1.5 1.5 0 0 1-3 0c0-.65.55-1.45 1.5-2.6Z", role="solid"), cat="health")
 icon("inhaler", "nudge-down",
-     P("M17.5 9V19a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 19v-3a1.5 1.5 0 0 1 1.5-1.5h4.5V9Z", role="solid"),
-     P(line(5, 17.5, 9, 17.5), role="cut"),
-     A(rect(12, 3, 4.5, 7.5, 1.5), role="solid"), cat="health")
+     P("M10.5 10h7V19a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 19v-2A1.5 1.5 0 0 1 6 15.5h4.5Z", role="solid"),
+     P(line(4.5, 18, 8, 18), role="cut"),
+     A(rect(12, 2.75, 4, 4.25, 1.25), role="solid"), cat="health")
 icon("mortar-pestle", "tilt",
      A(rotate_at(rect(13.5, 2.5, 3.5, 9.5, 1.75), 35, 15.25, 7.25), role="solid"),
      P("M3.5 11h17c0 4.4-3.3 8-8.5 8S3.5 15.4 3.5 11Z", role="solid"), P(line(8.5, 20.5, 15.5, 20.5)), cat="health")
@@ -81,9 +82,9 @@ icon("mental-health", "beat",
 
 # ---------- diagnostics ----------
 icon("blood-pressure", "needle",
-     P(rect(3, 12.5, 9, 8, 2), role="solid"), P(line(5.5, 15.5, 9.5, 15.5), role="cut"),
-     P("M15.5 13.5V15a2.5 2.5 0 0 1-2.5 2.5h-1"),
-     P(circle(15.5, 8.5, 5), role="inset"), A(line(15.5, 8.5, 17.75, 6.25), role="cut"), cat="health")
+     P(rect(3, 11.5, 10, 9, 2.5), role="solid"), P(line(5.75, 16, 10.25, 16), role="cut"),
+     P("M13 16h2a1.5 1.5 0 0 0 1.5-1.5V12.5"),
+     P(circle(16.5, 7.75, 4.5), role="solid"), A(line(16.5, 7.75, 18.25, 6), role="cut"), cat="health")
 icon("heart-monitor", "redraw",
      P(rect(3, 4, 18, 12, 2.5), role="solid"), P(line(12, 16, 12, 20)), P(line(8.5, 20, 15.5, 20)),
      A(poly((5.5, 10.5), (8.5, 10.5), (10, 7.5), (12.5, 13), (14.25, 9.5), (15.25, 10.5), (18.5, 10.5), r=.6), role="cut"), cat="health")
@@ -105,11 +106,11 @@ icon("petri-dish", "pulse",
 icon("blood-test", "nudge-down",
      P(line(4.5, 3.5, 11.5, 3.5)), P("M6 3.5V16a2 2 0 0 0 4 0V3.5", role="solid"), P(line(6, 10.5, 10, 10.5), role="cut"),
      A("M16.5 8.5c2 2.3 3.5 4.3 3.5 6.25a3.5 3.5 0 0 1-7 0c0-1.95 1.5-3.95 3.5-6.25Z", role="solid"), cat="health")
+_health_bact_tail = "M16.75 7.5c.4-1.4 1.6-1.2 2-2.5s1.6-1.2 2-2.5"
 icon("bacteria", "wiggle",
-     P(rotate_at(rect(4, 8.5, 13, 6, 3), -40, 10.5, 11.5), role="solid"),
-     P(rotate_at(dot(8, 11.5), -40, 10.5, 11.5), role="cut"), P(rotate_at(dot(12.5, 11.5), -40, 10.5, 11.5), role="cut"),
-     P("M15.5 6c.5-1 1.5-1.5 2.5-1.5s1.5-.5 2-1.5"), P("M5.5 17c-.5 1-1.5 1.5-2 2.5"),
-     A(circle(17, 17, 2.75), role="solid"), cat="health")
+     P(rotate_at(rect(5.5, 8.5, 13, 7, 3.5), -40, 12, 12), role="solid"),
+     P(rotate_at(line(9.75, 12, 14.25, 12), -40, 12, 12), role="cut"),
+     A(_health_bact_tail), A(rot180(_health_bact_tail)), cat="health")
 
 # ---------- care ----------
 icon("iv-drip", "nudge-down",
@@ -129,15 +130,19 @@ icon("crutch", "tilt",
          (rect(7.5, 2.5, 8, 2, 1), "solid"),
          (line(9, 4.5, 11, 15), None), (line(14, 4.5, 12, 15), None),
          (line(10, 10, 13, 10), None), (line(11.5, 15, 11.5, 20.5), None))], cat="health")
-icon("cane", "tilt", P("M7.5 10V7.5a3.5 3.5 0 0 1 7 0v12.5"), P(line(12.75, 20.75, 16.25, 20.75)), cat="health")
+icon("cane", "tilt",
+     P(rotate_at("M7 10.5V7.5a4 4 0 0 1 8 0v10", 12, 11, 12)),
+     P(rotate_at(rect(13.75, 17.5, 2.5, 3.5, 1.25), 12, 11, 12), role="solid"), cat="health")
 icon("doctor", "lift",
      A(circle(12, 7, 3.5), role="solid"),
      P("M4.5 21v-1.5a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6V21Z", role="solid"),
      P(poly((10, 13.5), (12, 16.5), (14, 13.5), r=.6), role="cut"),
      P(line(16, 16, 16, 19), role="cut"), P(line(14.5, 17.5, 17.5, 17.5), role="cut"), cat="health")
 icon("nurse", "lift",
-     P("M4 16.5V9.5C6.5 7 9.2 5.5 12 5.5s5.5 1.5 8 4v7c-2.5-1.2-5.2-1.8-8-1.8S6.5 15.3 4 16.5Z", role="solid"),
-     A(line(12, 7.75, 12, 12.75), role="cut"), A(line(9.5, 10.25, 14.5, 10.25), role="cut"), cat="health")
+     P(circle(12, 9.75, 3), role="solid"),
+     P("M4.5 21v-.5a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6v.5Z", role="solid"),
+     P(line(12, 16.25, 12, 19.25), role="cut"), P(line(10.5, 17.75, 13.5, 17.75), role="cut"),
+     A(poly((8.5, 6.25), (9.25, 3), (14.75, 3), (15.5, 6.25), closed=True, r=.8), role="solid"), cat="health")
 icon("medical-record", "pulse",
      P(FILE, role="solid"), P(FOLD, role="cut"),
      A(line(12, 11.5, 12, 17), role="cut"), A(line(9.25, 14.25, 14.75, 14.25), role="cut"), cat="health")

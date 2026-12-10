@@ -63,21 +63,23 @@ icon("clock-pause", "pulse", P(_status_clock[0]), P(_status_clock[1]), A(line(15
 icon("clock-alert", "wiggle", P(arc(11, 12, 8.5, 38, 322)), P(poly((11, 7.5), (11, 12), (13.5, 13.5), r=1)),
      A(line(20.5, 8, 20.5, 12.5)), A(dot(20.5, 16)), cat="status")
 icon("timer-off", "redraw", P(circle(12, 13.5, 7.5)), P(line(10, 2.75, 14, 2.75)), P(line(12, 2.75, 12, 6)),
-     P(line(12, 9.5, 12, 12)), A(line(4, 4.5, 20, 20.5)), cat="status")
+     P(line(12, 9.5, 12, 12)), A(line(4.5, 5.5, 19.5, 20.5), role="cut"), cat="status")
 icon("alarm-clock", "wiggle",
      P(circle(12, 13, 7.5)), P(poly((12, 9.5), (12, 13), (14.5, 14.5), r=1)),
      P(line(6.75, 18.75, 5, 20.5)), P(line(17.25, 18.75, 19, 20.5)),
      A(line(3, 6, 6, 3)), A(line(21, 6, 18, 3)), cat="status")
 icon("alarm-clock-off", "redraw",
      P(circle(12, 13, 7.5)), P(line(6.75, 18.75, 5, 20.5)), P(line(17.25, 18.75, 19, 20.5)),
-     P(line(3, 6, 6, 3)), P(line(21, 6, 18, 3)), A(line(4, 4.5, 20, 20.5)), cat="status")
+     P(line(3, 6, 6, 3)), P(line(21, 6, 18, 3)), A(line(4.5, 5, 19.5, 20), role="cut"), cat="status")
 icon("clock-x", "turn", P(_status_clock[0]), P(_status_clock[1]), A(line(15.5, 15.5, 19.5, 19.5)), A(line(19.5, 15.5, 15.5, 19.5)), cat="status")
 
 # ---------- power, scanning, hazard ----------
 _status_zap = poly((13, 3), (5, 13.5), (12, 13.5), (11, 21), (19, 10.5), (12, 10.5), closed=True, r=1.2)
 icon("zap-off", "redraw", P(_status_zap), A(line(3.5, 3.5, 20.5, 20.5)), cat="status")
-icon("radar", "spin", P(circle(12, 12, 9), role="solid"), P(circle(12, 12, 4.75), role="cut"),
-     A(line(12, 12, 17.4, 6.6), role="cut"), P(dot(9.4, 14.1), role="cut"), cat="status")
+icon("radar", "spin",
+     P(arc(12, 12, 9, -30, 300)), P(arc(12, 12, 5.25, -25, 295)),
+     K(circle(12, 12, 1.5)),
+     A(line(12, 12, 18.4, 5.6)), cat="status")
 icon("radiation", "spin", K(circle(12, 12, 1.5)),
      *[A(rotate_at("M9.4 7.5 7 3.4A9.5 9.5 0 0 0 2.5 11.3H7.2A4.8 4.8 0 0 1 9.4 7.5Z", a), role="solid") for a in (0, 120, 240)],
      cat="status")

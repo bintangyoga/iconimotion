@@ -5,8 +5,8 @@ export const TagsIcon = /* @__PURE__ */ createIcon({
   category: "commerce",
   accent: "tilt",
   nodes: [
-    { d: "M15 4.5L19.94 9.44Q21 10.5 19.94 11.56L15 16.5" },
-    { d: "M6.5 4.5L8.5 4.5Q10 4.5 11.06 5.56L16.94 11.44Q18 12.5 16.94 13.56L12.56 17.94Q11.5 19 10.44 17.94L4.06 11.56Q3 10.5 3 9L3 6Q3 4.5 4.5 4.5Z", accent: true, shape: "solid" },
-    { d: "M6.75 8.25h.01", accent: true, shape: "cut" },
+    { d: "M14.5 4.5L19.94 9.94Q21 11 19.94 12.06L14.5 17.5" },
+    { d: "M6.25 5.5L8 5.5Q9.5 5.5 10.56 6.56L15.94 11.94Q17 13 15.94 14.06L11.56 18.44Q10.5 19.5 9.44 18.44L4.06 13.06Q3 12 3 10.5L3 7Q3 5.5 4.5 5.5Z", accent: true, shape: "solid" },
+    { d: "M7 9.5h.01", accent: true, shape: "cut" },
   ],
 });

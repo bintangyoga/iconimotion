@@ -5,9 +5,11 @@ export const KayakIcon = /* @__PURE__ */ createIcon({
   category: "sports",
   accent: "wiggle",
   nodes: [
-    { d: "M2.5 14.5A20 20 0 0 1 21.5 14.5A20 20 0 0 1 2.5 14.5Z", shape: "solid" },
-    { d: "M8.3 17.3L15.7 7.2", accent: true },
-    { d: "M18.77 2.78A1.4 2.5 36 1 1 15.83 6.82A1.4 2.5 36 1 1 18.77 2.78", accent: true, shape: "solid" },
-    { d: "M8.17 17.18A1.4 2.5 36 1 1 5.23 21.22A1.4 2.5 36 1 1 8.17 17.18", accent: true, shape: "solid" },
+    { d: "M2.5 14c4.5 1.75 14.5 1.75 19 0-1.5 3.75-5.25 5.75-9.5 5.75S4 17.75 2.5 14Z", shape: "solid" },
+    { d: "M11.5 3.75a1.75 1.75 0 1 1 0 3.5a1.75 1.75 0 1 1 0 -3.5", shape: "solid" },
+    { d: "M11.5 9L11.5 13" },
+    { d: "M5.75 12.25L17.25 7", accent: true },
+    { d: "M7.19 11.62A1.3 2.4 66 1 1 2.81 13.58A1.3 2.4 66 1 1 7.19 11.62", accent: true, shape: "solid" },
+    { d: "M20.19 5.67A1.3 2.4 66 1 1 15.81 7.63A1.3 2.4 66 1 1 20.19 5.67", accent: true, shape: "solid" },
   ],
 });

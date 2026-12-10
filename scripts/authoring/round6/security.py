@@ -24,12 +24,22 @@ icon("key-round", "wiggle", P(scale_at(_security_key_round, .88), role="solid"),
      P(scale_at(circle(16.5, 7.5, .6), .88), role="cut"), cat="security")
 icon("key-square", "wiggle", P(rect(7.5, 2.75, 9, 8, 2.5), role="solid"), P(circle(12, 6.75, 1.4), role="hole"),
      P(line(12, 10.75, 12, 21)), A(line(12, 15.25, 15, 15.25)), A(line(12, 18.5, 14.5, 18.5)), cat="security")
-icon("key-skeleton", "wiggle", P(circle(6.5, 12, 3.5)), P(line(10, 12, 20.5, 12)),
-     A(poly((20.5, 12), (20.5, 17), (17.5, 17), (17.5, 12), r=.8), role="solid"), A(line(13.5, 12, 13.5, 15.5)), cat="security")
+icon("key-skeleton", "wiggle", P(circle(6.5, 12, 3.5), role="line"), P(line(10, 12, 20.5, 12)), P(line(12.5, 10, 12.5, 14)),
+     A(line(20.5, 12, 20.5, 16.5)), A(line(17, 12, 17, 15.5)), cat="security")
 icon("keychain", "swing", P(circle(7.5, 7.5, 4), role="line"),
      A(circle(13.75, 13.75, 3), role="solid"), A(dot(13.75, 13.75), role="cut"), A(line(15.9, 15.9, 20.5, 20.5)), A(line(18.5, 18.5, 20.5, 16.5)), cat="security")
-icon("key-reset", "spin", P(circle(9.5, 14.5, 2.75)), P(line(11.45, 12.55, 16, 8)), P(line(14, 10, 15.75, 11.75)),
-     A("M3.6 9.5A8.5 8.5 0 0 1 19.6 8"), A(chev((20.25, 4.25), (19.6, 8), (15.9, 7.4))), cat="security")
+
+
+def _security_arrowhead(cx, cy, rad, ang, size=2.6, spread=42):
+    """Chevron at the end of a clockwise arc of circle (cx, cy, rad) that ends at angle ang."""
+    tip = (cx + rad * math.cos(math.radians(ang)), cy + rad * math.sin(math.radians(ang)))
+    back = ang - 90
+    p = [(tip[0] + size * math.cos(math.radians(back + sp)), tip[1] + size * math.sin(math.radians(back + sp))) for sp in (-spread, spread)]
+    return poly(p[0], tip, p[1], r=.6)
+
+
+icon("key-reset", "spin", P(circle(9, 15, 3)), P(line(11.12, 12.88, 16, 8)), P(line(14.25, 9.75, 16.25, 11.75)),
+     A(arc(12, 12, 8.75, 165, 300)), A(_security_arrowhead(12, 12, 8.75, 300)), cat="security")
 icon("keyhole", "pulse", P(circle(12, 12, 9), role="solid"),
      A("M10.63 12.13A2.75 2.75 0 1 1 13.38 12.13L14.25 16.5H9.75Z", role="cut"), cat="security")
 
@@ -52,8 +62,9 @@ icon("shield-eye", "blink", P(SHIELD, role="solid"),
 icon("password", "pulse", P(rect(2.5, 7, 19, 10, 3), role="solid"),
      A(circle(6.75, 12, .7), role="cut"), A(circle(10.25, 12, .7), role="cut"), A(circle(13.75, 12, .7), role="cut"),
      P(line(17.5, 9.75, 17.5, 14.25), role="cut"), cat="security")
-icon("otp", "pulse", P(rect(2.5, 8.25, 5, 7.5, 1.5)), P(rect(9.5, 8.25, 5, 7.5, 1.5)), P(rect(16.5, 8.25, 5, 7.5, 1.5)),
-     A(dot(5, 12)), A(dot(12, 12)), A(line(19, 10.5, 19, 13.5)), cat="security")
+icon("otp", "pulse", P("M13.5 5.5a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13a3 3 0 0 0 3 3h4.5a3 3 0 0 0 3-3v-1"), P(line(6.75, 18, 9.25, 18)),
+     P(rect(9.5, 7.5, 12, 8, 2.5), role="solid"),
+     *[A(dot(x, 11.5), role="cut") for x in (12.75, 15.5, 18.25)], cat="security")
 icon("two-factor", "redraw", P(rect(4, 2.5, 9.5, 17, 2.5), role="solid"), P(line(7.5, 16.5, 10, 16.5), role="cut"),
      P(circle(17.5, 16.5, 4)), A(poly((15.75, 16.6), (17, 17.85), (19.25, 15.35), r=.6)), cat="security")
 _security_passkey_body = "M3 20.5a6 6 0 0 1 11.5-2.4"
@@ -79,8 +90,8 @@ icon("dome-camera", "blink", P(rect(3, 4, 18, 4, 1.5)), P("M5.5 8v2.5a6.5 6.5 0 
 icon("siren", "pulse", P("M7 18v-5.5a5 5 0 0 1 10 0V18", role="solid"), P(line(12, 13, 12, 18), role="cut"),
      P(rect(4.5, 18, 15, 3, 1.2)),
      *[A(d) for d in rays(12, 12.5, 7.25, 8.75, (-180, -135, -90, -45, 0))], cat="security")
-icon("motion-sensor", "redraw", P("M8.25 20.5a3.75 3.75 0 0 1 7.5 0Z", role="solid"), P(line(4, 20.5, 20, 20.5)),
-     A(arc(12, 20.5, 7, -145, -35)), A(arc(12, 20.5, 10.5, -145, -35)), cat="security")
+icon("motion-sensor", "redraw", P("M3.5 8.5a3.5 3.5 0 0 1 0 7Z", role="solid"),
+     A(arc(3.5, 12, 7, -40, 40)), A(arc(3.5, 12, 11, -38, 38)), A(arc(3.5, 12, 15, -34, 34)), cat="security")
 icon("house-lock", "lift", P(poly((11.5, 19.5), (5.5, 19.5), (5.5, 10.25), r=RS)), P(line(18.5, 10.25, 18.5, 12)),
      P(chev((3.5, 11.5), (12, 4.5), (20.5, 11.5))),
      A(_security_badge_body, role="solid"), A(_security_badge_shackle), cat="security")
@@ -88,9 +99,8 @@ icon("user-lock", "lift", P(USER_BODY), P(USER_HEAD),
      A(rect(15.75, 10, 6, 4.75, 1.25), role="solid"), A("M17.25 10V8.75a1.5 1.5 0 0 1 3 0V10"), cat="security")
 icon("security-guard", "lift", P("M5 20.5a7 7 0 0 1 14 0"), P("M9 9a3 3 0 0 0 6 0"),
      A(line(7.5, 9, 16.5, 9)), A(poly((9, 9), (9, 6.25), (12, 4.5), (15, 6.25), (15, 9), r=1), role="solid"), cat="security")
-icon("key-card", "redraw", P(rect(3, 5.5, 18, 13, 2.5), role="solid"), P(rect(6, 8.5, 4.5, 3.5, 1), role="cut"),
-     P(line(6, 15.5, 9.5, 15.5), role="cut"),
-     A(arc(12.5, 12, 3, -45, 45), role="cut"), A(arc(12.5, 12, 6, -45, 45), role="cut"), cat="security")
+icon("key-card", "redraw", P(rect(2.5, 5.5, 19, 13, 2.5), role="solid"), P(rect(5.5, 9.5, 4.5, 5, 1.2), role="cut"),
+     A(arc(11.5, 12, 3.25, -45, 45), role="cut"), A(arc(11.5, 12, 6.5, -40, 40), role="cut"), cat="security")
 icon("smart-lock", "pulse", P(rect(6.5, 2.5, 11, 19, 3), role="solid"),
      A(dot(10, 6.5), role="cut"), A(dot(14, 6.5), role="cut"), A(dot(10, 9.75), role="cut"), A(dot(14, 9.75), role="cut"),
      P(circle(12, 16, 2.25), role="cut"), cat="security")

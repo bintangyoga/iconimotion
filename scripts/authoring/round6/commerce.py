@@ -23,9 +23,9 @@ icon("cart-minus", "pulse", P(CART, role="solid"), *[P(d) for d in _commerce_whe
 icon("basket-plus", "turn", *[P(d) for d in _commerce_basket], A(line(12, 12.25, 12, 17.25)), A(line(9.5, 14.75, 14.5, 14.75)), cat="commerce")
 
 # parcels and delivery
-icon("package-open", "lid", P(rect(4.5, 10.5, 15, 10, 2), role="solid"), P(line(10, 14, 14, 14), role="cut"),
-     A(poly((4.5, 10.5), (11.5, 10.5), (9.5, 5.5), (3, 5.5), closed=True, r=1)),
-     A(poly((12.5, 10.5), (19.5, 10.5), (21, 5.5), (14.5, 5.5), closed=True, r=1)), cat="commerce")
+icon("package-open", "lid", P(rect(4.5, 11, 15, 9.5, 2), role="solid"), P(line(12, 11, 12, 15), role="cut"),
+     A(poly((4.5, 11), (2.75, 6.5), (9, 6.5), (11.25, 11), r=1)),
+     A(poly((19.5, 11), (21.25, 6.5), (15, 6.5), (12.75, 11), r=1)), cat="commerce")
 icon("package-search", "tilt", *[P(d) for d in _commerce_small_pkg], A(circle(16.5, 16.5, 2.75)), A(line(18.5, 18.5, 20.75, 20.75)), cat="commerce")
 icon("package-clock", "hand", *[P(d) for d in _commerce_small_pkg], P(circle(17.25, 17.25, 3.75)), A(poly((17.25, 15.25), (17.25, 17.25), (18.75, 18.25), r=.6)), cat="commerce")
 icon("boxes", "lift",
@@ -46,8 +46,8 @@ icon("scan-barcode", "redraw", P(poly((4, 8.5), (4, 4), (8.5, 4), r=RS)), P(poly
      A(line(8, 8.5, 8, 15.5)), A(line(11, 8.5, 11, 15.5)), A(line(13.5, 8.5, 13.5, 15.5)), A(line(16, 8.5, 16, 15.5)), cat="commerce")
 
 # tags, cards and offers
-icon("tags", "tilt", P(poly((15, 4.5), (21, 10.5), (15, 16.5), r=1.5)),
-     A(poly((3, 4.5), (10, 4.5), (18, 12.5), (11.5, 19), (3, 10.5), closed=True, r=1.5)), A(dot(6.75, 8.25), role="cut"), cat="commerce")
+icon("tags", "tilt", P(poly((14.5, 4.5), (21, 11), (14.5, 17.5), r=1.5)),
+     A(poly((3, 5.5), (9.5, 5.5), (17, 13), (10.5, 19.5), (3, 12), closed=True, r=1.5)), A(dot(7, 9.5), role="cut"), cat="commerce")
 icon("tag-percent", "tilt", P(_commerce_tag), A(line(14.5, 7.5, 7.5, 14.5)), A(dot(8, 8)), A(dot(14, 14)), cat="commerce")
 icon("flash-sale", "pop", P(_commerce_tag), A(place(_commerce_zap, .44, 11, 11.25), role="cut"), cat="commerce")
 icon("gift-card", "pop", P(rect(2.5, 5.5, 19, 13, 2.5)), P(line(8.5, 5.5, 8.5, 18.5)), P(line(2.5, 12, 21.5, 12)),
@@ -60,8 +60,9 @@ icon("cash-register", "nudge-down", P(rect(8.5, 3.5, 7, 4, 1.2)), P(line(12, 7.5
      P(poly((4.5, 15.5), (6, 9.5), (18, 9.5), (19.5, 15.5), closed=True, r=1.2), role="solid"),
      P(dot(9, 12.5), role="cut"), P(dot(12, 12.5), role="cut"), P(dot(15, 12.5), role="cut"),
      A(rect(3, 15.5, 18, 5, 1.5), role="solid"), A(line(10.5, 18, 13.5, 18), role="cut"), cat="commerce")
-icon("pos-terminal", "nudge-up", P(rect(5.5, 8, 13, 13, 2.5), role="solid"), P(rect(8.5, 11, 7, 3.5, 1), role="cut"),
-     P(dot(9, 17.75), role="cut"), P(dot(12, 17.75), role="cut"), P(dot(15, 17.75), role="cut"),
-     A(poly((8, 8), (8, 3.5), (16, 3.5), (16, 8), r=1)), cat="commerce")
+icon("pos-terminal", "nudge-up",
+     P(rect(6, 8, 12, 13, 2.5), role="solid"), P(rect(8.75, 10.75, 6.5, 3, 1), role="cut"),
+     *[P(dot(x, y), role="cut") for y in (16.25, 18.5) for x in (9, 12, 15)],
+     A(poly((8.5, 8), (8.5, 3.5), (15.5, 3.5), (15.5, 8), r=1)), A(line(8.5, 5.75, 15.5, 5.75)), cat="commerce")
 icon("review", "pop", P(MSG_SQ), A(place(star(), .44, 12.5, 10.6), role="cut"), cat="commerce")
 icon("hanger", "swing", A("M12 11V9.75a2.25 2.25 0 1 0-2.25-2.25"), A(poly((12, 11), (21, 18), (3, 18), closed=True, r=1.5)), cat="commerce")

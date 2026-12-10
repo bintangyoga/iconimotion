@@ -38,11 +38,10 @@ icon("mirror", "pulse",
      P(ellipse(12, 10, 6, 7.5), role="solid"),
      P(line(12, 17.5, 12, 20.5)), P(line(8.5, 20.5, 15.5, 20.5)),
      A(line(9, 9, 11, 6.5), role="cut"), A(line(9.25, 12.5, 13.5, 7.25), role="cut"), cat="household")
-_household_vac_top = [line(10.25, 3, 14.25, 3), line(12.25, 3, 12.25, 6), rect(10, 6, 4.5, 9, 2.25), line(12.25, 15, 12.25, 17)]
 icon("vacuum", "wiggle",
-     P(rotate_at(_household_vac_top[0], 14, 12.25, 17)), P(rotate_at(_household_vac_top[1], 14, 12.25, 17)),
-     P(rotate_at(_household_vac_top[2], 14, 12.25, 17), role="solid"), P(rotate_at(_household_vac_top[3], 14, 12.25, 17)),
-     A(rect(6, 17, 12, 3.5, 1.5), role="solid"), cat="household")
+     P(rect(3, 13, 9.5, 7.5, 3), role="solid"), P(dot(7.75, 16.75), role="cut"),
+     P("M9.5 13V9a4.25 4.25 0 0 1 8.5 0v10"),
+     A(line(15, 20.5, 21, 20.5)), cat="household")
 _household_broom = [(line(12, 2.5, 12, 12.5), None),
              (poly((9, 12.5), (15, 12.5), (17.5, 21), (6.5, 21), closed=True, r=1.2), "solid"),
              (line(10.5, 15.5, 10, 21), "cut"), (line(13.5, 15.5, 14, 21), "cut")]
@@ -60,9 +59,9 @@ icon("dishwasher", "lift",
      P(rect(4, 3, 16, 18, 2.5), role="solid"), P(line(4, 8, 20, 8), role="cut"), P(line(9.5, 5.5, 14.5, 5.5), role="cut"),
      A(circle(10, 15, 2.5), role="cut"), A(circle(15.25, 16.75, 1.25), role="cut"), A(circle(15, 11.75, 1), role="cut"), cat="household")
 icon("toaster", "lift",
+     A(rect(6.5, 4, 5, 5.5, 1.5), role="solid"), A(rect(12.5, 4, 5, 5.5, 1.5), role="solid"),
      P(rect(3.5, 9.5, 17, 11, 3), role="solid"), P(line(15.5, 13.5, 17.5, 13.5), role="cut"),
-     A("M6.5 10V5.5A1.5 1.5 0 0 1 8 4h2a1.5 1.5 0 0 1 1.5 1.5V10"),
-     A("M12.5 10V5.5A1.5 1.5 0 0 1 14 4h2a1.5 1.5 0 0 1 1.5 1.5V10"), cat="household")
+     P(line(7, 9.5, 17, 9.5), role="cut"), cat="household")
 icon("blender", "spin",
      P(poly((6.5, 3.5), (17.5, 3.5), (16, 13.5), (8, 13.5), closed=True, r=1.2), role="solid"),
      P(rect(6.5, 15.5, 11, 5.5, 1.5), role="solid"), P(dot(12, 18.25), role="cut"),
@@ -145,15 +144,14 @@ icon("bucket", "swing",
      P(line(6, 13, 18, 13), role="cut"),
      A("M4.5 9A7.5 6 0 0 1 19.5 9"), cat="household")
 icon("spray-bottle", "pulse",
-     P(rect(6.5, 3.5, 7.5, 4, 1.2), role="solid"), P(line(14, 5.5, 15.5, 5.5)),
-     P(line(10.25, 7.5, 10.25, 10)), P(rect(6, 10, 8.5, 10.5, 2.5), role="solid"),
-     A(dot(18, 3.5)), A(dot(18.75, 5.5)), A(dot(18, 7.5)), cat="household")
+     P(rect(5.5, 3.5, 8.5, 4, 1.5), role="solid"), P(line(14, 5.5, 15.5, 5.5)),
+     P(line(9.75, 7.5, 9.75, 10)), P(line(12.5, 7.5, 13.5, 9.5)), P(rect(5, 10, 9.5, 10.5, 2.5), role="solid"),
+     A(dot(18.5, 3.5)), A(dot(19.25, 5.5)), A(dot(18.5, 7.5)), cat="household")
 icon("smoke-detector", "lift",
-     P(line(3, 4, 21, 4)), P("M5 4h14v2.5a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3Z", role="solid"), P(dot(12, 6.5), role="cut"),
-     A(wave(14, 6, 18, 1, 4)), A(wave(18, 7.5, 16.5, 1, 3)), cat="household")
+     P(line(3, 4, 21, 4)), P("M5.5 4h13v1.5a4 4 0 0 1-4 4h-5a4 4 0 0 1-4-4Z", role="solid"), P(dot(12, 6.25), role="cut"),
+     A("M9 20.5c-1.5-1.25-1.5-2.75 0-4s1.5-2.75 0-4"), A("M15 20.5c-1.5-1.25-1.5-2.75 0-4s1.5-2.75 0-4"), cat="household")
 icon("pillow", "bounce",
-     P("M5 6c2-1 4.5-1.5 7-1.5S17 5 19 6c1 2 1.5 4 1.5 6s-.5 4-1.5 6c-2 1-4.5 1.5-7 1.5S7 19 5 18c-1-2-1.5-4-1.5-6S4 8 5 6Z", role="solid"),
-     P(dot(12, 12), role="cut"), cat="household")
+     P("M4 6.5Q12 8.5 20 6.5Q18.5 12 20 17.5Q12 15.5 4 17.5Q5.5 12 4 6.5Z", role="solid"), cat="household")
 icon("candle", "wiggle",
      P(rect(8.5, 10.5, 7, 10, 1.5), role="solid"), P(line(12, 8.5, 12, 10.5)),
      P(line(10.75, 13.5, 10.75, 15.5), role="cut"),

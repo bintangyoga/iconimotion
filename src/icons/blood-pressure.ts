@@ -5,10 +5,10 @@ export const BloodPressureIcon = /* @__PURE__ */ createIcon({
   category: "health",
   accent: "needle",
   nodes: [
-    { d: "M5 12.5H10a2 2 0 0 1 2 2V18.5a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V14.5a2 2 0 0 1 2 -2Z", shape: "solid" },
-    { d: "M5.5 15.5L9.5 15.5", shape: "cut" },
-    { d: "M15.5 13.5V15a2.5 2.5 0 0 1-2.5 2.5h-1" },
-    { d: "M15.5 3.5a5 5 0 1 1 0 10a5 5 0 1 1 0 -10", shape: "inset" },
-    { d: "M15.5 8.5L17.75 6.25", accent: true, shape: "cut" },
+    { d: "M5.5 11.5H10.5a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H5.5a2.5 2.5 0 0 1 -2.5 -2.5V14a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
+    { d: "M5.75 16L10.25 16", shape: "cut" },
+    { d: "M13 16h2a1.5 1.5 0 0 0 1.5-1.5V12.5" },
+    { d: "M16.5 3.25a4.5 4.5 0 1 1 0 9a4.5 4.5 0 1 1 0 -9", shape: "solid" },
+    { d: "M16.5 7.75L18.25 6", accent: true, shape: "cut" },
   ],
 });

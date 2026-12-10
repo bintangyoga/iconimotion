@@ -7,18 +7,17 @@ _music_violin = [
     (line(12, 3.5, 12, 8.6), None),
     ("M12 3.5a1.4 1.4 0 1 1 1.4 1.4", None),
     (line(10.5, 17.8, 13.5, 17.8), "cut"),
-    (line(12, 9.5, 12, 15.5), "cut"),
 ]
-icon("violin", "wiggle", *[P(move(rotate_at(d, 40, 12, 12.5), 1.2, .6), role=r) for d, r in _music_violin],
-     A(line(3.2, 12.4, 10.8, 3.4)), A(line(4.3, 12.8, 2.8, 11.6)), cat="music")
+icon("violin", "wiggle", *[P(move(rotate_at(d, 40, 12, 12.5), -1.3, -1.1), role=r) for d, r in _music_violin],
+     A(line(20.8, 10.6, 13.2, 19.6)), cat="music")
 
 _music_banjo = [
-    (circle(12, 15.2, 5.6), "solid"),
-    (line(12, 3.8, 12, 9.6), None),
-    (rect(10.7, 1.4, 2.6, 2.4, .8), None),
-    (line(10, 17.2, 14, 17.2), "cut"),
+    (circle(12, 15.25, 5.75), "solid"),
+    (circle(12, 15.25, 3), "cut"),
+    (line(12, 3.5, 12, 9.5), None),
 ]
-icon("banjo", "wiggle", *[P(rotate_at(d, 40), role=r) for d, r in _music_banjo], cat="music")
+icon("banjo", "wiggle", *[P(move(rotate_at(d, 40), .4, -.5), role=r) for d, r in _music_banjo],
+     K(move(rotate_at(rect(10.9, 2.1, 2.2, 2.2, .8), 40), .4, -.5)), cat="music")
 
 _music_eguitar = [
     (poly((11, 12.6), (8.6, 9.6), (7.6, 11.6), (7, 16.6), (8.8, 20.6), (15.2, 20.6), (17, 16.6), (16.2, 13), (15.2, 10.4), (13, 12.6),
@@ -47,11 +46,12 @@ icon("saxophone", "tilt",
      A(move(dot(9.75, 10.5), -1.25, -.5), role="cut"), A(move(dot(9.75, 13.75), -1.25, -.5), role="cut"), cat="music")
 
 _music_flute = [
-    (rect(2.5, 9.5, 19, 5, 2.5), "solid"),
-    (line(7, 9.5, 7, 14.5), "cut"),
+    (rect(1.75, 10, 20.5, 4, 1.2), "solid"),
+    (line(6, 10, 6, 14), "cut"),
+    (line(18.5, 10, 18.5, 14), "cut"),
 ]
-icon("flute", "pulse", *[P(rotate_at(d, -35), role=r) for d, r in _music_flute],
-     *[A(rotate_at(dot(x, 12), -35), role="cut") for x in (11, 14, 17)], cat="music")
+icon("flute", "pulse", *[P(rotate_at(d, -40), role=r) for d, r in _music_flute],
+     *[A(rotate_at(dot(x, 12), -40), role="cut") for x in (9.5, 12.5, 15.5)], cat="music")
 
 icon("clarinet", "pulse",
      P(poly((10, 3.5), (14, 3.5), (14, 16), (16, 20.5), (8, 20.5), (10, 16), closed=True, r=1.2), role="solid"),
@@ -90,9 +90,9 @@ icon("maracas", "wiggle",
      A(mirror_x(rotate_at(_music_maraca[0], -25, 8.25, 7.75)), role="solid"), A(mirror_x(_music_maraca[1])), cat="music")
 
 icon("xylophone", "swing",
-     P(line(7, 9, 5, 20.5)), P(line(17, 9, 19, 20.5)),
-     P(line(5, 11, 19, 11)), P(line(4.25, 14.75, 19.75, 14.75)), P(line(3.5, 18.5, 20.5, 18.5)),
-     A(line(9.5, 8, 15.5, 4)), A(circle(17.4, 3.75, 1.4), role="solid"), cat="music")
+     P(line(7.25, 9.5, 5.5, 21)), P(line(16.75, 9.5, 18.5, 21)),
+     P(rect(6, 7.75, 12, 1.5, .75), role="solid"), P(rect(4.75, 12.25, 14.5, 1.5, .75), role="solid"), P(rect(3.5, 16.75, 17, 1.5, .75), role="solid"),
+     A(line(6.5, 3.5, 13.5, 4.75)), A(circle(15.5, 5, 1.25), role="solid"), cat="music")
 
 icon("gong", "swing",
      P(poly((4, 21), (4, 3.5), (20, 3.5), (20, 21), r=1.5)),
@@ -111,8 +111,8 @@ icon("kalimba", "pulse",
 # ---------- keys & gear ----------
 icon("accordion", "pulse",
      P(rect(2.5, 4.5, 4.5, 15, 1.5), role="solid"), P(rect(17, 4.5, 4.5, 15, 1.5), role="solid"),
-     A(poly((7, 6.5), (9.5, 5), (12, 6.5), (14.5, 5), (17, 6.5), r=.6)), A(poly((7, 17.5), (9.5, 19), (12, 17.5), (14.5, 19), (17, 17.5), r=.6)),
-     A(line(9.5, 5, 9.5, 19)), A(line(14.5, 5, 14.5, 19)), cat="music")
+     A(poly((7, 6.5), (9.5, 5), (12, 6.5), (14.5, 5), (17, 6.5), (17, 17.5), (14.5, 19), (12, 17.5), (9.5, 19), (7, 17.5), closed=True, r=.6), role="solid"),
+     A(line(9.5, 5, 9.5, 19), role="cut"), A(line(14.5, 5, 14.5, 19), role="cut"), cat="music")
 
 icon("keyboard-music", "nudge-down",
      P(rect(2.5, 5.5, 19, 13, 2.5), role="solid"),

@@ -16,10 +16,10 @@ def _files_folder(*nodes, accent, name):
 
 
 # ---------- file types ----------
-_files_file(P(rect(7.5, 11.25, 9, 7.25, 1.2)), A(line(7.5, 14.75, 16.5, 14.75), role="cut"), A(line(11.25, 11.25, 11.25, 18.5), role="cut"), accent="redraw", name="file-spreadsheet")
+_files_file(*[A(line(x, y, x + 2.5, y), role="cut") for y in (13.5, 17) for x in (8, 13.5)], accent="redraw", name="file-spreadsheet")
 _files_file(P(circle(10, 16.75, 1.75), role="cut"), P(line(11.75, 16.75, 11.75, 11.25)), A("M11.75 11.25c0 1.6 2.75 1.9 2.75 4"), accent="tilt", name="file-audio")
 _files_file(A(poly((10, 11.75), (15, 14.75), (10, 17.75), closed=True, r=.8), role="cut"), accent="nudge-right", name="file-video")
-_files_file(P(line(9, 6.5, 10.5, 6.5)), P(line(10.5, 9.5, 12, 9.5)), A(rect(8.75, 12.25, 3.5, 5, 1.2), role="cut"), accent="lift", name="file-archive")
+_files_file(P(line(8, 6.5, 10, 6.5), role="cut"), P(line(10, 9.5, 12, 9.5), role="cut"), P(line(8, 12.5, 10, 12.5), role="cut"), A(rect(7.75, 15, 4.5, 3.5, 1.2), role="cut"), accent="lift", name="file-archive")
 _files_file(A(place(_files_brace, .42, 12, 14.75)), A(place(mirror_x(_files_brace), .42, 12, 14.75)), accent="pulse", name="file-json")
 _files_file(A(chev((9, 12), (11.5, 14.5), (9, 17))), P(line(12.75, 17, 15.5, 17)), accent="nudge-right", name="file-terminal")
 
@@ -33,7 +33,7 @@ _files_file(A("M8.75 18v-1.25a3 3 0 0 1 3-3h3.5"), A(chev((13.25, 11.5), (15.25,
 _files_file(A("M10 13a2 2 0 1 1 2.8 1.83c-.48.24-.8.72-.8 1.27v.4"), A(dot(12, 18.5)), accent="tilt", name="file-question")
 _files_file(A(line(12, 11.5, 12, 15)), A(dot(12, 17.75)), accent="wiggle", name="file-warning")
 _files_file(P(line(12, 10.5, 12, 14.5)), P(line(10, 12.5, 14, 12.5)), A(line(10, 17.5, 14, 17.5)), accent="pulse", name="file-diff")
-_files_file(P(circle(12, 11.5, 1.5), role="hole"), A("M9 18.5a3 3 0 0 1 6 0", role="cut"), accent="lift", name="file-user")
+_files_file(P(circle(12, 13, 1.75), role="cut"), A("M8.5 20.5a3.5 2.5 0 0 1 7 0", role="cut"), accent="lift", name="file-user")
 
 # ---------- files with a badge ----------
 icon("file-clock", "hand", P(_files_open), P(FOLD), P(circle(16.5, 16.5, 4)), A(poly((16.5, 14.5), (16.5, 16.5), (17.75, 17.25), r=.6)), cat="files")

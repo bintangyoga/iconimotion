@@ -5,11 +5,11 @@ export const OtpIcon = /* @__PURE__ */ createIcon({
   category: "security",
   accent: "pulse",
   nodes: [
-    { d: "M4 8.25H6a1.5 1.5 0 0 1 1.5 1.5V14.25a1.5 1.5 0 0 1 -1.5 1.5H4a1.5 1.5 0 0 1 -1.5 -1.5V9.75a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
-    { d: "M11 8.25H13a1.5 1.5 0 0 1 1.5 1.5V14.25a1.5 1.5 0 0 1 -1.5 1.5H11a1.5 1.5 0 0 1 -1.5 -1.5V9.75a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
-    { d: "M18 8.25H20a1.5 1.5 0 0 1 1.5 1.5V14.25a1.5 1.5 0 0 1 -1.5 1.5H18a1.5 1.5 0 0 1 -1.5 -1.5V9.75a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
-    { d: "M5 12h.01", accent: true, shape: "cut" },
-    { d: "M12 12h.01", accent: true, shape: "cut" },
-    { d: "M19 10.5L19 13.5", accent: true, shape: "cut" },
+    { d: "M13.5 5.5a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13a3 3 0 0 0 3 3h4.5a3 3 0 0 0 3-3v-1" },
+    { d: "M6.75 18L9.25 18" },
+    { d: "M12 7.5H19a2.5 2.5 0 0 1 2.5 2.5V13a2.5 2.5 0 0 1 -2.5 2.5H12a2.5 2.5 0 0 1 -2.5 -2.5V10a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
+    { d: "M12.75 11.5h.01", accent: true, shape: "cut" },
+    { d: "M15.5 11.5h.01", accent: true, shape: "cut" },
+    { d: "M18.25 11.5h.01", accent: true, shape: "cut" },
   ],
 });

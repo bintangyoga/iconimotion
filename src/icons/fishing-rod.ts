@@ -5,8 +5,9 @@ export const FishingRodIcon = /* @__PURE__ */ createIcon({
   category: "sports",
   accent: "swing",
   nodes: [
-    { d: "M4 20.5 14.5 6.5c1-1.3 2.4-2 4-2" },
-    { d: "M8.25 16.15a1.6 1.6 0 1 1 0 3.2a1.6 1.6 0 1 1 0 -3.2", shape: "solid" },
-    { d: "M18.5 4.5v9.5a2 2 0 0 1-4 0", accent: true },
+    { d: "M4 20.5L16.5 4" },
+    { d: "M9.75 14.75a1.75 1.75 0 1 1 0 3.5a1.75 1.75 0 1 1 0 -3.5", shape: "solid" },
+    { d: "M16.5 4c1.75 0 3 1.25 3 3v6", accent: true },
+    { d: "M19.5 13v1.25a1.75 1.75 0 0 1-3.5 0", accent: true },
   ],
 });

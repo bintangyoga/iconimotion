@@ -5,10 +5,11 @@ export const FluteIcon = /* @__PURE__ */ createIcon({
   category: "music",
   accent: "pulse",
   nodes: [
-    { d: "M4.83 13.97L16.3 5.94A2.5 2.5 -35 0 1 19.78 6.55L19.78 6.55A2.5 2.5 -35 0 1 19.17 10.03L7.7 18.06A2.5 2.5 -35 0 1 4.22 17.45L4.22 17.45A2.5 2.5 -35 0 1 4.83 13.97Z", shape: "solid" },
-    { d: "M6.47 12.82L9.34 16.92", shape: "cut" },
-    { d: "M11.18 12.57L11.19 12.57", accent: true, shape: "cut" },
-    { d: "M13.64 10.85L13.65 10.85", accent: true, shape: "cut" },
-    { d: "M16.1 9.13L16.1 9.13", accent: true, shape: "cut" },
+    { d: "M3.78 16.29L17.65 4.65A1.2 1.2 -40 0 1 19.34 4.8L20.37 6.02A1.2 1.2 -40 0 1 20.22 7.71L6.35 19.35A1.2 1.2 -40 0 1 4.66 19.2L3.63 17.98A1.2 1.2 -40 0 1 3.78 16.29Z", shape: "solid" },
+    { d: "M6.12 14.32L8.69 17.39", shape: "cut" },
+    { d: "M15.69 6.29L18.26 9.35", shape: "cut" },
+    { d: "M10.08 13.61L10.09 13.6", accent: true, shape: "cut" },
+    { d: "M12.38 11.68L12.39 11.67", accent: true, shape: "cut" },
+    { d: "M14.68 9.75L14.69 9.74", accent: true, shape: "cut" },
   ],
 });

@@ -8,18 +8,24 @@ icon("ice-skate", "nudge-right",
      P(line(11, 7, 8.5, 7), role="cut"), P(line(8.5, 15.5, 8.5, 19)), P(line(16, 15.5, 16, 19)),
      A("M4 19h14.5a2 2 0 0 0 2-2"), cat="sports")
 _sports_ski = "M3 16 13.4 5.6c1-1 2.4-1.4 3.7-1"
-icon("ski", "nudge-up-right", P(_sports_ski), P(move(_sports_ski, 3.5, 3.5)),
-     P(rotate_at(rect(6, 9.25, 3, 4.5, 1.2), 45, 7.5, 11.5)), P(rotate_at(rect(9.5, 12.75, 3, 4.5, 1.2), 45, 11, 15)), cat="sports")
+icon("ski", "nudge-down-right",
+     A(circle(14.5, 4.75, 2)),
+     P(poly((16.25, 9.5), (12.5, 8), (9.5, 11), (12.75, 13.5), (11.5, 17), r=1.2)),
+     P(line(12.5, 8, 7.5, 12.5)), P(line(16.25, 9.5, 18, 16.25)),
+     P("M3 14.5 17.5 19.5a2 2 0 0 0 2.6-1.3"), cat="sports")
 icon("snowboard", "tilt", P(rotate_at(rect(8.75, 2.5, 6.5, 19, 3.25), 45), role="solid"),
      P(rotate_at(line(9.75, 8.5, 14.25, 8.5), 45), role="cut"), P(rotate_at(line(9.75, 15.5, 14.25, 15.5), 45), role="cut"), cat="sports")
 icon("surfboard", "wiggle", P(rotate_at("M12 2.5c3 3 4.2 7.5 4.2 11 0 4-1.9 7-4.2 7s-4.2-3-4.2-7c0-3.5 1.2-8 4.2-11Z", 35), role="solid"),
      P(rotate_at(line(12, 6.5, 12, 17), 35), role="cut"), cat="sports")
 _sports_blade = ellipse(12, 12, 1.4, 2.5)
-icon("kayak", "wiggle", P(lens(2.5, 14.5, 21.5, 14.5, 20)),
-     A(line(8.3, 17.3, 15.7, 7.2)), A(rotate_at(move(_sports_blade, 5.3, -7.2), 36, 17.3, 4.8), role="solid"),
-     A(rotate_at(move(_sports_blade, -5.3, 7.2), 36, 6.7, 19.2), role="solid"), cat="sports")
-icon("fishing-rod", "swing", P("M4 20.5 14.5 6.5c1-1.3 2.4-2 4-2"), P(circle(8.25, 17.75, 1.6)),
-     A("M18.5 4.5v9.5a2 2 0 0 1-4 0"), cat="sports")
+icon("kayak", "wiggle",
+     P("M2.5 14c4.5 1.75 14.5 1.75 19 0-1.5 3.75-5.25 5.75-9.5 5.75S4 17.75 2.5 14Z", role="solid"),
+     P(circle(11.5, 5.5, 1.75)), P(line(11.5, 9, 11.5, 13)),
+     A(line(5.75, 12.25, 17.25, 7)), A(rotate_at(ellipse(5, 12.6, 1.3, 2.4), 66, 5, 12.6), role="solid"),
+     A(rotate_at(ellipse(18, 6.65, 1.3, 2.4), 66, 18, 6.65), role="solid"), cat="sports")
+icon("fishing-rod", "swing",
+     P(line(4, 20.5, 16.5, 4)), P(circle(9.75, 16.5, 1.75), role="solid"),
+     A("M16.5 4c1.75 0 3 1.25 3 3v6"), A("M19.5 13v1.25a1.75 1.75 0 0 1-3.5 0"), cat="sports")
 _sports_carabiner = [
     ("M16.5 8a4.5 4.5 0 0 0-9 0v8a4.5 4.5 0 0 0 9 0", None),
     (line(16.5, 16, 14.75, 8.75), "accent"),
@@ -27,8 +33,9 @@ _sports_carabiner = [
 icon("carabiner", "swing", P(rotate_at(_sports_carabiner[0][0], 30)), A(rotate_at(_sports_carabiner[1][0], 30)), cat="sports")
 icon("yoga-mat", "nudge-right", P(circle(7.5, 14, 4.5), role="solid"), P(arc(7.5, 14, 1.75, -90, 200), role="cut"),
      P(poly((7.5, 18.5), (20.5, 18.5), (20.5, 15), (11.9, 15), r=1.2)), cat="sports")
-icon("jump-rope", "swing", P(rotate_at(rect(4.75, 3.5, 3.5, 7.5, 1.75), -15, 6.5, 7.25)), P(rotate_at(rect(15.75, 3.5, 3.5, 7.5, 1.75), 15, 17.5, 7.25)),
-     A("M7.2 11c-2.2 4.5-1.7 9.5 4.8 9.5s7-5 4.8-9.5"), cat="sports")
+icon("jump-rope", "swing",
+     P(rect(3.5, 14, 3.5, 7, 1.75), role="solid"), P(rect(17, 3, 3.5, 7, 1.75), role="solid"),
+     A("M5.25 14V8a3.5 3.5 0 0 1 7 0v8a3.5 3.5 0 0 0 7 0v-6"), cat="sports")
 icon("fencing", "wiggle", P(line(4.5, 19.5, 19.5, 4.5)), P(line(5.5, 15, 9, 18.5)),
      P(line(19.5, 19.5, 4.5, 4.5)), P(line(18.5, 15, 15, 18.5)), cat="sports")
 _sports_shoe = "M6.2 20.5 4.5 11a7.5 7.5 0 0 1 15 0l-1.7 9.5h-3.4l1.6-9.5a4 4 0 0 0-8 0l1.6 9.5Z"

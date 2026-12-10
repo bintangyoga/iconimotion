@@ -40,14 +40,15 @@ icon("smartwatch", "redraw", P(rect(6, 6.5, 12, 11, 3)), *[P(d) for d in _device
 icon("graphics-card", "spin", P(line(3, 3.5, 3, 20.5)), P("M3 6h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3", role="solid"),
      P(poly((7, 16), (7, 18.5), (15, 18.5), (15, 16), r=.8)), P(line(17.5, 9, 17.5, 13), role="cut"),
      A(circle(11, 11, 3), role="cut"), cat="devices")
-icon("circuit-board", "redraw", P(rect(3.5, 3.5, 17, 17, RB)), P(circle(8.5, 8.5, 1.5)), P(circle(15.5, 15.5, 1.5)),
-     A(poly((8.5, 10), (8.5, 12), (12, 15.5), (14, 15.5), r=1)), A(poly((15.5, 14), (15.5, 3.5), r=1)), cat="devices")
+icon("circuit-board", "redraw", P(rect(3.5, 3.5, 17, 17, RB), role="solid"),
+     P(circle(9, 9, 2), role="hole"), P(circle(15, 15, 2), role="hole"),
+     A("M11 9h3.5a2 2 0 0 0 2-2V3.5", role="cut"), A("M7.5 20.5V17a2 2 0 0 1 2-2H13", role="cut"), cat="devices")
 
 # ---------- storage & components ----------
-icon("usb", "nudge-up", P(line(12, 4, 12, 17)), P(circle(12, 18.75, 1.75)),
-     P(poly((12, 15), (7.5, 12), (7.5, 9.75), r=1.2)), P(circle(7.5, 8.25, 1.5)),
-     P(poly((12, 12.5), (16.5, 10), (16.5, 8.25), r=1.2)), P(rect(15, 5.25, 3, 3, .6)),
-     A(chev((9.75, 6), (12, 3.5), (14.25, 6))), cat="devices")
+icon("usb", "nudge-up", P(line(12, 6, 12, 17.5)), P(circle(12, 19.25, 1.75)),
+     P(poly((12, 16), (6.75, 13.5), (6.75, 12.25), r=1.2)), P(circle(6.75, 10.75, 1.5)),
+     P(poly((12, 13.5), (17.25, 11), (17.25, 10.25), r=1.2)), P(rect(15.75, 7.25, 3, 3, .6)),
+     A(chev((9.75, 5.5), (12, 3.25), (14.25, 5.5))), cat="devices")
 icon("usb-drive", "lift", P(poly((9, 8.5), (9, 3), (15, 3), (15, 8.5), r=1)), P(line(11, 5.75, 13, 5.75)),
      A(rect(6.5, 8.5, 11, 12.5, 3)), A(line(10, 16.5, 14, 16.5), role="cut"), cat="devices")
 icon("sd-card", "lift", A(poly((9.5, 3), (18, 3), (18, 21), (6, 21), (6, 6.5), closed=True, r=1.5)),
@@ -95,8 +96,8 @@ icon("joystick", "tilt", P(rect(4, 15, 16, 5.5, 2)), P(dot(16.5, 17.75), role="c
 icon("remote-control", "pulse", P(rect(7, 2.5, 10, 19, 3)),
      P(dot(10, 13.5), role="cut"), P(dot(14, 13.5), role="cut"), P(dot(10, 17), role="cut"), P(dot(14, 17), role="cut"),
      A(circle(12, 7.75, 2), role="cut"), cat="devices")
-icon("scanner", "nudge-down", P(rect(3, 11, 18, 8.5, 2.5)), P(line(4.5, 8.75, 19, 5)),
-     A(line(6.5, 15, 17.5, 15), role="cut"), cat="devices")
-icon("drone", "lift", A(rect(9, 9.5, 6, 5, 1.5)),
-     A(line(9.5, 10, 6.5, 6)), A(line(14.5, 10, 17.5, 6)), A(line(9.5, 14, 6.5, 18)), A(line(14.5, 14, 17.5, 18)),
-     A(line(3.5, 6, 9.5, 6)), A(line(14.5, 6, 20.5, 6)), A(line(3.5, 18, 9.5, 18)), A(line(14.5, 18, 20.5, 18)), cat="devices")
+icon("scanner", "nudge-down", P(rect(3, 11.5, 18, 8, 2.5), role="solid"), P(line(4, 8.5, 19.5, 4.25)),
+     P(dot(17, 15.5), role="cut"), A(line(6.5, 15.5, 12.5, 15.5), role="cut"), cat="devices")
+icon("drone", "lift", A(rect(9.5, 9.5, 5, 5, 1.5), role="solid"),
+     *[A(line(12 + sx * 2.5, 12 + sy * 2.5, 12 + sx * 3.6, 12 + sy * 3.6)) for sx in (-1, 1) for sy in (-1, 1)],
+     *[A(circle(12 + sx * 6, 12 + sy * 6, 2.75), role="line") for sx in (-1, 1) for sy in (-1, 1)], cat="devices")

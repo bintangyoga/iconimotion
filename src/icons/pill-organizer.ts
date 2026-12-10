@@ -3,14 +3,12 @@ import { createIcon } from "../core/createIcon";
 export const PillOrganizerIcon = /* @__PURE__ */ createIcon({
   name: "pill-organizer",
   category: "health",
-  accent: "pop",
+  accent: "lid",
   nodes: [
-    { d: "M5 7.5H19a2.5 2.5 0 0 1 2.5 2.5V15a2.5 2.5 0 0 1 -2.5 2.5H5a2.5 2.5 0 0 1 -2.5 -2.5V10a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
-    { d: "M7.25 7.5L7.25 17.5", shape: "cut" },
-    { d: "M12 7.5L12 17.5", shape: "cut" },
-    { d: "M16.75 7.5L16.75 17.5", shape: "cut" },
-    { d: "M4.9 12.5h.01", accent: true, shape: "cut" },
-    { d: "M9.6 12.5h.01", accent: true, shape: "cut" },
-    { d: "M14.4 12.5h.01", accent: true, shape: "cut" },
+    { d: "M5.5 11H18.5a2.5 2.5 0 0 1 2.5 2.5V17.5a2.5 2.5 0 0 1 -2.5 2.5H5.5a2.5 2.5 0 0 1 -2.5 -2.5V13.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
+    { d: "M9 11L9 20", shape: "cut" },
+    { d: "M15 11L15 20", shape: "cut" },
+    { d: "M11.29 16.21L12.71 14.79", shape: "cut" },
+    { d: "M9.88 6.75L10.45 4.95Q10.75 4 11.75 4L15.75 4Q16.75 4 16.45 4.95L15.3 8.55Q15 9.5 14 9.5L10 9.5Q9 9.5 9.3 8.55Z", accent: true, shape: "solid" },
   ],
 });

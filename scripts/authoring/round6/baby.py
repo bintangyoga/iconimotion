@@ -21,14 +21,13 @@ icon("sippy-cup", "wiggle",
      P(mirror_x("M6.5 12H5a1.5 1.5 0 0 0-1.5 1.5V15A1.5 1.5 0 0 0 5 16.5h1.5")),
      P(line(9.5, 14, 14.5, 14), role="cut"), cat="baby")
 icon("pregnant", "beat",
-     P(circle(10.5, 4.75, 2.25)),
-     P("M8.5 8.5h3c.9 1 1.3 1.8 1.3 2.8 2.6.4 4.7 2.5 4.7 4.9 0 2.3-1.9 3.3-4.2 3.3h-.8v1.5H8.5Z", role="solid"),
-     A(place(_heart, .26, 14.25, 15.75), role="cut"), cat="baby")
+     P(circle(9.75, 4.75, 2.25)),
+     P("M7.5 20.5V10.75a2.25 2.25 0 0 1 4.5 0v.3A4 4 0 1 1 11 18.7v1.8Z", role="solid"),
+     A(place(_heart, .24, 12.5, 15), role="cut"), cat="baby")
 icon("ultrasound", "pulse",
-     P(rect(3.5, 3.5, 17, 13.5, 2.5), role="solid"),
-     P("M12 6.5 7.5 13.5a7 7 0 0 0 9 0Z", role="cut"),
-     P(line(12, 17, 12, 20.5)), P(line(8.5, 20.5, 15.5, 20.5)),
-     A(dot(12, 11.75), role="cut"), cat="baby")
+     P("M12 3.5 4 15.5a14.4 14.4 0 0 0 16 0Z", role="solid"),
+     A(circle(12.75, 10.25, 1.75), role="cut"),
+     A("M9.75 12.25a3.25 3.25 0 0 0 5.5 2.25", role="cut"), cat="baby")
 icon("baby-scale", "bounce",
      P(rect(5, 15, 14, 5.5, 2), role="solid"), P(line(10.5, 17.75, 13.5, 17.75), role="cut"),
      A("M3.5 8.5h17c0 2.8-2.2 4.5-5 4.5h-7c-2.8 0-5-1.7-5-4.5Z", role="solid"), cat="baby")
@@ -69,15 +68,15 @@ icon("handprint", "wiggle",
      P("M12 21c-3.3 0-5.5-2.2-5.5-5.5 0-3.3 2.4-5 5.5-5s5.5 1.7 5.5 5c0 3.3-2.2 5.5-5.5 5.5Z", role="solid"),
      A(line(8.25, 8.25, 7.75, 6)), A(line(11, 7.5, 11, 4.5)), A(line(14, 7.75, 14.25, 5)), A(line(16.75, 9.25, 17.5, 7.25)),
      A(line(5.25, 12.25, 3.75, 10.75)), cat="baby")
-icon("car-seat", "pulse",
-     P("M7.5 15.5V7.5a4.5 4.5 0 0 1 9 0v8Z", role="solid"),
-     P(rect(4.5, 15.5, 15, 5, 2.5), role="solid"),
-     P(line(10, 8.75, 12, 13), role="cut"), P(line(14, 8.75, 12, 13), role="cut"),
-     A(line(11, 18, 13, 18), role="cut"), cat="baby")
+icon("car-seat", "tilt",
+     P("M4.5 3.5h3.5l1.75 9h8.25a2.5 2.5 0 0 1 0 5H9.5a3 3 0 0 1-2.9-2.3Z", role="solid"),
+     P(poly((8, 17.5), (6.5, 20.5), (19.5, 20.5), (18, 17.5), r=1)),
+     A(line(7.25, 7.75, 13, 12.5), role="cut"), cat="baby")
 icon("play-mat", "swing",
-     P(rect(2.5, 17, 19, 3.5, 1.75), role="solid"),
-     P("M5 17C5 6.5 19 6.5 19 17"),
-     A(line(9, 9.3, 9, 11.5)), A(circle(9, 13, 1.5)), A(line(15, 9.3, 15, 10.5)), A(circle(15, 12, 1.5)), cat="baby")
+     P(rect(2.5, 17.5, 19, 3, 1.5), role="solid"),
+     P("M4 17.5V12a8 8 0 0 1 16 0v5.5"),
+     A(line(8.75, 4.75, 8.75, 8.5)), A(circle(8.75, 10.5, 2)),
+     A(line(15.25, 4.75, 15.25, 8)), A(place(star(), .34, 15.25, 10.75)), cat="baby")
 icon("swaddle", "wiggle",
      P(circle(12, 6, 3)),
      P("M7 10.5h10l-1.2 7.5a3.8 3.8 0 0 1-7.6 0Z", role="solid"),
@@ -121,12 +120,14 @@ icon("baby-sock", "wiggle",
      P("M7.5 3.5h7v8.5l4.2 3a3 3 0 0 1-1.8 5.5H10.5a3 3 0 0 1-3-3Z", role="solid"),
      P(line(7.5, 7.5, 14.5, 7.5), role="cut"), A(place(_heart, .24, 11, 13.5), role="cut"), cat="baby")
 icon("baby-wipes", "lift",
-     P(rect(3.5, 8, 17, 12.5, 3), role="solid"), P(ellipse(12, 11.5, 3.5, 1.5), role="cut"),
-     A("M10 11c.4-2.2 1-4 2-6 1 2 1.6 3.8 2 6"), cat="baby")
+     P(rect(3.5, 9, 17, 11.5, 3), role="solid"),
+     P("M12 11.75c-1.4 1.7-2.25 2.9-2.25 4a2.25 2.25 0 0 0 4.5 0c0-1.1-.85-2.3-2.25-4Z", role="cut"),
+     A("M7.5 9V7.25c1.5-2 3-2 4.5 0s3 2 4.5 0V9"), cat="baby")
 icon("jack-in-the-box", "bounce",
-     P(rect(4.5, 13, 15, 8, 2), role="solid"), P(line(4.5, 13, 3.5, 9.5)),
-     A(poly((12, 13), (9.5, 11.75), (14.5, 10.25), (9.5, 8.75), (12, 7.5), r=.6)),
-     A(circle(12, 5, 2.25)), cat="baby")
+     P(rect(5, 13.5, 14, 7, 2), role="solid"), P(line(5, 13.5, 3.25, 9.75)),
+     P(line(10.5, 17, 13.5, 17), role="cut"),
+     A(poly((12, 13.5), (9.5, 12.25), (14.5, 10.75), (9.5, 9.25), (12, 8), r=.6)),
+     A(circle(12, 5.25, 2.25), role="solid"), cat="baby")
 icon("baby-swing", "swing",
      P(line(5.5, 3.5, 18.5, 3.5)), P(line(5.5, 3.5, 3, 20.5)), P(line(18.5, 3.5, 21, 20.5)),
      A(line(9.5, 3.5, 9.5, 13)), A(line(14.5, 3.5, 14.5, 13)), A(rect(8, 13, 8, 3, 1.5), role="solid"), cat="baby")
@@ -138,6 +139,7 @@ icon("diaper-bag", "beat",
      P(rect(4, 8, 16, 12.5, 3), role="solid"), P(line(4, 12.5, 20, 12.5), role="cut"),
      A(place(_heart, .3, 12, 16.25), role="cut"), cat="baby")
 icon("baby-gate", "swing",
-     P(line(4, 4, 4, 20.5)), P(line(20, 4, 20, 20.5)),
-     A("M4 8.5c5.3-2.5 10.7-2.5 16 0"), A(line(4, 17.5, 20, 17.5)),
-     A(line(8, 7.25, 8, 17.5)), A(line(12, 6.6, 12, 17.5)), A(line(16, 7.25, 16, 17.5)), cat="baby")
+     P(line(3.5, 3.5, 3.5, 20.5)), P(line(20.5, 3.5, 20.5, 20.5)),
+     P(line(3.5, 9.5, 6.5, 9.5)), P(line(3.5, 15.5, 6.5, 15.5)),
+     A(line(6.5, 6.5, 17.5, 6.5)), A(line(6.5, 18.5, 17.5, 18.5)),
+     A(line(6.5, 6.5, 6.5, 18.5)), A(line(10.17, 6.5, 10.17, 18.5)), A(line(13.83, 6.5, 13.83, 18.5)), A(line(17.5, 6.5, 17.5, 18.5)), cat="baby")

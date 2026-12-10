@@ -11,7 +11,7 @@ def _general_star_pts():
 
 
 _general_sp = _general_star_pts()
-icon("star-half", "pop", F(star()), K(poly(_general_sp[0], *_general_sp[5:], closed=True, r=1.1)), cat="general")
+icon("star-half", "pop", P(star(), role="line"), K(poly(_general_sp[0], *_general_sp[5:], closed=True, r=1.1)), cat="general")
 icon("heart-off", "redraw", F(_general_heart), A(line(4, 4, 20, 20), role="cut"), cat="general")
 icon("heart-crack", "beat", F(_general_heart),
      A(poly((12, 7.4), (10.4, 10.6), (13.6, 12.8), (12, 16.2), r=.8), role="cut"), cat="general")
@@ -47,12 +47,17 @@ icon("skull", "wiggle",
      P(circle(9, 11.5, 1.75)), P(circle(15, 11.5, 1.75)), P(line(10.5, 17.5, 10.5, 20.5)), P(line(13.5, 17.5, 13.5, 20.5)), cat="general")
 icon("glasses", "tilt", P(circle(6.5, 15.5, 3.75)), P(circle(17.5, 15.5, 3.75)), P("M10.25 15.5a1.75 1.75 0 0 1 3.5 0"),
      P("M2.9 14.2 5 8.5c.6-1.3 1.3-2 2.7-2"), P(mirror_x("M2.9 14.2 5 8.5c.6-1.3 1.3-2 2.7-2")), cat="general")
-icon("party-popper", "pop", P(poly((3.5, 20.5), (7.2, 10), (14, 16.8), closed=True, r=1.2)),
-     A(poly((11.5, 11.5), (14, 9), (16.5, 9.5), (19.5, 6.5), r=1)), A(dot(10, 4.5)), A(dot(15.5, 4)), A(dot(20, 13.5)), cat="general")
+icon("party-popper", "pop",
+     P(poly((3.5, 20.5), (8, 8.5), (15.5, 16), closed=True, r=1.2), role="solid"),
+     P(line(5.9, 14.1, 9.9, 18.1), role="cut"),
+     A(poly((12.5, 10.5), (14.75, 8.25), (16.75, 9), (19.5, 6.25), r=1)),
+     A(dot(11, 4.5)), A(dot(16.5, 3.75)), A(dot(20, 12.5)), A(dot(17.5, 17)), cat="general")
 icon("balloon", "lift", P("M12 3.5c3.6 0 6 2.9 6 6.3 0 3.9-3 7.2-6 7.2s-6-3.3-6-7.2c0-3.4 2.4-6.3 6-6.3Z"),
      P("M9 9.5a3 3 0 0 1 2.2-2.9", role="cut"), P("M12 17c-1.2 1.5 1.2 2.5 0 4"), cat="general")
 icon("bomb", "wiggle", P(circle(10, 14.5, 6.5)), P(line(14.6, 9.9, 16, 8.5)), P("M16 8.5c.4-1.4 1.2-2 2.3-2.1"),
      A(place(SPARKLE, .2, 20, 4), role="solid"), cat="general")
-icon("ribbon", "wiggle", P("M7.5 20.5 13.9 10.6A4 4 0 1 0 10.1 10.6L16.5 20.5"), cat="general")
+icon("ribbon", "wiggle",
+     P("M8 20.5 13.1 12.2C15.6 8.6 14.8 3.5 12 3.5S8.4 8.6 10.9 12.2L16 20.5"),
+     A(line(8, 20.5, 6.5, 18)), A(line(16, 20.5, 17.5, 18)), cat="general")
 icon("sticker", "lift", P(poly((4, 4), (14.5, 4), (20, 9.5), (20, 20), (4, 20), closed=True, r=2.5)),
      P(poly((14.5, 4), (14.5, 9.5), (20, 9.5), r=1.2)), P("M8.5 14.5a4 4 0 0 0 6.5.5"), P(dot(9, 10)), cat="general")

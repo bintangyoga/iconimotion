@@ -17,11 +17,10 @@ icon("pencil-ruler", "tilt",
      P(rect(13.5, 3.5, 6.5, 17, 1.5), role="solid"),
      *[P(line(13.5, y, 13.5 + w, y), role="cut") for y, w in ((7.5, 3), (10.75, 2), (14, 3), (17.25, 2))],
      cat="education")
-_education_crayon = [
-    (poly((9, 9), (10.75, 4.5), (13.25, 4.5), (15, 9), (15, 19.5), (9, 19.5), closed=True, r=1.2), "solid"),
-    (line(9, 9, 15, 9), "cut"), (line(9, 12.5, 15, 12.5), "cut"), (line(9, 16.5, 15, 16.5), "cut"),
-]
-icon("crayon", "tilt", *[P(rotate_at(d, 40), role=r) for d, r in _education_crayon], cat="education")
+icon("crayon", "tilt", *[P(rotate_at(d, 40), role=r) for d, r in (
+         (poly((8.75, 9), (10.75, 3.75), (13.25, 3.75), (15.25, 9), (15.25, 20.25), (8.75, 20.25), closed=True, r=1.2), "solid"),
+         (line(8.75, 9, 15.25, 9), "cut"), (line(8.75, 16.5, 15.25, 16.5), "cut"),
+     )], cat="education")
 icon("protractor", "needle",
      P("M3.5 17.5A8.5 8.5 0 0 1 20.5 17.5Z", role="solid"),
      P("M9 17.5A3 3 0 0 1 15 17.5Z", role="hole"),
@@ -35,23 +34,25 @@ icon("highlighter", "redraw",
          (poly((9, 12), (15, 12), (14, 15), (10, 15), closed=True, r=.8), "solid"),
          (poly((10.5, 15), (13.5, 15), (13.5, 16.5), (10.5, 18.5), closed=True, r=.6), "solid"))],
      A(line(3.5, 20.5, 11, 20.5)), cat="education")
-icon("glue-stick", "lift",
-     P(rect(7.5, 11, 9, 10, 2), role="solid"), P(line(7.5, 14.5, 16.5, 14.5), role="cut"),
-     A("M9.5 11V6.5a2.5 2.5 0 0 1 5 0V11"), cat="education")
+icon("glue-stick", "lift", *[(A if a else P)(move(rotate_at(d, 35, 12, 12.75), 0, -.75), role=r) for d, r, a in (
+         ("M8 10V7.5a4 3 0 0 1 8 0V10", "solid", True),
+         (rect(8, 10, 8, 11, 2), "solid", False), (line(8, 10, 16, 10), "cut", False), (line(8, 17.5, 16, 17.5), "cut", False),
+     )], cat="education")
 icon("inkwell", "tilt",
      P(rect(5, 13.5, 11, 7, 2), role="solid"), P(rect(7.5, 11, 6, 2.5, 1), role="solid"),
      A("M20.5 3c-4.5 0-8 2.5-9 7l-.5 2.5h2c4.5-1 7-4.5 7.5-9.5Z", role="solid"), A(line(16.5, 7, 10.5, 13), role="cut"),
      cat="education")
 icon("pencil-case", "lift",
-     P(rect(3, 9.5, 18, 10, 4), role="solid"),
-     P(line(6.5, 12.75, 17.5, 12.75), role="cut"), P(line(17.5, 12.75, 17.5, 15.5), role="cut"),
-     A(poly((7, 9.5), (7, 5.5), (8.75, 3), (10.5, 5.5), (10.5, 9.5), r=1)), cat="education")
+     P(rect(3, 10, 18, 10.5, 4), role="solid"),
+     P(line(6.5, 13.5, 17.5, 13.5), role="cut"), P(line(17.5, 13.5, 17.5, 16.5), role="cut"),
+     A(rotate_at(poly((6.25, 10), (6.25, 5.5), (8, 3), (9.75, 5.5), (9.75, 10), r=1), 20, 8, 10)), cat="education")
 
 # ---------- books and reading ----------
 icon("books", "lift",
-     P(rect(3.5, 15.5, 17, 5, 1.5), role="solid"), P(line(16.5, 15.5, 16.5, 20.5), role="cut"),
-     P(rect(5, 10.5, 15, 5, 1.5), role="solid"), P(line(8, 10.5, 8, 15.5), role="cut"),
-     A(rotate_at(rect(4.5, 5, 13, 4.5, 1.5), -6, 11, 7.25), role="solid"), A(rotate_at(line(14.5, 5, 14.5, 9.5), -6, 11, 7.25), role="cut"),
+     P(rect(3.5, 15.5, 17, 5, 1.5), role="solid"), P(line(16.5, 15.5, 16.5, 20.5), role="line"),
+     P(rect(5, 10.5, 15, 5, 1.5), role="solid"), P(line(8, 10.5, 8, 15.5), role="line"), P(line(5.5, 15.5, 19.5, 15.5), role="cut"),
+     A(rotate_at(rect(4.5, 5, 13, 4.5, 1.5), -6, 11, 7.25), role="solid"), A(rotate_at(line(14.5, 5, 14.5, 9.5), -6, 11, 7.25), role="line"),
+     A(rotate_at(line(5.5, 9.5, 16.5, 9.5), -6, 11, 7.25), role="cut"),
      cat="education")
 icon("book-marked", "nudge-down",
      P("M5 18V6a2.5 2.5 0 0 1 2.5-2.5H19v12H7.5a2.5 2.5 0 0 0 0 5H19", role="solid"),
@@ -95,8 +96,9 @@ icon("report-card", "pop",
      A(place(star(), .42, 12, 8.75), role="cut"),
      P(line(8, 14.5, 16, 14.5), role="cut"), P(line(8, 17.5, 13.5, 17.5), role="cut"), cat="education")
 icon("diploma", "swing",
-     P(rect(3, 5, 18, 7, 3.5), role="solid"), P("M6.5 5c-.9 1.2-.9 5.8 0 7", role="cut"), P("M17.5 5c.9 1.2.9 5.8 0 7", role="cut"),
-     A(circle(12, 12.5, 2.75), role="inset"), A("M10.4 14.75 9.5 19.5l2.5-1.3 2.5 1.3-.9-4.75"), cat="education")
+     P(rect(3, 5.5, 18, 7.5, 3.75), role="solid"), P("M6.75 5.5c-1 1.3-1 6.2 0 7.5", role="cut"), P("M17.25 5.5c1 1.3 1 6.2 0 7.5", role="cut"),
+     A(poly((10, 13), (9, 20), (12, 18.25), (15, 20), (14, 13), closed=True, r=.8), role="solid"),
+     P(line(12, 5.5, 12, 13), role="cut"), cat="education")
 icon("math", "pulse",
      P(line(7.5, 4.5, 7.5, 10.5)), P(line(4.5, 7.5, 10.5, 7.5)), P(line(13.5, 7.5, 19.5, 7.5)),
      P(line(5.25, 14.25, 9.75, 18.75)), P(line(9.75, 14.25, 5.25, 18.75)),
@@ -138,10 +140,10 @@ icon("school-desk", "lift",
      P(line(20.5, 8.5, 20.5, 20.5)), P(line(16.5, 14.5, 20.5, 14.5)), P(line(16.5, 14.5, 16.5, 20.5)),
      A(rect(5.5, 4.5, 6, 2.25, .8), role="solid"), cat="education")
 icon("lectern", "lift",
-     P(poly((4.5, 9.5), (19.5, 9.5), (18, 12.5), (6, 12.5), closed=True, r=1), role="solid"),
-     P(poly((8.5, 12.5), (15.5, 12.5), (14.5, 19), (9.5, 19), closed=True, r=1), role="solid"),
-     P(line(6.5, 20.5, 17.5, 20.5)),
-     A("M13 9.5c0-2 1.1-3.5 3.1-4.3"), A(rotate_at(rect(15.75, 4, 3.5, 2, 1), -20, 17.5, 5), role="solid"), cat="education")
+     P(rect(4.5, 8.5, 15, 3.5, 1.25), role="solid"),
+     P(poly((8.5, 12), (15.5, 12), (16.5, 20.5), (7.5, 20.5), closed=True, r=1), role="solid"), P(line(9, 12, 15, 12), role="cut"),
+     P(line(10, 16, 14, 16), role="cut"),
+     A("M9 8.5V6.5a2.5 2.5 0 0 1 2.5-2.5H13"), A(rect(13, 2.75, 4, 2.5, 1.25), role="solid"), cat="education")
 icon("school-bus", "nudge-right",
      P("M5 17.5H4a1.5 1.5 0 0 1-1.5-1.5V7.5A1.5 1.5 0 0 1 4 6h14.3a2 2 0 0 1 1.9 1.4l1.2 4a2 2 0 0 1 .1.6V16a1.5 1.5 0 0 1-1.5 1.5H19", role="solid"),
      P(line(9, 17.5, 15, 17.5)), P(circle(7, 17.5, 2)), P(circle(17, 17.5, 2)),

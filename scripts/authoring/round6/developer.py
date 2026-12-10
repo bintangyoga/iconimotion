@@ -99,10 +99,10 @@ def _developer_gear(cx, cy, ro=3.7, ri=2.5, n=6):
     return poly(*pts, closed=True, r=.35)
 
 
-icon("server-cog", "wiggle",
-     P(rect(3.5, 3.5, 17, 7, 2.5), role="solid"), P(dot(7.5, 7), role="cut"), P(line(11.5, 7, 16.5, 7), role="cut"),
-     P(rect(3.5, 13, 9, 7, 2.5), role="solid"), P(dot(7.5, 16.5), role="cut"),
-     A(_developer_gear(17.5, 17), role="line"), cat="developer")
+icon("server-cog", "cog",
+     P(rect(3.5, 3.5, 17, 6.5, 2.5), role="solid"), P(dot(7.5, 6.75), role="cut"), P(line(11.5, 6.75, 16.5, 6.75), role="cut"),
+     P(rect(3.5, 13, 6, 7, 2.5), role="solid"), P(dot(6.5, 16.5), role="cut"),
+     A(place(gear(), .48, 16.9, 16.9), role="solid"), A(circle(16.9, 16.9, 1.25), role="cut"), cat="developer")
 icon("cloud-cog", "turn",
      P(CLOUD, role="solid"), A(_developer_gear(12, 14, 4, 2.8), role="cut"), cat="developer")
 icon("settings-code", "cog",
@@ -146,10 +146,11 @@ icon("bug-play", "nudge-right",
      *[P(place(d, .74, 9.5, 9.75), role=r) for d, r in _developer_bug],
      A(poly((15, 14), (21, 17.5), (15, 21), closed=True, r=1), role="solid"), cat="developer")
 icon("puzzle", "wiggle",
-     P(move("M5 9.5a2 2 0 0 1 2-2h2.5a2.25 2.25 0 0 1 4.5 0h2a2 2 0 0 1 2 2V11a2.25 2.25 0 0 1 0 4.5v2a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z", -.6, -.4), role="solid"), cat="developer")
+     P("M5.75 7.75H8.78A2 2 0 1 1 10.72 7.75H14.5a2 2 0 0 1 2 2V13.16A2 2 0 1 1 16.5 15.1V18.5a2 2 0 0 1-2 2H5.75a2 2 0 0 1-2-2V9.75a2 2 0 0 1 2-2Z", role="solid"), cat="developer")
 icon("book-code", "pulse",
-     P("M5 18V6a2.5 2.5 0 0 1 2.5-2.5H19v12H7.5a2.5 2.5 0 0 0 0 5H19"),
-     A(chev((10.75, 7), (8.75, 9.5), (10.75, 12))), A(chev((14.25, 7), (16.25, 9.5), (14.25, 12))), cat="developer")
+     P("M5 18V6a2.5 2.5 0 0 1 2.5-2.5H19v12H7.5A2.5 2.5 0 0 0 5 18Z", role="solid"), P("M5 18a2.5 2.5 0 0 0 2.5 2.5H19V15.5"),
+     A(chev((10.75, 7), (8.75, 9.5), (10.75, 12)), role="cut"), A(chev((14.25, 7), (16.25, 9.5), (14.25, 12)), role="cut"), cat="developer")
 icon("repo", "lift",
-     P("M19 15.5v-12H7.5A2.5 2.5 0 0 0 5 6v12"), P("M5 18a2.5 2.5 0 0 1 2.5-2.5H19v3.5a1.5 1.5 0 0 1-1.5 1.5H15"),
-     A(poly((8.5, 18.5), (8.5, 21.5), (10, 20.5), (11.5, 21.5), (11.5, 18.5), closed=True, r=.5), role="solid"), cat="developer")
+     P("M5 18V6a2.5 2.5 0 0 1 2.5-2.5H19v12H7.5A2.5 2.5 0 0 0 5 18Z", role="solid"),
+     P("M5 18a2.5 2.5 0 0 0 2.5 2.5H8"), P("M16 20.5H19V15.5"),
+     A(poly((9.75, 16.75), (9.75, 21.5), (12, 19.9), (14.25, 21.5), (14.25, 16.75), closed=True, r=.6), role="solid"), cat="developer")

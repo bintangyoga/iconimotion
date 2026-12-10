@@ -32,8 +32,9 @@ icon("scribble", "redraw",
 icon("brush", "tilt", P(rect(10.5, 2.5, 3, 7, 1.5)), P(rect(7, 9.5, 10, 3.5, 1), role="solid"),
      A("M8 13v5a2.5 2.5 0 0 0 2.5 2.5h3a2.5 2.5 0 0 0 2.5-2.5v-5", role="solid"),
      A(line(10.75, 15.5, 10.75, 20.5), role="cut"), A(line(13.25, 15.5, 13.25, 20.5), role="cut"), cat="design")
-icon("spray-can", "pulse", P(rect(7, 5.5, 5, 4.5, 1)), P(rect(5, 10, 9, 11, 2.5), role="solid"), P(line(5, 14, 14, 14), role="cut"),
-     A(dot(17, 5.5)), A(dot(19.75, 7.75)), A(dot(17, 10)), A(dot(19.75, 12.25)), cat="design")
+icon("spray-can", "pulse", P(rect(4, 10, 9.5, 11, 2.5), role="solid"), P(line(4, 14.5, 13.5, 14.5), role="cut"),
+     P(rect(6.25, 5.5, 5, 4.5, 1.2)),
+     A(dot(15.5, 6.5)), A(dot(18.25, 4.5)), A(dot(18.25, 8.5)), A(dot(20.75, 6.5)), cat="design")
 icon("paint-bucket", "bounce", P(poly((10.5, 3.5), (17.5, 10.5), (10.5, 17.5), (3.5, 10.5), closed=True, r=1.5), role="solid"),
      P(line(5, 10.5, 16, 10.5), role="cut"), P(line(6.5, 2.5, 10, 6)),
      F("M19.5 14c1.2 1.6 2 2.6 2 3.6a2 2 0 0 1-4 0c0-1 .8-2 2-3.6Z", accent=True), cat="design")
@@ -43,8 +44,10 @@ icon("swatch-book", "lift",
      A("M16.75 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7.5"), cat="design")
 icon("color-wheel", "spin", P(circle(12, 12, 9), role="solid"), P(circle(12, 12, 3), role="hole"),
      *[A(d, role="cut") for d in rays(12, 12, 3, 9, (-90, -30, 30, 90, 150, 210))], cat="design")
-icon("gradient", "nudge-up-right", P(rect(3.5, 3.5, 17, 17, 3), role="solid"),
-     A(line(9.6, 14.4, 14.4, 9.6), role="cut"), A(circle(8.25, 15.75, 1.9), role="cut"), A(circle(15.75, 8.25, 1.9), role="cut"), cat="design")
+icon("gradient", "pulse", P(rect(3.5, 3.5, 17, 17, 3), role="line"),
+     P("M10.5 3.5H6.5A3 3 0 0 0 3.5 6.5v11a3 3 0 0 0 3 3h4Z", role="solid"),
+     A(dot(14, 7), role="solid"), A(dot(14, 12), role="solid"), A(dot(14, 17), role="solid"),
+     A(dot(17.5, 9.5), role="solid"), A(dot(17.5, 14.5), role="solid"), cat="design")
 icon("easel", "lift", P(line(12, 2.75, 12, 5.5)), P(line(8.5, 15, 6, 21)), P(line(15.5, 15, 18, 21)), P(line(12, 15, 12, 19)),
      A(rect(4.5, 5.5, 15, 9.5, 1.5), role="solid"), A(poly((7, 12.5), (10, 9.5), (12, 11.5), (13.5, 10), (17, 12.5), r=.6), role="cut"), cat="design")
 icon("slice", "tilt",
@@ -58,10 +61,10 @@ icon("artboard", "pulse", P(rect(7, 7, 10, 10, 1.5)),
 icon("selection", "pulse", P(poly((3.5, 7), (3.5, 3.5), (7, 3.5), r=RS)), P(poly((17, 3.5), (20.5, 3.5), (20.5, 7), r=RS)),
      P(poly((20.5, 17), (20.5, 20.5), (17, 20.5), r=RS)), P(poly((7, 20.5), (3.5, 20.5), (3.5, 17), r=RS)),
      A(line(10.5, 3.5, 13.5, 3.5)), A(line(20.5, 10.5, 20.5, 13.5)), A(line(10.5, 20.5, 13.5, 20.5)), A(line(3.5, 10.5, 3.5, 13.5)), cat="design")
-icon("lasso", "swing", P("M4.64 13.25A8.5 6.5 0 1 1 8.41 15.89"), P(circle(6, 16.25, 1.75)),
-     A("M5.4 17.9c-.3 1.3.1 2.4 1.3 3.1"), cat="design")
-icon("crosshair", "pulse", P(circle(12, 12, 7.5)),
-     A(line(12, 2.5, 12, 7)), A(line(12, 17, 12, 21.5)), A(line(2.5, 12, 7, 12)), A(line(17, 12, 21.5, 12)), cat="design")
+icon("lasso", "swing", P("M5.2 14.6A8.5 6 0 1 1 9.3 16", role="line"), P(circle(6.75, 16.5, 1.75), role="line"),
+     A("M5.75 18c-.6 1.3-.3 2.5.9 3.25"), cat="design")
+icon("crosshair", "pulse", P(circle(12, 12, 7.5), role="line"), K(circle(12, 12, 1), accent=True),
+     A(line(12, 2.5, 12, 7.5)), A(line(12, 16.5, 12, 21.5)), A(line(2.5, 12, 7.5, 12)), A(line(16.5, 12, 21.5, 12)), cat="design")
 icon("aspect-ratio", "pulse", P(rect(3, 5.5, 18, 13, 2.5), role="solid"),
      A(poly((6.5, 11), (6.5, 8.5), (9, 8.5), r=.8), role="cut"), A(poly((17.5, 13), (17.5, 15.5), (15, 15.5), r=.8), role="cut"), cat="design")
 icon("layer-mask", "pulse", P(rect(3.5, 3.5, 17, 17, 3), role="solid"), A(circle(12, 12, 4.5), role="hole"), cat="design")

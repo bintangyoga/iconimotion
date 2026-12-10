@@ -69,19 +69,20 @@ icon("wrap-text", "nudge-left", P(line(4, 6, 20, 6)), P(line(4, 18, 9, 18)),
      A("M4 12h13a3 3 0 0 1 0 6h-4"), A(chev((15, 16), (13, 18), (15, 20))), cat="text")
 icon("line-break", "nudge-left", P(line(4, 6, 14, 6)), A("M19.5 4.5v7a3.5 3.5 0 0 1-3.5 3.5H5"), A(chev((8.5, 11.5), (5, 15), (8.5, 18.5))), cat="text")
 icon("space", "pulse", P(poly((4, 12.5), (4, 17), (20, 17), (20, 12.5), r=1.5)), cat="text")
-icon("text-columns", "redraw", P(line(4, 5, 10.5, 5)), P(line(4, 9.67, 10.5, 9.67)), P(line(4, 14.33, 10.5, 14.33)), P(line(4, 19, 8.5, 19)),
-     A(line(13.5, 5, 20, 5)), A(line(13.5, 9.67, 20, 9.67)), A(line(13.5, 14.33, 20, 14.33)), A(line(13.5, 19, 17.5, 19)), cat="text")
+icon("text-columns", "redraw", P(line(4, 6, 10.5, 6)), P(line(4, 12, 10.5, 12)), P(line(4, 18, 8.5, 18)),
+     A(line(13.5, 6, 20, 6)), A(line(13.5, 12, 20, 12)), A(line(13.5, 18, 17.5, 18)), cat="text")
 icon("drop-cap", "redraw", *[P(d) for d in _text_A(3.5, 11.5, 4, 14.5, 11)],
      A(line(14.5, 5, 20.5, 5)), A(line(14.5, 9.75, 20.5, 9.75)), A(line(14.5, 14.5, 20.5, 14.5)), A(line(3.5, 19.5, 20.5, 19.5)), cat="text")
 icon("table-of-contents", "redraw", P(line(4, 6, 14, 6)), P(line(7.5, 12, 14, 12)), P(line(7.5, 18, 14, 18)),
      A(line(17.5, 6, 20, 6)), A(line(17.5, 12, 20, 12)), A(line(17.5, 18, 20, 18)), cat="text")
-icon("text-image", "redraw", P(rect(3.5, 4, 8.5, 8.5, 2)), P(poly((4.5, 11.5), (7.75, 8.25), (11, 11.5), r=.8)),
-     A(line(15, 5, 20.5, 5)), A(line(15, 8.25, 20.5, 8.25)), A(line(15, 11.5, 20.5, 11.5)), A(line(3.5, 15.5, 20.5, 15.5)), A(line(3.5, 19.5, 15, 19.5)), cat="text")
+icon("text-image", "redraw", P(rect(3.5, 4, 8.5, 8, 2), role="solid"), P(poly((5, 12), (8.25, 8.5), (12, 11.5), r=.8), role="cut"),
+     A(line(15.5, 5.5, 20.5, 5.5)), A(line(15.5, 10.5, 20.5, 10.5)), A(line(3.5, 15.5, 20.5, 15.5)), A(line(3.5, 19.5, 14, 19.5)), cat="text")
 
 # ---------- cursor and selection ----------
 icon("text-cursor", "blink", A(line(12, 6.5, 12, 17.5)), P("M8.5 4h1a2.5 2.5 0 0 1 2.5 2.5"), P("M15.5 4h-1A2.5 2.5 0 0 0 12 6.5"),
      P("M8.5 20h1a2.5 2.5 0 0 0 2.5-2.5"), P("M15.5 20h-1a2.5 2.5 0 0 1-2.5-2.5"), cat="text")
-icon("text-select", "redraw", P(line(4, 5, 20, 5)), P(rect(3.5, 9, 17, 6, 1.5), role="solid"), A(line(7, 12, 17, 12), role="cut"), P(line(4, 19, 13, 19)), cat="text")
+icon("text-select", "redraw", P(line(4, 5.5, 20, 5.5)), P(rect(3.5, 9.5, 12.5, 5, 1.5), role="solid"),
+     A(line(6.5, 12, 13, 12), role="cut"), P(line(19, 8.5, 19, 15.5)), P(line(4, 18.5, 12, 18.5)), cat="text")
 icon("text-input", "blink", P(rect(2.5, 7, 19, 10, 2.5)), A(line(7, 9.75, 7, 14.25), role="cut"), cat="text")
 icon("text-box", "lift", P(rect(3.5, 3.5, 17, 17, 3)), A(line(8, 8.5, 16, 8.5), role="cut"), A(line(12, 8.5, 12, 16), role="cut"), cat="text")
 
@@ -98,9 +99,9 @@ icon("ampersand", "wiggle",
      cat="text")
 icon("signature", "redraw", A("M4 15.5c1.5-4.5 3-7.5 4.3-7.5 1.8 0-.3 7 1.4 7 1.3 0 2-3 3.1-3 1 0 .9 2 2 2 .9 0 1.7-1 2.7-1.5"),
      P(line(4, 19.5, 20, 19.5)), cat="text")
-icon("scroll-text", "lift",
-     P("M15 20.5H7a3 3 0 0 1-3-3v-1h9.5v1.5a2.5 2.5 0 0 0 5 0V6a2.5 2.5 0 0 1 2.5-2.5h-11A2.5 2.5 0 0 0 7.5 6v10.5"),
-     A(line(10.5, 8, 15.5, 8)), A(line(10.5, 12, 15.5, 12)), cat="text")
+icon("scroll-text", "lift", P(rect(3.5, 3.5, 17, 3.5, 1.75)), P(rect(3.5, 17, 17, 3.5, 1.75)),
+     P(line(5.5, 7, 5.5, 17)), P(line(18.5, 7, 18.5, 17)),
+     A(line(8.5, 10.25, 15.5, 10.25)), A(line(8.5, 13.75, 13, 13.75)), cat="text")
 icon("asterisk", "spin", A(line(12, 4, 12, 20)), A(line(5.07, 8, 18.93, 16)), A(line(5.07, 16, 18.93, 8)), cat="text")
 icon("case-upper", "pulse", *[P(d) for d in _text_A(3, 11.5, 5, 19, 14.5)],
      A("M14 5h3.5a3.5 3.5 0 0 1 0 7H14Z", role="line"), A("M14 12h4a3.5 3.5 0 0 1 0 7h-4Z", role="line"), cat="text")

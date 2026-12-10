@@ -5,10 +5,10 @@ export const SeedIcon = /* @__PURE__ */ createIcon({
   category: "nature",
   accent: "lift",
   nodes: [
-    { d: "M5 20.5A7.5 7.5 0 0 1 13.5 11A7.5 7.5 0 0 1 5 20.5Z", shape: "solid" },
-    { d: "M8 17.2c.8-1.9 2-3.4 3.5-4.6", shape: "cut" },
-    { d: "M13.5 11c.2-1.6.8-3 1.8-4.2", accent: true },
-    { d: "M15.3 6.8Q18.6 9.67 20.72 5.84Q17.42 2.97 15.3 6.8Z", accent: true, shape: "solid" },
-    { d: "M15.3 6.8Q16.47 3.24 12.72 3.11Q11.55 6.68 15.3 6.8Z", accent: true, shape: "solid" },
+    { d: "M6.13 17.75A7.5 7.5 -12 0 1 17.87 15.25A7.5 7.5 -12 0 1 6.13 17.75Z", shape: "solid" },
+    { d: "M9.07 17.12L14.93 15.88", shape: "cut" },
+    { d: "M12 13L12 8", accent: true },
+    { d: "M12 8.5Q10.7 4.75 6.8 5.5Q8.1 9.25 12 8.5Z", accent: true, shape: "solid" },
+    { d: "M12 7.5Q15.95 7.91 16.91 4.06Q12.97 3.65 12 7.5Z", accent: true, shape: "solid" },
   ],
 });

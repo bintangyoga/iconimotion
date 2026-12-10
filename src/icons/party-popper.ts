@@ -5,10 +5,12 @@ export const PartyPopperIcon = /* @__PURE__ */ createIcon({
   category: "general",
   accent: "pop",
   nodes: [
-    { d: "M5.35 15.25L6.8 11.13Q7.2 10 8.05 10.85L13.15 15.95Q14 16.8 12.87 17.2L4.63 20.1Q3.5 20.5 3.9 19.37Z", shape: "solid" },
-    { d: "M11.5 11.5L13.29 9.71Q14 9 14.98 9.2L15.52 9.3Q16.5 9.5 17.21 8.79L19.5 6.5", accent: true },
-    { d: "M10 4.5h.01", accent: true },
-    { d: "M15.5 4h.01", accent: true },
-    { d: "M20 13.5h.01", accent: true },
+    { d: "M5.75 14.5L7.58 9.62Q8 8.5 8.85 9.35L14.65 15.15Q15.5 16 14.38 16.42L4.62 20.08Q3.5 20.5 3.92 19.38Z", shape: "solid" },
+    { d: "M5.9 14.1L9.9 18.1", shape: "cut" },
+    { d: "M12.5 10.5L14.04 8.96Q14.75 8.25 15.69 8.6L15.81 8.65Q16.75 9 17.46 8.29L19.5 6.25", accent: true },
+    { d: "M11 4.5h.01", accent: true },
+    { d: "M16.5 3.75h.01", accent: true },
+    { d: "M20 12.5h.01", accent: true },
+    { d: "M17.5 17h.01", accent: true },
   ],
 });

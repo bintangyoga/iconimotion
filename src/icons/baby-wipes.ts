@@ -5,8 +5,8 @@ export const BabyWipesIcon = /* @__PURE__ */ createIcon({
   category: "baby",
   accent: "lift",
   nodes: [
-    { d: "M6.5 8H17.5a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H6.5a3 3 0 0 1 -3 -3V11a3 3 0 0 1 3 -3Z", shape: "solid" },
-    { d: "M12 10a3.5 1.5 0 1 1 0 3a3.5 1.5 0 1 1 0 -3", shape: "cut" },
-    { d: "M10 11c.4-2.2 1-4 2-6 1 2 1.6 3.8 2 6", accent: true },
+    { d: "M6.5 9H17.5a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H6.5a3 3 0 0 1 -3 -3V12a3 3 0 0 1 3 -3Z", shape: "solid" },
+    { d: "M12 11.75c-1.4 1.7-2.25 2.9-2.25 4a2.25 2.25 0 0 0 4.5 0c0-1.1-.85-2.3-2.25-4Z", shape: "cut" },
+    { d: "M7.5 9V7.25c1.5-2 3-2 4.5 0s3 2 4.5 0V9", accent: true },
   ],
 });

@@ -5,10 +5,10 @@ export const FrenchFriesIcon = /* @__PURE__ */ createIcon({
   category: "food",
   accent: "lift",
   nodes: [
-    { d: "M8.5 10L7.5 4", accent: true },
-    { d: "M12 10L12 3", accent: true },
-    { d: "M15.5 10L16.5 4.5", accent: true },
-    { d: "M5 10h14l-1.6 9.3a1.5 1.5 0 0 1-1.5 1.2H8.1a1.5 1.5 0 0 1-1.5-1.2Z", shape: "solid" },
-    { d: "M9 13.5a3 3 0 0 0 6 0", shape: "cut" },
+    { d: "M7.5 11.4L6.75 5", accent: true },
+    { d: "M10.5 11.9L10.25 3.5", accent: true },
+    { d: "M13.5 11.9L13.75 3.5", accent: true },
+    { d: "M16.5 11.4L17.25 5", accent: true },
+    { d: "M5 10.5Q12 13.5 19 10.5l-1.6 8.8a1.5 1.5 0 0 1-1.5 1.2H8.1a1.5 1.5 0 0 1-1.5-1.2Z", shape: "solid" },
   ],
 });

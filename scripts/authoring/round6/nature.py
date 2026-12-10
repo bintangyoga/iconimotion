@@ -98,9 +98,8 @@ icon("wheat", "wiggle",
      *[A(_nature_leaf(12.6, y, 5, -42, 2.8)) for y in (11.25, 16.25)], cat="nature")
 
 icon("seed", "lift",
-     P(lens(5, 20.5, 13.5, 11, 7.5), role="solid"),
-     P("M8 17.2c.8-1.9 2-3.4 3.5-4.6", role="cut"),
-     A("M13.5 11c.2-1.6.8-3 1.8-4.2"), A(_nature_leaf(15.3, 6.8, 5.5, -10, 3.4)), A(_nature_leaf(15.3, 6.8, 4.5, -125, 3)), cat="nature")
+     P(rotate_at(lens(6, 16.5, 18, 16.5, 7.5), -12, 12, 16.5), role="solid"), P(rotate_at(line(9, 16.5, 15, 16.5), -12, 12, 16.5), role="cut"),
+     A(line(12, 13, 12, 8)), A(_nature_leaf(12, 8.5, 6, -150, 2.6)), A(_nature_leaf(12, 7.5, 6, -35, 2.6)), cat="nature")
 
 # ---------- trees and landscape ----------
 icon("trees", "wiggle",
@@ -137,14 +136,14 @@ icon("honeycomb", "redraw",
      A(line(12, 7, 12, 11), role="cut"), A(poly((8.54, 13), (12, 11), (15.46, 13), r=.6), role="cut"), cat="nature")
 
 icon("nest", "wiggle",
-     A(ellipse(9.5, 9.25, 2.6, 3.25), role="solid"), A(ellipse(14.5, 8.75, 2.6, 3.25), role="solid"),
-     P("M3 12h18c0 4.5-3.6 8-9 8s-9-3.5-9-8Z", role="solid"),
-     P(line(5.5, 15, 18.5, 15), role="cut"), P(line(8, 12.2, 10.5, 15), role="cut"), P(line(13, 12.2, 15.5, 15), role="cut"), cat="nature")
+     A("M8.25 11a3.75 5.5 0 0 1 7.5 0", role="solid"),
+     P("M3 11h18c0 4.5-3.6 8-9 8s-9-3.5-9-8Z", role="solid"),
+     P(line(7.5, 11, 16.5, 11), role="cut"), P(poly(*zigzag(7, 14.75, 17, 14.75, 3, 1.5), r=.4), role="cut"), cat="nature")
 
 icon("shell", "wiggle",
-     P("M12 19 4.3 11A7.7 7.7 0 0 1 19.7 11Z", role="solid"),
-     *[P(line(*_nature_on(12, 18.6, 2.4, a), *_nature_on(12, 18.6, l, a)), role="cut") for a, l in ((-135, 7.4), (-105, 11.4), (-75, 11.4), (-45, 7.4))],
-     P(poly((10, 19.5), (9.5, 21), (14.5, 21), (14, 19.5), r=.6)), cat="nature")
+     P("M12 19.5 4.3 11" + "".join("A3.2 3.2 0 0 1 %s" % pt(_nature_on(12, 11, 7.7, a)) for a in (-135, -90, -45, 0)) + "Z", role="solid"),
+     *[P(line(*_nature_on(12, 18.6, 3.6, a), *_nature_on(12, 18.6, l, a)), role="cut") for a, l in ((-117, 9.5), (-90, 11.2), (-63, 9.5))],
+     cat="nature")
 
 icon("pinecone", "swing",
      P(ellipse(12, 13.25, 5.25, 7), role="solid"),
@@ -167,9 +166,10 @@ icon("bee", "wiggle",
      A(rotate_at(ellipse(10.5, 7.25, 2.25, 3.25), -25, 10.5, 7.25)), A(rotate_at(ellipse(15, 7.25, 2.25, 3.25), 25, 15, 7.25)), cat="nature")
 
 icon("ant", "wiggle",
-     P(circle(5.75, 10.5, 2.25), role="solid"), P(ellipse(10.5, 12, 2.25, 1.75), role="solid"), P(ellipse(16.75, 12.5, 4, 3.25), role="solid"),
-     P(line(10, 13.5, 7, 18.5)), P(line(10.5, 13.5, 10.5, 19)), P(line(11, 13.5, 14.5, 18.5)),
-     A("M5 8.3C4.5 6.5 5 5 6.5 4"), cat="nature")
+     P(circle(12, 6.25, 2), role="solid"), P(ellipse(12, 10.75, 1.75, 2.25), role="solid"), P(ellipse(12, 16.75, 3, 3.75), role="solid"),
+     *[P(d) for d in (line(10.5, 9.75, 7, 7.5), line(10.25, 11, 6.5, 12), line(10.5, 12.25, 7.5, 16.5))],
+     *[P(mirror_x(d)) for d in (line(10.5, 9.75, 7, 7.5), line(10.25, 11, 6.5, 12), line(10.5, 12.25, 7.5, 16.5))],
+     A(line(11, 4.5, 9.25, 2.75)), A(line(13, 4.5, 14.75, 2.75)), cat="nature")
 
 _nature_legs = [poly((10.4, 9.6), (7, 6.6), (6, 4), r=.8), poly((9.9, 11.4), (5.4, 10.2), (3.8, 8), r=.8),
                 poly((9.6, 13.6), (5.4, 14.4), (3.8, 16.8), r=.8), poly((10, 15.8), (7.4, 18.6), (6.8, 21), r=.8)]
@@ -179,9 +179,9 @@ icon("spider", "swing",
      *[A(d) for d in _nature_legs], *[A(mirror_x(d)) for d in _nature_legs], cat="nature")
 
 icon("turtle", "nudge-right",
-     P("M3 15a7 7.5 0 0 1 14 0Z", role="solid"), P(ngon(10, 11.75, 2.4, 6, 0, .6), role="cut"),
-     P(line(6, 15, 5.5, 18)), P(line(14, 15, 14.5, 18)), P(line(3, 15, 2.5, 16.5)),
-     A(circle(19.25, 13, 2.25)), A(line(17, 15, 17.6, 14.6)), cat="nature")
+     P("M3 14a7 7.5 0 0 1 14 0Z", role="solid"), P(ngon(10, 10.6, 2, 6, 0, .5), role="cut"),
+     P(line(6, 14, 6, 17.5)), P(line(14, 14, 14, 17.5)),
+     A(rect(16, 8, 5.25, 4.75, 2.375), role="solid"), A(line(17, 14, 18, 12.75)), cat="nature")
 
 icon("rabbit", "wiggle",
      P(circle(12, 15, 5.5), role="solid"), P(dot(10, 14.25), role="cut"), P(dot(14, 14.25), role="cut"),

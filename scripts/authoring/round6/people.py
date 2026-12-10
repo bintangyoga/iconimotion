@@ -52,15 +52,17 @@ icon("crowd", "bounce", P(circle(8.5, 5, 2)), P(circle(15.5, 5, 2)),
      P(circle(5.25, 12.5, 2)), P(arc(5.25, 20.5, 3.25, 180, 295)),
      P(circle(18.75, 12.5, 2)), P(arc(18.75, 20.5, 3.25, 245, 360)),
      A(circle(12, 11.5, 2.25)), A(arc(12, 20.5, 4.25, 180, 360)), cat="people")
-icon("family", "bounce", P(circle(5.75, 5.5, 2.25)), P(rect(3.5, 10, 4.5, 10.5, 2.25)),
-     P(circle(18.25, 5.5, 2.25)), P(rect(16, 10, 4.5, 10.5, 2.25)),
-     A(circle(12, 12.5, 1.6)), A(rect(10.25, 15.75, 3.5, 4.75, 1.6)), cat="people")
+icon("family", "bounce",
+     P(circle(6.75, 7, 2.25)), P(arc(6.75, 19, 4.5, 180, 296)),
+     P(circle(17.25, 7, 2.25)), P(arc(17.25, 19, 4.5, 244, 360)),
+     A(circle(12, 12.25, 2)), A(arc(12, 20.5, 4, 180, 360)), cat="people")
 icon("couple", "beat", P(circle(6.5, 8, 2.25)), P(arc(6.5, 20, 4, 180, 360)),
      P(circle(17.5, 8, 2.25)), P(arc(17.5, 20, 4, 180, 360)), F(place(_people_heart, .3, 12, 12.6), accent=True), cat="people")
-icon("meeting", "lift", P(circle(5.5, 7.5, 2)), P(arc(5.5, 14, 3.5, 180, 298)),
-     P(circle(18.5, 7.5, 2)), P(arc(18.5, 14, 3.5, 242, 360)),
-     A(circle(12, 6.5, 2.25)), A(arc(12, 14, 4, 180, 360)),
-     P(line(3, 17, 21, 17)), P(line(6, 17, 6, 20.5)), P(line(18, 17, 18, 20.5)), cat="people")
+icon("meeting", "lift",
+     P(circle(5.5, 9.25, 1.75)), P(arc(5.5, 15.5, 3, 180, 300)),
+     P(circle(18.5, 9.25, 1.75)), P(arc(18.5, 15.5, 3, 240, 360)),
+     A(circle(12, 7, 2.25)), A(arc(12, 15.5, 4, 180, 360)),
+     P(line(3, 15.5, 21, 15.5)), P(line(6.5, 15.5, 6.5, 20.5)), P(line(17.5, 15.5, 17.5, 20.5)), cat="people")
 icon("org-chart", "redraw", P(circle(12, 5.75, 2.5)), P(circle(5.5, 18, 2.5)), P(circle(18.5, 18, 2.5)),
      A(line(12, 8.25, 12, 11.75)), A(poly((5.5, 15.5), (5.5, 11.75), (18.5, 11.75), (18.5, 15.5), r=1.5)), cat="people")
 
@@ -69,8 +71,9 @@ icon("contact", "lift", P(rect(3.5, 5, 17, 15.5, 2.5)), P(line(8, 3, 8, 6.5)), P
      A(circle(12, 10.75, 2.5)), A("M8 17.5a4 4 0 0 1 8 0"), cat="people")
 icon("address-book", "lift", P(rect(6, 3.5, 14, 17, 2.5)), P(line(3.5, 8, 7, 8)), P(line(3.5, 12, 7, 12)), P(line(3.5, 16, 7, 16)),
      A(circle(13, 9.75, 2.25)), A("M9.25 16.75a3.75 3.75 0 0 1 7.5 0"), cat="people")
-icon("id-badge", "swing", P(rect(5.5, 6, 13, 15, 2.5)), P(line(10.5, 9.25, 13.5, 9.25)), P(line(12, 2.5, 12, 6)),
-     A(circle(12, 12.75, 1.75)), A("M8.75 18.75a3.25 3.25 0 0 1 6.5 0"), cat="people")
+icon("id-badge", "swing",
+     P(rect(5, 6.5, 14, 14.5, 2.5), role="solid"), P(line(12, 2.75, 12, 6.5)),
+     A(circle(12, 11.75, 2.25), role="cut"), A("M8.25 18.5a3.75 3.75 0 0 1 7.5 0", role="cut"), cat="people")
 
 # ---------- figures ----------
 icon("person-standing", "lift", A(circle(12, 4.75, 2)), P(line(12, 9, 12, 14)),
@@ -105,5 +108,7 @@ icon("incognito", "blink", P(poly((6.5, 9.5), (8.5, 4.5), (15.5, 4.5), (17.5, 9.
 # ---------- roles ----------
 icon("support-agent", "wiggle", P("M6 21a6 6 0 0 1 12 0"), P(circle(12, 9, 3.25)),
      A(arc(12, 9.5, 6, 190, 350)), A(rect(4.75, 8.5, 2.5, 4.5, 1.2)), A(rect(16.75, 8.5, 2.5, 4.5, 1.2)), A("M18 13v.5a2 2 0 0 1-2 2h-1"), cat="people")
-icon("user-presentation", "redraw", P(rect(11, 3.5, 10, 8, RS)), P(circle(6, 8, 2.25)), P(arc(6, 20, 4, 180, 360)),
-     P(line(8, 13.5, 11.5, 13.5)), A(poly((13.5, 9), (15.5, 7), (17, 8), (18.5, 6.5), r=.6)), cat="people")
+icon("user-presentation", "redraw",
+     P(rect(10, 3.5, 11, 9, 2), role="solid"),
+     P(circle(6.5, 13.25, 2.25)), P(arc(6.5, 20.5, 4, 180, 360)),
+     A(poly((12.75, 9.75), (14.75, 7.5), (16.25, 8.75), (18.5, 6.25), r=.6), role="cut"), cat="people")

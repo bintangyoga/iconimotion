@@ -16,11 +16,11 @@ icon("axe", "tilt",
      P("M13 11.5 5.5 19a1.6 1.6 0 0 1-2.3-2.3L10.5 9.5"),
      P("M14 13 8 7l4-4 6 6h3a7 7 0 0 1-7 7Z", role="solid"), cat="construction")
 
-_construction_chisel = [
-    (rect(1.5, 9, 8, 6, 2.5), "solid"), (line(4, 12, 7, 12), "cut"),
-    (poly((9.5, 10.25), (19.5, 10.25), (22, 13.75), (9.5, 13.75), closed=True, r=.6), "solid"),
-]
-icon("chisel", "nudge-up-right", *[P(rotate_at(d, -45), role=r) for d, r in _construction_chisel], cat="construction")
+icon("chisel", "nudge-up-right",
+     *[P(rotate_at(d, -45), role=r) for d, r in (
+         (rect(2.5, 9, 8, 6, 3), "solid"), (line(5.25, 12, 7.75, 12), "cut"),
+         (poly((10.5, 10.75), (20.5, 9.5), (20.5, 14.5), (10.5, 13.25), closed=True, r=.8), "solid"),
+     )], cat="construction")
 
 icon("clamp", "nudge-up",
      P("M17 4.5H8A2.5 2.5 0 0 0 5.5 7v6A2.5 2.5 0 0 0 8 15.5h9"),
@@ -56,9 +56,9 @@ icon("crowbar", "tilt",
      P("M20 7a3 3 0 0 0-5.1-2.1L4.6 15.2a1.8 1.8 0 0 0 0 2.5L8 21"), cat="construction")
 
 icon("hacksaw", "nudge-right",
-     P(poly((7.5, 6.5), (21, 6.5), (21, 13), r=1.5)), P(poly((21, 13), *zigzag(19, 13, 9, 13, 4, 1.4), (7.5, 13), r=.2)),
-     P(line(7.5, 6.5, 7.5, 13)),
-     P(rect(3, 9, 4.5, 11.5, 2), role="solid"),
+     P(poly((15, 10.5), (15, 5.5), (3.5, 5.5), (3.5, 13.5), r=1.5)),
+     A(poly(*zigzag(3.5, 13.5, 13, 13.5, 4, 1.6), r=.3)),
+     P(rotate_at(rect(13, 9.5, 4.5, 10, 2.25), -25, 15.25, 9.5), role="solid"),
      cat="construction")
 
 icon("utility-knife", "nudge-right",
@@ -76,10 +76,10 @@ _construction_sledge = [(rect(6.5, 3.5, 11, 5.5, 1.5), "solid"), (line(12, 9, 12
 icon("sledgehammer", "tilt", *[P(rotate_at(d, 40, 12, 12.5), role=r) for d, r in _construction_sledge], cat="construction")
 
 icon("jackhammer", "wiggle",
-     A(line(5, 4.5, 19, 4.5)), A(line(12, 4.5, 12, 7)),
-     A(poly((8, 7), (16, 7), (14.75, 15.5), (9.25, 15.5), closed=True, r=1.5), role="solid"), A(line(9, 11, 15, 11), role="cut"),
-     A(line(12, 15.5, 12, 19)),
-     P(line(4, 21, 9, 21)), P(line(15, 21, 20, 21)), cat="construction")
+     A(poly((4.5, 7), (4.5, 4.5), (19.5, 4.5), (19.5, 7), r=1.5)),
+     A(rect(9, 4.5, 6, 11, 2.5), role="solid"), A(line(11, 9.5, 13, 9.5), role="cut"),
+     A(poly((11, 15.5), (11, 18), (12, 19.75), (13, 18), (13, 15.5), r=.6), role="solid"),
+     P(line(3.5, 20.5, 8.5, 20.5)), P(line(15.5, 20.5, 20.5, 20.5)), cat="construction")
 
 icon("plumb-bob", "swing",
      P(line(12, 2.5, 12, 7.5)), P(rect(9.5, 7.5, 5, 2, 1), role="solid"),
@@ -119,9 +119,9 @@ icon("scaffolding", "redraw",
      A(line(5, 11.5, 19, 4.5)), A(line(5, 18, 19, 11.5)), cat="construction")
 
 icon("blueprint", "redraw",
-     P(rect(6, 5, 15, 15, 2), role="solid"),
-     P(rect(3, 4, 4.5, 16, 2.25), role="solid"),
-     A(poly((10.5, 9), (17.5, 9), (17.5, 16.5), (10.5, 16.5), closed=True, r=.8), role="cut"), A(line(14, 9, 14, 12.5), role="cut"), cat="construction")
+     P(rect(6.5, 5, 14.5, 14, 2), role="solid"),
+     P(rect(3, 3.5, 5, 16, 2.5), role="solid"), P(line(8, 6, 8, 17), role="cut"),
+     A(poly((11, 16), (11, 11.75), (14.25, 8.75), (17.5, 11.75), (17.5, 16), closed=True, r=.8), role="cut"), cat="construction")
 
 icon("safety-vest", "lift",
      P(poly((8.5, 3.5), (12, 9), (15.5, 3.5), (18.5, 5), (18, 9.5), (20, 11.5), (20, 20.5), (4, 20.5), (4, 11.5), (6, 9.5), (5.5, 5), closed=True, r=1.2), role="solid"),
@@ -151,9 +151,9 @@ icon("crane-hook", "swing",
 
 # ---------- machines and site ----------
 icon("crane", "swing",
-     P(poly((3, 7), (8.5, 3), (21, 7), r=1)), P(line(3, 7, 21, 7)),
-     P(line(7, 7, 7, 20.5)), P(line(10, 7, 10, 20.5)), P(poly((7, 9.5), (10, 12.5), (7, 15.5), (10, 18.5), r=.5)),
-     P(line(4.5, 20.5, 12.5, 20.5)),
+     P(poly((3, 7), (8, 3), (20.5, 7), r=1)), P(line(3, 7, 21, 7)),
+     P(line(5.75, 7, 5.75, 20.5)), P(line(10.25, 7, 10.25, 20.5)), P(poly((5.75, 7), (10.25, 13.75), (5.75, 20.5), r=.5)),
+     P(line(3.5, 20.5, 12.5, 20.5)),
      A(line(17, 7, 17, 12)), A("M17 12v2.5a1.75 1.75 0 1 1-1.75 1.75"), cat="construction")
 
 icon("excavator", "tilt",

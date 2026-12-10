@@ -47,10 +47,10 @@ icon("chevron-last", "nudge-right", P(line(17.5, 5.5, 17.5, 18.5)), A(chev((7, 5
 # ---------- panels and app chrome ----------
 icon("panel-left-close", "nudge-left", P(rect(3.5, 4.5, 17, 15, RB)), P(line(9.5, 4.5, 9.5, 19.5)), A(chev((16, 9), (13, 12), (16, 15))), cat="navigation")
 icon("panel-left-open", "nudge-right", P(rect(3.5, 4.5, 17, 15, RB)), P(line(9.5, 4.5, 9.5, 19.5)), A(chev((13.5, 9), (16.5, 12), (13.5, 15))), cat="navigation")
-icon("sitemap", "redraw", P(rect(9, 3.5, 6, 5, 1.2)), P(rect(3, 16.5, 4, 4, 1.2)), P(rect(10, 16.5, 4, 4, 1.2)), P(rect(17, 16.5, 4, 4, 1.2)),
-     A(line(12, 8.5, 12, 16.5)), A(poly((5, 16.5), (5, 12.5), (19, 12.5), (19, 16.5), r=1.2)), cat="navigation")
-icon("breadcrumb", "nudge-right", P(poly((3, 8), (6.5, 8), (9.5, 12), (6.5, 16), (3, 16), closed=True, r=.8)),
-     A(chev((12.5, 8), (15, 12), (12.5, 16))), A(chev((17.5, 8), (20, 12), (17.5, 16))), cat="navigation")
+icon("sitemap", "redraw", P(rect(8.5, 3.5, 7, 5, 1.5)), P(rect(3, 15.5, 4, 5, 1.2)), P(rect(10, 15.5, 4, 5, 1.2)), P(rect(17, 15.5, 4, 5, 1.2)),
+     A(line(12, 8.5, 12, 15.5)), A(poly((5, 15.5), (5, 12), (19, 12), (19, 15.5), r=1.2)), cat="navigation")
+icon("breadcrumb", "nudge-right", P("M4.5 7.5H8l3 4.5-3 4.5H4.5A1.5 1.5 0 0 1 3 15V9a1.5 1.5 0 0 1 1.5-1.5Z"),
+     A(chev((13.5, 7.5), (16.5, 12), (13.5, 16.5))), A(chev((18, 7.5), (21, 12), (18, 16.5))), cat="navigation")
 icon("locate", "pulse", P(circle(12, 12, 6.5)), P(line(12, 2.5, 12, 5.5)), P(line(12, 18.5, 12, 21.5)),
      P(line(2.5, 12, 5.5, 12)), P(line(18.5, 12, 21.5, 12)), A(circle(12, 12, 2)), cat="navigation")
 icon("apps", "pulse", *[K(circle(6 + 6 * (i % 3), 6 + 6 * (i // 3), .9)) for i in range(9)], cat="navigation")

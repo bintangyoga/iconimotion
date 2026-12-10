@@ -29,20 +29,20 @@ icon("bring-to-front", "lift",
      A(rect(7.75, 7.75, 8.5, 8.5, 1.5)), cat="actions")
 icon("send-to-back", "pulse",
      P(rect(3.5, 3.5, 7, 7, 1.5)), P(rect(13.5, 13.5, 7, 7, 1.5)),
-     A(poly((12.5, 8), (16, 8), (16, 11.5), r=1.2)), A(poly((11.5, 16), (8, 16), (8, 12.5), r=1.2)), cat="actions")
+     A(poly((12.75, 7), (17, 7), (17, 11.25), r=1.5)), A(poly((11.25, 17), (7, 17), (7, 12.75), r=1.5)), cat="actions")
 icon("pin-off", "redraw", P(_actions_pin), P(line(12, 14, 12, 21)), A(line(4, 4, 20, 20)), cat="actions")
 _actions_hook = "M11.7 7.36L14.53 4.53A3.5 3.5 0 0 1 19.47 9.47L16.64 12.3"
 icon("unlink", "pulse", P(_actions_hook), P(rot180(_actions_hook)),
      A(line(8.5, 3.5, 8.5, 6)), A(line(3.5, 8.5, 6, 8.5)), A(line(15.5, 18, 15.5, 20.5)), A(line(18, 15.5, 20.5, 15.5)), cat="actions")
-icon("filter-x", "turn", P(poly((3.5, 5), (17.5, 5), (12.25, 11.5), (12.25, 18.5), (8.75, 17), (8.75, 11.5), closed=True, r=1.2)),
-     A(line(15.5, 14, 20, 18.5)), A(line(20, 14, 15.5, 18.5)), cat="actions")
+# The library's filter funnel, scaled toward the top left so a badge fits bottom right.
+_actions_funnel = scale_at(poly((4, 5), (20, 5), (14, 12.5), (14, 19), (10, 17.5), (10, 12.5), closed=True, r=1.2), .82, 3.5, 4)
+icon("filter-x", "turn", P(_actions_funnel), A(line(15.25, 14.75, 20, 19.5)), A(line(20, 14.75, 15.25, 19.5)), cat="actions")
 icon("copy-check", "redraw", P(_actions_copy_back), P(_actions_copy_front), A(poly((11.5, 14.5), (13.5, 16.5), (17, 12.5), r=.8)), cat="actions")
 icon("copy-plus", "turn", P(_actions_copy_back), P(_actions_copy_front), A(line(14.25, 11.5, 14.25, 17)), A(line(11.5, 14.25, 17, 14.25)), cat="actions")
 icon("clipboard-paste", "nudge-down", P(CLIP_BOARD, role="solid"), P(CLIP, role="inset"),
      A(line(12, 10, 12, 17)), A(chev((9, 14), (12, 17), (15, 14))), cat="actions")
 icon("list-filter", "redraw", A(line(3.5, 6.5, 20.5, 6.5)), A(line(6.5, 12, 17.5, 12)), A(line(9.5, 17.5, 14.5, 17.5)), cat="actions")
-_actions_funnel = poly((3.5, 5), (17.5, 5), (12.25, 11.5), (12.25, 18.5), (8.75, 17), (8.75, 11.5), closed=True, r=1.2)
-icon("filter-plus", "turn", P(_actions_funnel), A(line(17.75, 13.5, 17.75, 19.5)), A(line(14.75, 16.5, 20.75, 16.5)), cat="actions")
+icon("filter-plus", "turn", P(_actions_funnel), A(line(17.5, 14, 17.5, 20.5)), A(line(14.25, 17.25, 20.75, 17.25)), cat="actions")
 icon("trash-x", "lid",
      P(poly((6, 7.5), (7, 20), (17, 20), (18, 7.5), r=RS), role="solid"),
      P(line(10, 11.5, 14, 15.5), role="cut"), P(line(14, 11.5, 10, 15.5), role="cut"),

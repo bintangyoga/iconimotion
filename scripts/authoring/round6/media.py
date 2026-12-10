@@ -13,20 +13,20 @@ _media_history = "M3.5 12A8.5 8.5 0 1 0 6 6"
 
 
 def _media_aperture():
-    hexv = [(12 + 3.6 * math.cos(math.radians(a)), 12 + 3.6 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
+    """Six blade edges: each runs along one side of the inner hexagon out to the rim."""
+    R, r = 9, 4.4
+    hexv = [(12 + r * math.cos(math.radians(a)), 12 + r * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
     out = []
     for i in range(6):
         a, b = hexv[i - 1], hexv[i]
         dx, dy = b[0] - a[0], b[1] - a[1]
         L = math.hypot(dx, dy)
         dx, dy = dx / L, dy / L
-        # walk from b along the edge direction until the outer circle (r = 9)
         px, py = b[0] - 12, b[1] - 12
         bq = px * dx + py * dy
-        t = -bq + math.sqrt(bq * bq - (px * px + py * py - 81))
-        out.append(line(b[0], b[1], b[0] + dx * (t - .3), b[1] + dy * (t - .3)))
+        t = -bq + math.sqrt(bq * bq - (px * px + py * py - R * R))
+        out.append(line(a[0], a[1], b[0] + dx * t, b[1] + dy * t))
     return out
-
 
 def _media_arrow_arc(cx, cy, rad, a0, a1, head=1.6):
     """Arc from a0 to a1 with a small chevron at the a1 end."""
@@ -51,7 +51,9 @@ icon("record", "pulse", P(circle(12, 12, 9), role="line"), K(circle(12, 12, 4), 
 icon("eject", "nudge-up", A(poly((12, 4.5), (19.5, 13), (4.5, 13), closed=True, r=1.3)), P(line(4.5, 18.5, 19.5, 18.5)), cat="media")
 icon("replay", "spin", A(_media_history), A(poly((6, 2.5), (6, 6), (9.5, 6), r=1.5)),
      P(poly((10.25, 9), (15, 12), (10.25, 15), closed=True, r=1)), cat="media")
-icon("repeat-one", "redraw", *[A(d) for d in _media_repeat], P(poly((10.75, 10.6), (12, 9.6), (12, 14.4), r=.5)), cat="media")
+icon("repeat-one", "redraw", A("M4 13V9A2.5 2.5 0 0 1 6.5 6.5H19.5"), A(poly((16.5, 3.5), (19.5, 6.5), (16.5, 9.5), r=1.5)),
+     A("M20 11v4a2.5 2.5 0 0 1-2.5 2.5H4.5"), A(poly((7.5, 14.5), (4.5, 17.5), (7.5, 20.5), r=1.5)),
+     P(poly((10.5, 10.75), (12.25, 9.5), (12.25, 14.5), r=.5)), cat="media")
 
 # ---------- volume ----------
 icon("volume-1", "pulse", P(move(_media_speaker, 1.5, 0)), A("M17 9a4 4 0 0 1 0 6"), cat="media")
@@ -84,7 +86,7 @@ icon("camera-off", "redraw", P(_media_camera), P(circle(12, 13, 3.5)), A(line(3.
 icon("camera-flip", "spin", P(_media_camera, role="solid"),
      *[A(d, role="cut") for d in _media_arrow_arc(12, 13, 3.5, 200, 320)],
      *[A(d, role="cut") for d in _media_arrow_arc(12, 13, 3.5, 20, 140)], cat="media")
-icon("aperture", "spin", P(circle(12, 12, 9)), *[A(d) for d in _media_aperture()], cat="media")
+icon("aperture", "spin", P(circle(12, 12, 9), role="solid"), *[A(d, role="cut") for d in _media_aperture()], cat="media")
 icon("focus", "pop",
      P(poly((3.5, 8), (3.5, 3.5), (8, 3.5), r=2)), P(poly((16, 3.5), (20.5, 3.5), (20.5, 8), r=2)),
      P(poly((20.5, 16), (20.5, 20.5), (16, 20.5), r=2)), P(poly((8, 20.5), (3.5, 20.5), (3.5, 16), r=2)),
@@ -97,7 +99,8 @@ icon("image-off", "redraw", P(rect(3.5, 4.5, 17, 15, RB)), P(_media_img_mtn), P(
 icon("images", "lift", A(poly((7.5, 4), (20.5, 4), (20.5, 16), r=2.5)),
      P(rect(3.5, 7.5, 13.5, 12.5, 2.5)), P(poly((4, 18), (8, 14), (11, 17), (13, 15), (16.5, 18), r=1)), P(circle(8, 11.25, 1.25)), cat="media")
 icon("gallery", "pulse", P(line(3.5, 7, 3.5, 17)), A(rect(7, 4, 10, 16, 2.5)), P(line(20.5, 7, 20.5, 17)), cat="media")
-icon("polaroid", "lift", P(rect(4.5, 3, 15, 18, 2.5)), A(rect(7.25, 5.75, 9.5, 9.25, 1.25)), cat="media")
+icon("polaroid", "lift", A(rotate_at(rect(4.5, 3, 15, 18, 2.5), -8, 12, 12), role="solid"),
+     A(rotate_at(rect(7.25, 5.75, 9.5, 9, 1), -8, 12, 12), role="hole"), cat="media")
 icon("film-reel", "spin", P(line(12, 21, 20.5, 21)), A(circle(12, 12, 9)),
      *[A(circle(12 + 4.75 * math.cos(math.radians(a)), 12 + 4.75 * math.sin(math.radians(a)), 1.75)) for a in (-90, 0, 90, 180)],
      cat="media")

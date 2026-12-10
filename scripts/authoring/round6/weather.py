@@ -35,10 +35,10 @@ icon("cloud-moon-rain", "nudge-down", P(place(_weather_moon, .48, 7, 7)), P(_wea
      A(line(12, 19, 11.5, 21)), A(line(15.5, 19, 15, 21)), A(line(19, 19, 18.5, 21)), cat="weather")
 
 # ---------- storms ----------
-icon("tornado", "wiggle", P(line(3.5, 4.5, 20.5, 4.5)), P(line(5.5, 8.5, 18, 8.5)), P(line(8, 12.5, 17, 12.5)),
-     P(line(10, 16.5, 16, 16.5)), P(line(11.5, 20.5, 14, 20.5)), cat="weather")
-_weather_arm = "M6.5 12a5.5 5.5 0 0 1 5.5-5.5c2.2 0 3.8-1 5-3"
-icon("hurricane", "spin", A(circle(12, 12, 2.25)), A(_weather_arm), A(rot180(_weather_arm)), cat="weather")
+icon("tornado", "wiggle", P(line(3.5, 4.5, 20.5, 4.5)), P(line(5.5, 8.5, 18.5, 8.5)), P(line(9, 12.5, 19, 12.5)),
+     P(line(10, 16.5, 16, 16.5)), P(line(8.5, 20.5, 11.5, 20.5)), cat="weather")
+_weather_arm = "M8.5 12c0-5 4-8 10-8"
+icon("hurricane", "spin", A(circle(12, 12, 3.5)), A(_weather_arm), A(rot180(_weather_arm)), cat="weather")
 icon("eclipse", "spin", P(circle(12, 12, 8.5)), A("M12 3.5a6.25 6.25 0 1 0 8.5 8.5"), cat="weather")
 icon("flood", "wiggle", P(poly((6, 14), (6, 10.5), (12, 5), (18, 10.5), (18, 14), r=1.2)),
      A(wave(16.75, x0=3, x1=21, amp=1, n=6)), A(wave(20.25, x0=3, x1=21, amp=1, n=6)), cat="weather")
@@ -61,9 +61,8 @@ icon("haze", "nudge-right", P(arc(12, 12, 4.5, 180, 360), role="solid"),
      *[P(d) for d in rays(12, 12, 6.5, 8.5, (-180, -135, -90, -45, 0))],
      A(wave(15.75, x0=4, x1=20, amp=1, n=4)), A(wave(19.5, x0=6, x1=18, amp=1, n=3)), cat="weather")
 icon("icicles", "nudge-down", P(line(3.5, 4.5, 20.5, 4.5)),
-     P(poly((5, 4.5), (6.5, 11), (8, 4.5), closed=True, r=.8)), P(poly((10, 4.5), (11.75, 16.5), (13.5, 4.5), closed=True, r=.8)),
-     P(poly((15.5, 4.5), (17, 13), (18.5, 4.5), closed=True, r=.8)),
-     A(dot(11.75, 20.25)), cat="weather")
+     A(poly((4.5, 4.5), (6.25, 12), (8, 4.5), closed=True, r=.8)), A(poly((10, 4.5), (12, 18.5), (14, 4.5), closed=True, r=.8)),
+     A(poly((16, 4.5), (17.75, 14.5), (19.5, 4.5), closed=True, r=.8)), cat="weather")
 icon("snowman", "wiggle", P(circle(12, 6.75, 3.25)), P(circle(12, 15.5, 5.25)),
      P(dot(12, 13.75), role="cut"), P(dot(12, 17.25), role="cut"),
      A(line(6.75, 13.5, 3.5, 11.5)), A(line(17.25, 13.5, 20.5, 11.5)), cat="weather")
@@ -72,10 +71,11 @@ icon("snowman", "wiggle", P(circle(12, 6.75, 3.25)), P(circle(12, 15.5, 5.25)),
 icon("windsock", "wiggle", P(line(5, 3.5, 5, 21)),
      A(poly((5, 5), (19.5, 7.25), (19.5, 10.75), (5, 13), closed=True, r=1), role="solid"),
      A(line(10, 6, 10, 12), role="cut"), A(line(14.75, 6.75, 14.75, 11.25), role="cut"), cat="weather")
-icon("weather-vane", "wiggle", A(line(4, 6, 19.5, 6)), A(chev((16.5, 3.5), (19.5, 6), (16.5, 8.5))), A(chev((3.5, 3.5), (6, 6), (3.5, 8.5))),
-     P(line(12, 6, 12, 20.5)), P(line(7, 13, 17, 13)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
-icon("anemometer", "flip-x", A(line(5, 7, 19, 7)), A("M2.5 7h5a2.5 2.5 0 0 1-5 0Z"), A("M16.5 7h5a2.5 2.5 0 0 1-5 0Z"),
-     P(line(12, 7, 12, 20.5)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
+icon("weather-vane", "wiggle", A(line(7.5, 6, 19.5, 6)), A(chev((16.5, 3.5), (19.5, 6), (16.5, 8.5))),
+     A(poly((3.5, 3.5), (7.5, 5), (7.5, 7), (3.5, 8.5), closed=True, r=.8), role="solid"),
+     P(line(12, 6, 12, 20.5)), P(line(8.5, 13, 15.5, 13)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
+icon("anemometer", "flip-x", A(line(5, 7.5, 19, 7.5)), A("M2.75 7.5h4.5a2.25 2.25 0 0 1-4.5 0Z"), A("M16.75 7.5h4.5a2.25 2.25 0 0 0-4.5 0Z"),
+     P(circle(12, 7.5, 1.25)), P(line(12, 8.75, 12, 20.5)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
 icon("barometer", "needle", P(circle(12, 12, 8.5)), *[P(dot(12 + 5.75 * math.cos(math.radians(a)), 12 + 5.75 * math.sin(math.radians(a))))
                                                      for a in (-150, -120, -90, -60, -30)],
      A(line(12, 12, 15, 8.25)), P(circle(12, 12, 1.25)), P(line(9, 16.5, 15, 16.5)), cat="weather")

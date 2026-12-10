@@ -10,6 +10,6 @@ export const AlarmClockOffIcon = /* @__PURE__ */ createIcon({
     { d: "M17.25 18.75L19 20.5" },
     { d: "M3 6L6 3" },
     { d: "M21 6L18 3" },
-    { d: "M4 4.5L20 20.5", accent: true },
+    { d: "M4.5 5L19.5 20", accent: true, shape: "cut" },
   ],
 });

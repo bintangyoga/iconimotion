@@ -17,10 +17,11 @@ icon("hot-air-balloon", "lift",
      P("M12 3a7 7 0 0 0-7 7c0 3 2.5 5.4 4.5 7h5c2-1.6 4.5-4 4.5-7a7 7 0 0 0-7-7Z", role="solid"),
      P("M12 3c-1.8 2-2.6 4.4-2.6 7s.7 5 2.6 7c1.9-2 2.6-4.4 2.6-7s-.8-5-2.6-7Z", role="cut"),
      P(rect(9.75, 18.5, 4.5, 2.75, 1)), cat="travel")
-icon("control-tower", "pulse",
-     P(poly((5.5, 4), (18.5, 4), (16.5, 9.5), (7.5, 9.5), closed=True, r=1), role="solid"),
-     P(line(8.5, 6.75, 15.5, 6.75), role="cut"),
-     P(line(10, 9.5, 10, 20.5)), P(line(14, 9.5, 14, 20.5)), P(line(6.5, 20.5, 17.5, 20.5)), cat="travel")
+icon("control-tower", "pulse", A(line(12, 3, 12, 5)),
+     P(poly((4.5, 5), (19.5, 5), (17, 10.5), (7, 10.5), closed=True, r=1), role="solid"),
+     P(line(9, 7.75, 15, 7.75), role="cut"),
+     P(poly((9.5, 10.5), (14.5, 10.5), (15.5, 20.5), (8.5, 20.5), closed=True, r=.8), role="solid"),
+     P(line(5.5, 20.5, 18.5, 20.5)), cat="travel")
 icon("seat", "tilt",
      P(rotate_at(rect(5.5, 3.5, 4.5, 12, 2.25), -12, 7.75, 15), role="solid"),
      P(rect(7.5, 12.5, 11, 4, 2), role="solid"), P(line(10, 16.5, 8.5, 20.5)), P(line(16, 16.5, 17.5, 20.5)), cat="travel")
@@ -57,13 +58,12 @@ icon("caravan", "nudge-right", P(rect(3, 5.5, 15, 11.5, 3), role="solid"), P(rec
      P(line(14, 9, 14, 17), role="cut"),
      P(line(18, 15, 21, 15)), P(circle(9.5, 18, 2)), cat="travel")
 icon("camper-van", "nudge-right",
-     P(poly((7.75, 17.5), (3.5, 17.5), (3.5, 7.5), (14.5, 7.5), (20.5, 12.5), (20.5, 17.5), (18.75, 17.5), r=1.5), role="solid"),
-     P(rect(6, 3.5, 8, 4, 1.5)), P(rect(6, 10, 5, 3, 1), role="cut"), P(line(14, 10, 14, 13), role="cut"),
+     P(poly((7.75, 17.5), (3.5, 17.5), (3.5, 8.5), (14.5, 8.5), (20.5, 13), (20.5, 17.5), (18.75, 17.5), r=1.5), role="solid"),
+     P(poly((6, 8.5), (7.5, 4.5), (12.5, 4.5), (14, 8.5), r=1)), P(rect(6.5, 11, 5, 3, 1), role="cut"),
      P(line(9.75, 17.5, 14.75, 17.5)), P(circle(7.75, 17.75, 2)), P(circle(16.75, 17.75, 2)), cat="travel")
-icon("motorcycle", "nudge-right", P(circle(5.5, 16.5, 3)), P(circle(18.5, 16.5, 3)),
-     P(poly((8.5, 11), (14.5, 11), (13, 15.5), (10, 15.5), closed=True, r=1), role="solid"),
-     P(line(5.5, 16.5, 8.5, 12.5)), P(line(4.5, 11, 9.5, 11)),
-     P(poly((18.5, 16.5), (16, 7.5), (13.5, 7.5), r=1)), cat="travel")
+icon("motorcycle", "nudge-right", P(circle(5.5, 16.5, 3), role="line"), P(circle(18.5, 16.5, 3), role="line"),
+     P(poly((3.5, 11), (9.5, 11), (11, 9), (14.5, 9), (16, 12), (13, 15.5), (9.5, 15.5), (8, 13), (5, 13), closed=True, r=1), role="solid"),
+     P(poly((18.5, 16.5), (16, 7), (14, 7), r=1)), cat="travel")
 icon("scooter", "nudge-right", P(circle(5.5, 18.5, 2)), P(circle(18.5, 18.5, 2)), P(poly((7.5, 18.5), (15, 18.5), (17, 4.5), r=1.2)),
      A(line(14, 4.5, 19.5, 4.5)), cat="travel")
 icon("road", "nudge-up", P(line(3.5, 20.5, 9, 3.5)), P(line(20.5, 20.5, 15, 3.5)),
@@ -87,9 +87,10 @@ icon("tram", "nudge-right", P(rect(5.5, 7, 13, 11, 2.5), role="solid"), P(line(5
 icon("cable-car", "swing", P(line(3, 5, 21, 3.5)),
      A(line(12, 4.25, 12, 9)), A(rect(6, 9, 12, 10.5, 2.5), role="solid"), A(line(6, 13.5, 18, 13.5), role="cut"),
      A(line(12, 9, 12, 13.5), role="cut"), cat="travel")
-icon("locomotive", "nudge-right", P(rect(13.5, 4.5, 7, 10, 1.5), role="solid"), P(rect(15.5, 6.75, 3, 3, 1), role="cut"),
-     P(rect(3.5, 9, 10, 5.5, 2), role="solid"), P(rect(5.5, 4.5, 3, 4.5, 1), role="solid"),
-     P(circle(7, 18.5, 2)), P(circle(17, 18.5, 2)), P(line(9, 18.5, 15, 18.5)), cat="travel")
+icon("locomotive", "nudge-right",
+     P(poly((3.5, 16.5), (3.5, 10.5), (13.5, 10.5), (13.5, 4.5), (20.5, 4.5), (20.5, 16.5), closed=True, r=1.5), role="solid"),
+     P(rect(15.5, 6.75, 3, 3.25, 1), role="cut"), P(poly((5.5, 10.5), (5, 5.5), (9, 5.5), (8.5, 10.5), closed=True, r=.8), role="solid"),
+     P(circle(7.5, 19, 1.75)), P(circle(16.5, 19, 1.75)), P(line(9.25, 19, 14.75, 19)), cat="travel")
 
 # ---------- water ----------
 icon("sailboat", "tilt", P(_travel_hull), P(line(12, 15.5, 12, 3.5)),

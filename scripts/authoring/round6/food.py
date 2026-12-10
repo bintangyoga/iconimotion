@@ -91,30 +91,44 @@ icon("cheese", "pop",
      P(line(3.5, 12.5, 20.5, 12.5), role="cut"),
      P(circle(9, 15.75, 1.25), role="hole"), P(circle(15.75, 16, 1.5), role="hole"), P(circle(14.5, 9.75, .9), role="hole"), cat="food")
 
-_food_cr_ic = (12, 12 + 8.57)  # inner arc centre (tips at y 17.5, top at y 12)
-_food_cr_oc = (12, 6 + 8.53)   # outer arc centre (top at y 6)
+_food_cr_o, _food_cr_r = (12, 15.5), 8              # outer circle of the scalloped back
+_food_cr_ic, _food_cr_ir = (12, 20.73), 7.48       # inner (belly) arc through both tips
+_food_cr_angles = (-205, -165, -115, -65, -15, 25)  # segment boundaries; tips at both ends
+
+
+def _food_cr_pt(deg, rad=None):
+    rad = _food_cr_r if rad is None else rad
+    return (_food_cr_o[0] + rad * math.cos(math.radians(deg)), _food_cr_o[1] + rad * math.sin(math.radians(deg)))
+
+
+def _food_croissant():
+    """Croissant outline: five scalloped segments over a concave belly."""
+    d = "M" + pt(_food_cr_pt(_food_cr_angles[0]))
+    for a0, a in zip(_food_cr_angles, _food_cr_angles[1:]):
+        br = _food_cr_r * math.sin(math.radians((a - a0) / 2)) * 1.08
+        d += f"A{f(br)} {f(br)} 0 0 1 " + pt(_food_cr_pt(a))
+    return d + f"A{f(_food_cr_ir)} {f(_food_cr_ir)} 0 0 0 " + pt(_food_cr_pt(_food_cr_angles[0])) + "Z"
 
 
 def _food_cr_cut(deg):
-    """Radial segment line across the croissant band at `deg` around the outer centre."""
-    ox, oy = _food_cr_oc
+    """Segment crease along the ray at `deg`, kept clear of both edges."""
     c, s_ = math.cos(math.radians(deg)), math.sin(math.radians(deg))
-    # distance along the ray to the inner circle
+    ox, oy = _food_cr_o
     dx, dy = ox - _food_cr_ic[0], oy - _food_cr_ic[1]
     bq = 2 * (c * dx + s_ * dy)
-    cq = dx * dx + dy * dy - 8.57 ** 2
+    cq = dx * dx + dy * dy - _food_cr_ir ** 2
     t_in = (-bq + math.sqrt(bq * bq - 4 * cq)) / 2
-    return line(ox + c * (8.53 - 1.7), oy + s_ * (8.53 - 1.7), ox + c * (t_in + 1.7), oy + s_ * (t_in + 1.7))
+    return line(*_food_cr_pt(deg, _food_cr_r - .9), *_food_cr_pt(deg, t_in + 1.1))
 
 
 icon("croissant", "wiggle",
-     P("M4 17.5A8.53 8.53 0 1 1 20 17.5A8.57 8.57 0 0 0 4 17.5Z", role="solid"),
-     *[P(_food_cr_cut(a), role="cut") for a in (-130, -90, -50)], cat="food")
+     P(_food_croissant(), role="solid"),
+     *[P(_food_cr_cut(a), role="cut") for a in (-165, -115, -65, -15)], cat="food")
 
 icon("sandwich", "lift",
-     A(rect(3.5, 4.5, 17, 4.5, 1.75), role="solid"),
-     P(wave(12, 3, 21, 1, 6)), P(line(4.5, 15, 19.5, 15)),
-     P(rect(3.5, 17, 17, 3.5, 1.75), role="solid"), cat="food")
+     A(poly((3.5, 10.5), (12, 4), (20.5, 10.5), closed=True, r=1.5), role="solid"),
+     P(wave(13.25, 3.5, 20.5, .9, 5)),
+     P(rect(3.5, 16, 17, 4.5, 1.75), role="solid"), cat="food")
 
 _food_taco = "M3.5 18.5a8.5 8.5 0 0 1 17 0Z"
 icon("taco", "wiggle",
@@ -127,9 +141,8 @@ icon("hot-dog", "wiggle",
      A(rotate_at(wave(10, 6, 18, .8, 6), -18, 12, 12), role="cut"), cat="food")
 
 icon("french-fries", "lift",
-     A(line(8.5, 10, 7.5, 4)), A(line(12, 10, 12, 3)), A(line(15.5, 10, 16.5, 4.5)),
-     P("M5 10h14l-1.6 9.3a1.5 1.5 0 0 1-1.5 1.2H8.1a1.5 1.5 0 0 1-1.5-1.2Z", role="solid"),
-     P("M9 13.5a3 3 0 0 0 6 0", role="cut"), cat="food")
+     A(line(7.5, 11.4, 6.75, 5)), A(line(10.5, 11.9, 10.25, 3.5)), A(line(13.5, 11.9, 13.75, 3.5)), A(line(16.5, 11.4, 17.25, 5)),
+     P("M5 10.5Q12 13.5 19 10.5l-1.6 8.8a1.5 1.5 0 0 1-1.5 1.2H8.1a1.5 1.5 0 0 1-1.5-1.2Z", role="solid"), cat="food")
 
 icon("noodles", "lift",
      P("M3.5 12.5h17a8.5 8 0 0 1-17 0Z", role="solid"),
@@ -137,9 +150,9 @@ icon("noodles", "lift",
      A("M9.5 12.5c-.8-.8-.8-1.6 0-2.4s.8-1.6 0-2.4"), A("M13 12.5c-.8-.8-.8-1.6 0-2.4s.8-1.6 0-2.4"), cat="food")
 
 icon("sushi", "pop",
-     P(rect(4, 11, 16, 8.5, 3), role="solid"),
-     A("M3.5 10.5c0-2.2 1.8-4 4-4h9c2.2 0 4 1.8 4 4a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1Z", role="solid"),
-     P(rect(10.5, 9, 3, 10.5, 1), role="cut"), cat="food")
+     P("M4.5 8.5v7c0 2.2 3.4 4 7.5 4s7.5-1.8 7.5-4v-7", role="solid"),
+     P(ellipse(12, 8.5, 7.5, 4), role="solid"), P("M4.5 8.5a7.5 4 0 0 0 15 0", role="cut"),
+     A(ellipse(12, 8.5, 3.75, 1.75), role="cut"), cat="food")
 
 icon("drumstick", "wiggle",
      P(rotate_at(ellipse(9.75, 9.75, 6.5, 5), 45, 9.75, 9.75), role="solid"),
