@@ -105,7 +105,7 @@ export const PACKAGE_MANAGERS = [
 export const FAQ: { q: string; a: string }[] = [
   {
     q: "What is iconimotion?",
-    a: "iconimotion is an open-source library of 1,369 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover or focus. It comes in outline, duotone and filled variants.",
+    a: "iconimotion is an open-source library of 2,521 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover or focus. It comes in outline, duotone and filled variants.",
   },
   {
     q: "Can I import only one category?",
@@ -117,7 +117,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Does it need Framer Motion or another animation library?",
-    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 1,369 icons are about 125 kB gzipped, and a single icon costs about 4.5 kB.",
+    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 2,521 icons are about 270 kB gzipped, and a single icon costs about 4.5 kB.",
   },
   {
     q: "Does it work with Next.js and server rendering?",

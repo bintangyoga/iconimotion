@@ -175,7 +175,8 @@ describe("variants", () => {
         unmount();
       }
     }
-  });
+    // Renders every icon twice, so it needs more than the default 5 s on CI runners.
+  }, 60_000);
 
   it("leaves outline untouched and unmarked", () => {
     const svg = svgOf(render(<IconiMotion name="wallet" variant="outline" />).container);

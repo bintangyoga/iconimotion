@@ -14,7 +14,7 @@ export interface CategoryCopy {
 const COPY: Record<string, CategoryCopy> = {
   dashboard: { label: "dashboard and chart", blurb: "Charts, gauges, tables and KPI cards that draw in as data loads.", uses: "admin panels, analytics dashboards and reports" },
   finance: { label: "finance and payment", blurb: "Wallets, cards, coins, banks, invoices and currency signs.", uses: "fintech apps, checkout flows, billing pages and banking dashboards" },
-  commerce: { label: "e-commerce and shopping", blurb: "Carts, bags, packages, delivery trucks, stores, tickets and codes.", uses: "online stores, order tracking and point-of-sale screens" },
+  commerce: { label: "shopping and retail", blurb: "Stores, carts, bags, price tags, discounts, receipts, cash drawers, scales, stock, crates and gifts.", uses: "online stores, point-of-sale and retail screens, inventory and order tracking" },
   actions: { label: "action and UI control", blurb: "Add, edit, copy, delete, filter, share and settings controls.", uses: "toolbars, buttons, menus and table actions" },
   text: { label: "text and editor", blurb: "Text formatting, alignment and typography controls.", uses: "rich text editors, CMS screens and writing apps" },
   design: { label: "design tool", blurb: "Palettes, brushes, pipettes, crop and other design controls.", uses: "design tools, theme settings and image editors" },
@@ -38,7 +38,11 @@ const COPY: Record<string, CategoryCopy> = {
   developer: { label: "developer and git", blurb: "Branches, commits, merges, pull requests, forks, braces, regex, functions and workflows.", uses: "developer tools, docs, CI dashboards and code review apps" },
   household: { label: "home and household", blurb: "Sofas, lamps, fans, bathtubs, showers, washing machines, fridges, ovens, doors and windows.", uses: "smart home apps, property listings, home services and furniture stores" },
   construction: { label: "tools and construction", blurb: "Screwdrivers, saws, drills, tape measures, paint rollers, levels, toolboxes, hard hats and traffic cones.", uses: "repair and renovation apps, contractor tools and under-construction pages" },
-  baby: { label: "baby and parenting", blurb: "Baby bottles, pacifiers, strollers, cribs, rattles, onesies, teddy bears, toy blocks and footprints.", uses: "pregnancy and parenting apps, baby stores and childcare services" },
+  baby: { label: "baby and parenting", blurb: "Bottles, feeding, bath time, diapers, health checks, sleep, milestones, baby clothes, strollers, nursery gear and toys.", uses: "parenting apps, baby stores, daycare and childcare services" },
+  marketplace: { label: "online marketplace", blurb: "Online stores, listings, vouchers, flash sales, live shopping, reviews, order statuses, couriers, waybills, payment methods, refunds and returns.", uses: "marketplace apps, seller centres, checkout pages and order tracking" },
+  clothing: { label: "clothing and fashion", blurb: "Shirts, dresses, long pants, jeans, skirts, jackets, kebaya, batik, shoes, hats, sewing tools, laundry care labels and sizes.", uses: "fashion stores, laundry apps, tailors and wardrobe apps" },
+  women: { label: "women and beauty", blurb: "Women figures and roles, periods and women's health, makeup, skincare, hair tools, jewelry, handbags and heels.", uses: "women's health apps, beauty stores, salons and community pages" },
+  pregnancy: { label: "pregnancy and maternity", blurb: "Pregnancy tests, ultrasounds, the fetus by trimester, checkups, pregnant figures, symptoms, foods to avoid, baby size by week, labor and postpartum.", uses: "pregnancy trackers, clinics, midwife apps and maternity stores" },
 };
 
 export function categoryCopy(id: string): CategoryCopy {
