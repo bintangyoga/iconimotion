@@ -4,7 +4,13 @@ import { AccessibilityIcon } from "./accessibility";
 import { AccordionIcon } from "./accordion";
 import { AcornIcon } from "./acorn";
 import { ActivityIcon } from "./activity";
+import { ActivityCubeIcon } from "./activity-cube";
+import { AddListingIcon } from "./add-listing";
 import { AddressBookIcon } from "./address-book";
+import { AddressEditIcon } from "./address-edit";
+import { AddressListIcon } from "./address-list";
+import { AffiliateLinkIcon } from "./affiliate-link";
+import { AirCargoIcon } from "./air-cargo";
 import { AirConditionerIcon } from "./air-conditioner";
 import { AirplayIcon } from "./airplay";
 import { AlarmClockIcon } from "./alarm-clock";
@@ -22,18 +28,24 @@ import { AlignJustifyIcon } from "./align-justify";
 import { AlignLeftIcon } from "./align-left";
 import { AlignRightIcon } from "./align-right";
 import { AlignVerticalBottomIcon } from "./align-vertical-bottom";
+import { AlohaShirtIcon } from "./aloha-shirt";
 import { AmbulanceIcon } from "./ambulance";
 import { AmericanFootballIcon } from "./american-football";
+import { AmniocentesisIcon } from "./amniocentesis";
+import { AmnioticSacIcon } from "./amniotic-sac";
 import { AmpersandIcon } from "./ampersand";
 import { AmplifierIcon } from "./amplifier";
 import { AnchorIcon } from "./anchor";
 import { AnemometerIcon } from "./anemometer";
 import { AngryIcon } from "./angry";
+import { AnkleBootIcon } from "./ankle-boot";
 import { AntIcon } from "./ant";
 import { AnvilIcon } from "./anvil";
 import { ApertureIcon } from "./aperture";
 import { AppleIcon } from "./apple";
 import { AppsIcon } from "./apps";
+import { ApronIcon } from "./apron";
+import { ArViewIcon } from "./ar-view";
 import { ArcheryIcon } from "./archery";
 import { ArchiveIcon } from "./archive";
 import { AreaChartIcon } from "./area-chart";
@@ -57,33 +69,88 @@ import { ArrowUpLeftIcon } from "./arrow-up-left";
 import { ArrowUpRightIcon } from "./arrow-up-right";
 import { ArrowUpToLineIcon } from "./arrow-up-to-line";
 import { ArtboardIcon } from "./artboard";
+import { AskMidwifeIcon } from "./ask-midwife";
 import { AspectRatioIcon } from "./aspect-ratio";
 import { AsteriskIcon } from "./asterisk";
 import { AtSignIcon } from "./at-sign";
 import { AtmIcon } from "./atm";
 import { AtomIcon } from "./atom";
+import { AuctionBidIcon } from "./auction-bid";
 import { AudioJackIcon } from "./audio-jack";
 import { AudioMixerIcon } from "./audio-mixer";
 import { AudioWaveformIcon } from "./audio-waveform";
+import { AutoDeliveryIcon } from "./auto-delivery";
+import { AutoReplyIcon } from "./auto-reply";
 import { AvocadoIcon } from "./avocado";
 import { AwardIcon } from "./award";
 import { AxeIcon } from "./axe";
 import { BabyIcon } from "./baby";
 import { BabyBathIcon } from "./baby-bath";
 import { BabyBlanketIcon } from "./baby-blanket";
+import { BabyBluesIcon } from "./baby-blues";
+import { BabyBonnetIcon } from "./baby-bonnet";
 import { BabyBottleIcon } from "./baby-bottle";
+import { BabyBowlIcon } from "./baby-bowl";
+import { BabyBoyIcon } from "./baby-boy";
+import { BabyCameraIcon } from "./baby-camera";
 import { BabyCarrierIcon } from "./baby-carrier";
+import { BabyCerealIcon } from "./baby-cereal";
+import { BabyCheckIcon } from "./baby-check";
+import { BabyCheckupIcon } from "./baby-checkup";
+import { BabyCogIcon } from "./baby-cog";
+import { BabyCryingIcon } from "./baby-crying";
+import { BabyCutleryIcon } from "./baby-cutlery";
+import { BabyDollIcon } from "./baby-doll";
+import { BabyDressIcon } from "./baby-dress";
+import { BabyFeverIcon } from "./baby-fever";
 import { BabyFoodIcon } from "./baby-food";
 import { BabyFormulaIcon } from "./baby-formula";
 import { BabyGateIcon } from "./baby-gate";
+import { BabyGirlIcon } from "./baby-girl";
 import { BabyHatIcon } from "./baby-hat";
+import { BabyHeadDownIcon } from "./baby-head-down";
+import { BabyHeartIcon } from "./baby-heart";
+import { BabyKickIcon } from "./baby-kick";
+import { BabyLaughingIcon } from "./baby-laughing";
+import { BabyLotionIcon } from "./baby-lotion";
+import { BabyMilestoneIcon } from "./baby-milestone";
+import { BabyMinusIcon } from "./baby-minus";
 import { BabyMobileIcon } from "./baby-mobile";
 import { BabyMonitorIcon } from "./baby-monitor";
+import { BabyMonitorAppIcon } from "./baby-monitor-app";
+import { BabyNamesIcon } from "./baby-names";
+import { BabyOilIcon } from "./baby-oil";
+import { BabyOnBoardIcon } from "./baby-on-board";
+import { BabyPhotoIcon } from "./baby-photo";
+import { BabyPinIcon } from "./baby-pin";
+import { BabyPlusIcon } from "./baby-plus";
+import { BabyPowderIcon } from "./baby-powder";
+import { BabyRegistryIcon } from "./baby-registry";
+import { BabyRomperIcon } from "./baby-romper";
+import { BabySavingsIcon } from "./baby-savings";
 import { BabyScaleIcon } from "./baby-scale";
+import { BabyShampooIcon } from "./baby-shampoo";
+import { BabyShoeIcon } from "./baby-shoe";
+import { BabyShoppingIcon } from "./baby-shopping";
+import { BabyShowerIcon } from "./baby-shower";
+import { BabySittingIcon } from "./baby-sitting";
+import { BabySleepingIcon } from "./baby-sleeping";
+import { BabySoapIcon } from "./baby-soap";
 import { BabySockIcon } from "./baby-sock";
 import { BabySpoonIcon } from "./baby-spoon";
+import { BabySurprisedIcon } from "./baby-surprised";
 import { BabySwingIcon } from "./baby-swing";
+import { BabySyrupIcon } from "./baby-syrup";
+import { BabyToothbrushIcon } from "./baby-toothbrush";
+import { BabyTurningIcon } from "./baby-turning";
+import { BabyVaccineIcon } from "./baby-vaccine";
+import { BabyWalkerIcon } from "./baby-walker";
 import { BabyWipesIcon } from "./baby-wipes";
+import { BabyXIcon } from "./baby-x";
+import { BabymoonIcon } from "./babymoon";
+import { BabysitterIcon } from "./babysitter";
+import { BackInStockIcon } from "./back-in-stock";
+import { BackPainIcon } from "./back-pain";
 import { BackpackIcon } from "./backpack";
 import { BacteriaIcon } from "./bacteria";
 import { BadgeAlertIcon } from "./badge-alert";
@@ -95,66 +162,130 @@ import { BadgePercentIcon } from "./badge-percent";
 import { BadgePlusIcon } from "./badge-plus";
 import { BadgeXIcon } from "./badge-x";
 import { BadmintonIcon } from "./badminton";
+import { BagCharmIcon } from "./bag-charm";
 import { BagCheckIcon } from "./bag-check";
+import { BagClockIcon } from "./bag-clock";
 import { BagHeartIcon } from "./bag-heart";
+import { BagMinusIcon } from "./bag-minus";
+import { BagPercentIcon } from "./bag-percent";
 import { BagPlusIcon } from "./bag-plus";
+import { BagStarIcon } from "./bag-star";
 import { BagXIcon } from "./bag-x";
 import { BaggageClaimIcon } from "./baggage-claim";
+import { BajuKokoIcon } from "./baju-koko";
+import { BallGownIcon } from "./ball-gown";
+import { BallPitIcon } from "./ball-pit";
+import { BalletFlatIcon } from "./ballet-flat";
 import { BalloonIcon } from "./balloon";
 import { BanIcon } from "./ban";
 import { BananaIcon } from "./banana";
 import { BandageIcon } from "./bandage";
+import { BanglesIcon } from "./bangles";
 import { BanjoIcon } from "./banjo";
 import { BankIcon } from "./bank";
+import { BankTransferIcon } from "./bank-transfer";
 import { BanknoteIcon } from "./banknote";
 import { BanknoteArrowDownIcon } from "./banknote-arrow-down";
 import { BanknoteArrowUpIcon } from "./banknote-arrow-up";
+import { BanknoteCheckIcon } from "./banknote-check";
+import { BannerCarouselIcon } from "./banner-carousel";
+import { BannerStandIcon } from "./banner-stand";
 import { BarChartIcon } from "./bar-chart";
 import { BarChartHorizontalIcon } from "./bar-chart-horizontal";
 import { BarChartStackedIcon } from "./bar-chart-stacked";
 import { BarcodeIcon } from "./barcode";
+import { BarcodeLabelIcon } from "./barcode-label";
+import { BargainBinIcon } from "./bargain-bin";
 import { BarometerIcon } from "./barometer";
+import { BarrelIcon } from "./barrel";
+import { BarterIcon } from "./barter";
 import { BaseballIcon } from "./baseball";
+import { BaseballCapIcon } from "./baseball-cap";
 import { BaselineIcon } from "./baseline";
+import { BasketCheckIcon } from "./basket-check";
+import { BasketHeartIcon } from "./basket-heart";
+import { BasketMinusIcon } from "./basket-minus";
 import { BasketPlusIcon } from "./basket-plus";
+import { BasketTrolleyIcon } from "./basket-trolley";
+import { BasketXIcon } from "./basket-x";
 import { BasketballIcon } from "./basketball";
+import { BassinetIcon } from "./bassinet";
+import { BathMittIcon } from "./bath-mitt";
+import { BathSpongeIcon } from "./bath-sponge";
+import { BathThermometerIcon } from "./bath-thermometer";
+import { BathTimeIcon } from "./bath-time";
+import { BathrobeIcon } from "./bathrobe";
 import { BathtubIcon } from "./bathtub";
+import { BatikShirtIcon } from "./batik-shirt";
 import { BatteryIcon } from "./battery";
 import { BatteryChargingIcon } from "./battery-charging";
 import { BatteryLowIcon } from "./battery-low";
 import { BatteryWarningIcon } from "./battery-warning";
+import { BeachBallIcon } from "./beach-ball";
 import { BeachUmbrellaIcon } from "./beach-umbrella";
 import { BeakerIcon } from "./beaker";
+import { BeanieIcon } from "./beanie";
 import { BeatPadIcon } from "./beat-pad";
 import { BedIcon } from "./bed";
 import { BedDoubleIcon } from "./bed-double";
+import { BedtimeStoryIcon } from "./bedtime-story";
 import { BeeIcon } from "./bee";
 import { BeerIcon } from "./beer";
 import { BellIcon } from "./bell";
+import { BellBottomsIcon } from "./bell-bottoms";
 import { BellDotIcon } from "./bell-dot";
 import { BellOffIcon } from "./bell-off";
 import { BellPlusIcon } from "./bell-plus";
 import { BellRingIcon } from "./bell-ring";
+import { BellyBandIcon } from "./belly-band";
+import { BellyMeasureIcon } from "./belly-measure";
+import { BellyMusicIcon } from "./belly-music";
+import { BellyOilIcon } from "./belly-oil";
+import { BellyPaintingIcon } from "./belly-painting";
+import { BellyUltrasoundIcon } from "./belly-ultrasound";
+import { BeltIcon } from "./belt";
+import { BeretIcon } from "./beret";
+import { BestPriceIcon } from "./best-price";
+import { BestSellerIcon } from "./best-seller";
 import { BezierCurveIcon } from "./bezier-curve";
 import { BibIcon } from "./bib";
 import { BicycleIcon } from "./bicycle";
+import { BigSiblingIcon } from "./big-sibling";
+import { BikeCourierIcon } from "./bike-courier";
 import { BinaryIcon } from "./binary";
 import { BinocularsIcon } from "./binoculars";
 import { BirdIcon } from "./bird";
+import { BirthIcon } from "./birth";
+import { BirthCertificateIcon } from "./birth-certificate";
+import { BirthControlPillsIcon } from "./birth-control-pills";
+import { BirthCountdownIcon } from "./birth-countdown";
+import { BirthPlanIcon } from "./birth-plan";
+import { BirthTimeIcon } from "./birth-time";
 import { BitcoinIcon } from "./bitcoin";
+import { BlackoutBlindIcon } from "./blackout-blind";
+import { BladeSignIcon } from "./blade-sign";
+import { BlastocystIcon } from "./blastocyst";
+import { BlazerIcon } from "./blazer";
 import { BlendIcon } from "./blend";
 import { BlenderIcon } from "./blender";
 import { BlisterPackIcon } from "./blister-pack";
 import { BloodDropIcon } from "./blood-drop";
 import { BloodPressureIcon } from "./blood-pressure";
 import { BloodTestIcon } from "./blood-test";
+import { BlouseIcon } from "./blouse";
 import { BlueprintIcon } from "./blueprint";
 import { BluetoothIcon } from "./bluetooth";
 import { BluetoothOffIcon } from "./bluetooth-off";
+import { BlushIcon } from "./blush";
+import { BoardShortsIcon } from "./board-shorts";
 import { BoardingPassIcon } from "./boarding-pass";
+import { BobbyPinIcon } from "./bobby-pin";
+import { BodysuitLongSleeveIcon } from "./bodysuit-long-sleeve";
+import { BogoIcon } from "./bogo";
 import { BoldIcon } from "./bold";
 import { BoltIcon } from "./bolt";
 import { BombIcon } from "./bomb";
+import { BomberJacketIcon } from "./bomber-jacket";
 import { BoneIcon } from "./bone";
 import { BookIcon } from "./book";
 import { BookCodeIcon } from "./book-code";
@@ -163,6 +294,7 @@ import { BookOpenIcon } from "./book-open";
 import { BookOpenCheckIcon } from "./book-open-check";
 import { BookOpenTextIcon } from "./book-open-text";
 import { BookSearchIcon } from "./book-search";
+import { BookShopIcon } from "./book-shop";
 import { BookmarkIcon } from "./bookmark";
 import { BooksIcon } from "./books";
 import { BookshelfIcon } from "./bookshelf";
@@ -171,34 +303,78 @@ import { BooleanIntersectIcon } from "./boolean-intersect";
 import { BooleanSubtractIcon } from "./boolean-subtract";
 import { BooleanUnionIcon } from "./boolean-union";
 import { BoomboxIcon } from "./boombox";
+import { BoostListingIcon } from "./boost-listing";
+import { BootIcon } from "./boot";
+import { BootiesIcon } from "./booties";
 import { BotIcon } from "./bot";
+import { BottleBrushIcon } from "./bottle-brush";
+import { BottleCheckIcon } from "./bottle-check";
+import { BottleCrateIcon } from "./bottle-crate";
+import { BottleFeedingIcon } from "./bottle-feeding";
+import { BottleMeasureIcon } from "./bottle-measure";
+import { BottleNippleIcon } from "./bottle-nipple";
+import { BottlePlusIcon } from "./bottle-plus";
+import { BottleShakeIcon } from "./bottle-shake";
+import { BottleSterilizerIcon } from "./bottle-sterilizer";
+import { BottleWarmerIcon } from "./bottle-warmer";
+import { BouncerSeatIcon } from "./bouncer-seat";
+import { BouncyCastleIcon } from "./bouncy-castle";
+import { BoutiqueIcon } from "./boutique";
+import { BowTieIcon } from "./bow-tie";
 import { BowlingIcon } from "./bowling";
+import { BoxTagIcon } from "./box-tag";
+import { BoxersIcon } from "./boxers";
 import { BoxesIcon } from "./boxes";
 import { BoxingIcon } from "./boxing";
+import { BraIcon } from "./bra";
+import { BraceletIcon } from "./bracelet";
 import { BracesIcon } from "./braces";
 import { BracketsIcon } from "./brackets";
+import { BraidIcon } from "./braid";
 import { BrainIcon } from "./brain";
 import { BranchIcon } from "./branch";
 import { BreadIcon } from "./bread";
 import { BreadcrumbIcon } from "./breadcrumb";
 import { BreakpointIcon } from "./breakpoint";
+import { BreastMilkIcon } from "./breast-milk";
+import { BreastPumpIcon } from "./breast-pump";
+import { BreastfeedingIcon } from "./breastfeeding";
+import { BreathingExerciseIcon } from "./breathing-exercise";
 import { BrickWallIcon } from "./brick-wall";
+import { BrideIcon } from "./bride";
 import { BridgeIcon } from "./bridge";
+import { BriefsIcon } from "./briefs";
 import { BringToFrontIcon } from "./bring-to-front";
 import { BroadcastIcon } from "./broadcast";
 import { BroccoliIcon } from "./broccoli";
 import { BroomIcon } from "./broom";
 import { BrowserCodeIcon } from "./browser-code";
 import { BrushIcon } from "./brush";
+import { BrushCupIcon } from "./brush-cup";
 import { BubbleChartIcon } from "./bubble-chart";
+import { BubbleWandIcon } from "./bubble-wand";
+import { BubbleWrapIcon } from "./bubble-wrap";
 import { BucketIcon } from "./bucket";
+import { BucketHatIcon } from "./bucket-hat";
 import { BugIcon } from "./bug";
 import { BugPlayIcon } from "./bug-play";
+import { BulkListingIcon } from "./bulk-listing";
+import { BulkOrderIcon } from "./bulk-order";
 import { BulldozerIcon } from "./bulldozer";
+import { BumpHeartIcon } from "./bump-heart";
+import { BumpPhotoIcon } from "./bump-photo";
+import { BumpProgressIcon } from "./bump-progress";
+import { BumpSelfieIcon } from "./bump-selfie";
 import { BurgerIcon } from "./burger";
 import { BusIcon } from "./bus";
 import { BusStopIcon } from "./bus-stop";
+import { BusinesswomanIcon } from "./businesswoman";
 import { ButterflyIcon } from "./butterfly";
+import { ButtonShirtIcon } from "./button-shirt";
+import { BuyAgainIcon } from "./buy-again";
+import { BuyNowIcon } from "./buy-now";
+import { BuyerProtectionIcon } from "./buyer-protection";
+import { CabinetLockIcon } from "./cabinet-lock";
 import { CableIcon } from "./cable";
 import { CableCarIcon } from "./cable-car";
 import { CactusIcon } from "./cactus";
@@ -209,31 +385,71 @@ import { CalendarMedicalIcon } from "./calendar-medical";
 import { CameraIcon } from "./camera";
 import { CameraFlipIcon } from "./camera-flip";
 import { CameraOffIcon } from "./camera-off";
+import { CamisoleIcon } from "./camisole";
 import { CamperVanIcon } from "./camper-van";
 import { CandleIcon } from "./candle";
 import { CandlestickIcon } from "./candlestick";
 import { CandyIcon } from "./candy";
+import { CandyJarIcon } from "./candy-jar";
 import { CaneIcon } from "./cane";
+import { CapeIcon } from "./cape";
 import { CaptionsIcon } from "./captions";
 import { CarIcon } from "./car";
 import { CarKeyIcon } from "./car-key";
 import { CarSeatIcon } from "./car-seat";
 import { CarabinerIcon } from "./carabiner";
 import { CaravanIcon } from "./caravan";
+import { CardOnlineIcon } from "./card-online";
+import { CardiganIcon } from "./cardigan";
+import { CareDoNotWashIcon } from "./care-do-not-wash";
+import { CareDripDryIcon } from "./care-drip-dry";
+import { CareDryCleanIcon } from "./care-dry-clean";
+import { CareDryFlatIcon } from "./care-dry-flat";
+import { CareDryShadeIcon } from "./care-dry-shade";
+import { CareHandWashIcon } from "./care-hand-wash";
+import { CareIronHighIcon } from "./care-iron-high";
+import { CareIronLowIcon } from "./care-iron-low";
+import { CareLabelIcon } from "./care-label";
+import { CareLineDryIcon } from "./care-line-dry";
+import { CareNoBleachIcon } from "./care-no-bleach";
+import { CareNoDryCleanIcon } from "./care-no-dry-clean";
+import { CareNoIronIcon } from "./care-no-iron";
+import { CareNoTumbleDryIcon } from "./care-no-tumble-dry";
+import { CareNonChlorineBleachIcon } from "./care-non-chlorine-bleach";
+import { CareTumbleDryIcon } from "./care-tumble-dry";
+import { CareTumbleDryLowIcon } from "./care-tumble-dry-low";
+import { CareWashIcon } from "./care-wash";
+import { CareWashColdIcon } from "./care-wash-cold";
+import { CareWashGentleIcon } from "./care-wash-gentle";
+import { CareWashHotIcon } from "./care-wash-hot";
+import { CareWashWarmIcon } from "./care-wash-warm";
+import { CargoPantsIcon } from "./cargo-pants";
+import { CargoShortsIcon } from "./cargo-shorts";
 import { CarpenterSquareIcon } from "./carpenter-square";
 import { CarrotIcon } from "./carrot";
 import { CartCheckIcon } from "./cart-check";
+import { CartClockIcon } from "./cart-clock";
+import { CartFullIcon } from "./cart-full";
+import { CartHeartIcon } from "./cart-heart";
 import { CartMinusIcon } from "./cart-minus";
 import { CartPlusIcon } from "./cart-plus";
+import { CartReturnIcon } from "./cart-return";
 import { CartXIcon } from "./cart-x";
+import { CartonIcon } from "./carton";
 import { CaseUpperIcon } from "./case-upper";
+import { CashDrawerIcon } from "./cash-drawer";
+import { CashOnDeliveryIcon } from "./cash-on-delivery";
 import { CashRegisterIcon } from "./cash-register";
 import { CashStackIcon } from "./cash-stack";
 import { CashbackIcon } from "./cashback";
+import { CashierIcon } from "./cashier";
 import { CassetteIcon } from "./cassette";
 import { CastIcon } from "./cast";
 import { CastleIcon } from "./castle";
 import { CatIcon } from "./cat";
+import { CatEyeGlassesIcon } from "./cat-eye-glasses";
+import { CatalogIcon } from "./catalog";
+import { CategoriesIcon } from "./categories";
 import { CautionTapeIcon } from "./caution-tape";
 import { CctvIcon } from "./cctv";
 import { CeilingLightIcon } from "./ceiling-light";
@@ -241,13 +457,22 @@ import { CementMixerIcon } from "./cement-mixer";
 import { CertificateIcon } from "./certificate";
 import { ChairIcon } from "./chair";
 import { ChalkboardIcon } from "./chalkboard";
+import { ChangingMatIcon } from "./changing-mat";
+import { ChangingTableIcon } from "./changing-table";
+import { CharmBraceletIcon } from "./charm-bracelet";
 import { ChartColumnIcon } from "./chart-column";
 import { CheckIcon } from "./check";
 import { CheckCheckIcon } from "./check-check";
 import { CheckCircleIcon } from "./check-circle";
 import { CheckSquareIcon } from "./check-square";
+import { CheckoutIcon } from "./checkout";
+import { CheckoutPageIcon } from "./checkout-page";
+import { CheckupDateIcon } from "./checkup-date";
+import { CheckupReminderIcon } from "./checkup-reminder";
 import { CheeseIcon } from "./cheese";
 import { ChefHatIcon } from "./chef-hat";
+import { ChefJacketIcon } from "./chef-jacket";
+import { CheongsamIcon } from "./cheongsam";
 import { ChequeIcon } from "./cheque";
 import { CherryIcon } from "./cherry";
 import { CherryBlossomIcon } from "./cherry-blossom";
@@ -264,8 +489,10 @@ import { ChevronsLeftIcon } from "./chevrons-left";
 import { ChevronsRightIcon } from "./chevrons-right";
 import { ChevronsUpIcon } from "./chevrons-up";
 import { ChevronsUpDownIcon } from "./chevrons-up-down";
+import { ChildSafetyIcon } from "./child-safety";
 import { ChiliIcon } from "./chili";
 import { ChiselIcon } from "./chisel";
+import { ChocolateCravingIcon } from "./chocolate-craving";
 import { CircleIcon } from "./circle";
 import { CircleArrowDownIcon } from "./circle-arrow-down";
 import { CircleArrowLeftIcon } from "./circle-arrow-left";
@@ -280,10 +507,13 @@ import { CircleEllipsisIcon } from "./circle-ellipsis";
 import { CirclePercentIcon } from "./circle-percent";
 import { CircuitBoardIcon } from "./circuit-board";
 import { CitrusIcon } from "./citrus";
+import { ClaimVoucherIcon } from "./claim-voucher";
 import { ClampIcon } from "./clamp";
 import { ClapperboardIcon } from "./clapperboard";
 import { ClarinetIcon } from "./clarinet";
 import { ClassroomIcon } from "./classroom";
+import { ClawMachineIcon } from "./claw-machine";
+import { ClayMaskIcon } from "./clay-mask";
 import { ClefBassIcon } from "./clef-bass";
 import { ClefTrebleIcon } from "./clef-treble";
 import { ClipboardIcon } from "./clipboard";
@@ -297,6 +527,14 @@ import { ClockAlertIcon } from "./clock-alert";
 import { ClockCheckIcon } from "./clock-check";
 import { ClockPauseIcon } from "./clock-pause";
 import { ClockXIcon } from "./clock-x";
+import { ClogIcon } from "./clog";
+import { ClothesButtonIcon } from "./clothes-button";
+import { ClothesDonationIcon } from "./clothes-donation";
+import { ClothesPegIcon } from "./clothes-peg";
+import { ClothesRackIcon } from "./clothes-rack";
+import { ClothesStainIcon } from "./clothes-stain";
+import { ClothesSwapIcon } from "./clothes-swap";
+import { ClotheslineIcon } from "./clothesline";
 import { CloudIcon } from "./cloud";
 import { CloudAlertIcon } from "./cloud-alert";
 import { CloudCodeIcon } from "./cloud-code";
@@ -321,43 +559,74 @@ import { CloudWindIcon } from "./cloud-wind";
 import { CloudsIcon } from "./clouds";
 import { CloverIcon } from "./clover";
 import { ClusterIcon } from "./cluster";
+import { ClutchIcon } from "./clutch";
+import { CoatIcon } from "./coat";
+import { CoatRackIcon } from "./coat-rack";
+import { CocktailDressIcon } from "./cocktail-dress";
 import { CodeIcon } from "./code";
 import { CodeReviewIcon } from "./code-review";
 import { CodeSearchIcon } from "./code-search";
 import { CodeXmlIcon } from "./code-xml";
 import { CoffeeIcon } from "./coffee";
 import { CoinIcon } from "./coin";
+import { CoinPurseIcon } from "./coin-purse";
 import { CoinsIcon } from "./coins";
 import { CoinsSwapIcon } from "./coins-swap";
 import { ColorWheelIcon } from "./color-wheel";
+import { CombIcon } from "./comb";
 import { CombinationLockIcon } from "./combination-lock";
 import { ComboChartIcon } from "./combo-chart";
 import { CommandIcon } from "./command";
+import { CompareProductsIcon } from "./compare-products";
 import { CompassIcon } from "./compass";
+import { ComplaintIcon } from "./complaint";
 import { ComponentIcon } from "./component";
+import { CompressionSocksIcon } from "./compression-socks";
 import { ConciergeBellIcon } from "./concierge-bell";
+import { ConicalHatIcon } from "./conical-hat";
 import { ContactIcon } from "./contact";
 import { ContactlessIcon } from "./contactless";
 import { ContainerIcon } from "./container";
+import { ContractionTimerIcon } from "./contraction-timer";
 import { ContrastIcon } from "./contrast";
 import { ControlTowerIcon } from "./control-tower";
+import { ConvenienceStoreIcon } from "./convenience-store";
 import { ConveyorBeltIcon } from "./conveyor-belt";
 import { CookieIcon } from "./cookie";
 import { CookingPotIcon } from "./cooking-pot";
 import { CopyIcon } from "./copy";
 import { CopyCheckIcon } from "./copy-check";
 import { CopyPlusIcon } from "./copy-plus";
+import { CordBloodBankIcon } from "./cord-blood-bank";
+import { CordCutIcon } from "./cord-cut";
 import { CornIcon } from "./corn";
 import { CornerDownLeftIcon } from "./corner-down-left";
 import { CornerDownRightIcon } from "./corner-down-right";
 import { CornerRadiusIcon } from "./corner-radius";
 import { CornerUpLeftIcon } from "./corner-up-left";
 import { CornerUpRightIcon } from "./corner-up-right";
+import { CosmeticBagIcon } from "./cosmetic-bag";
+import { CosmeticsIcon } from "./cosmetics";
+import { CottonBudsIcon } from "./cotton-buds";
+import { CottonPadsIcon } from "./cotton-pads";
 import { CoupleIcon } from "./couple";
+import { CouponCutIcon } from "./coupon-cut";
+import { CourierIcon } from "./courier";
+import { CourierCallIcon } from "./courier-call";
+import { CourierLocationIcon } from "./courier-location";
+import { CourierMotorbikeIcon } from "./courier-motorbike";
+import { CourierRatingIcon } from "./courier-rating";
+import { CourierVanIcon } from "./courier-van";
+import { CoverallsIcon } from "./coveralls";
+import { CowboyBootIcon } from "./cowboy-boot";
+import { CowboyHatIcon } from "./cowboy-hat";
 import { CpuIcon } from "./cpu";
 import { CradleIcon } from "./cradle";
 import { CraneIcon } from "./crane";
 import { CraneHookIcon } from "./crane-hook";
+import { CrateIcon } from "./crate";
+import { CravingBubbleIcon } from "./craving-bubble";
+import { CrawlingBabyIcon } from "./crawling-baby";
 import { CrayonIcon } from "./crayon";
 import { CreditCardIcon } from "./credit-card";
 import { CreditCardCheckIcon } from "./credit-card-check";
@@ -367,34 +636,70 @@ import { CribIcon } from "./crib";
 import { CricketIcon } from "./cricket";
 import { CroissantIcon } from "./croissant";
 import { CropIcon } from "./crop";
+import { CropTopIcon } from "./crop-top";
+import { CrossBorderIcon } from "./cross-border";
 import { CrosshairIcon } from "./crosshair";
 import { CrowbarIcon } from "./crowbar";
 import { CrowdIcon } from "./crowd";
 import { CrownIcon } from "./crown";
 import { CrutchIcon } from "./crutch";
 import { CryptoTokenIcon } from "./crypto-token";
+import { CulottesIcon } from "./culottes";
 import { CupcakeIcon } from "./cupcake";
 import { CurrencyIcon } from "./currency";
 import { CurtainsIcon } from "./curtains";
+import { CustomsFormIcon } from "./customs-form";
+import { CycleTrackerIcon } from "./cycle-tracker";
 import { CymbalIcon } from "./cymbal";
+import { DadToBeIcon } from "./dad-to-be";
+import { DailyCheckInIcon } from "./daily-check-in";
+import { DailyRoutineIcon } from "./daily-routine";
 import { DaisyIcon } from "./daisy";
 import { DatabaseIcon } from "./database";
 import { DatabaseLockIcon } from "./database-lock";
 import { DatabaseSearchIcon } from "./database-search";
 import { DatabaseZapIcon } from "./database-zap";
+import { DaycareIcon } from "./daycare";
+import { DealAlertIcon } from "./deal-alert";
 import { DeleteIcon } from "./delete";
+import { DeliScaleIcon } from "./deli-scale";
+import { DeliveredIcon } from "./delivered";
+import { DeliveryDelayedIcon } from "./delivery-delayed";
+import { DeliveryEtaIcon } from "./delivery-eta";
+import { DeliveryFailedIcon } from "./delivery-failed";
+import { DeliveryPhotoIcon } from "./delivery-photo";
+import { DeliverySignatureIcon } from "./delivery-signature";
+import { DenimJacketIcon } from "./denim-jacket";
+import { DenimShortsIcon } from "./denim-shorts";
+import { DeodorantIcon } from "./deodorant";
+import { DepartmentStoreIcon } from "./department-store";
 import { DependencyTreeIcon } from "./dependency-tree";
+import { DepositBagIcon } from "./deposit-bag";
 import { DeskLampIcon } from "./desk-lamp";
+import { DhaCapsuleIcon } from "./dha-capsule";
 import { DiamondIcon } from "./diamond";
+import { DiamondRingIcon } from "./diamond-ring";
 import { DiaperIcon } from "./diaper";
 import { DiaperBagIcon } from "./diaper-bag";
+import { DiaperCakeIcon } from "./diaper-cake";
+import { DiaperChangeIcon } from "./diaper-change";
+import { DiaperDirtyIcon } from "./diaper-dirty";
+import { DiaperPackIcon } from "./diaper-pack";
+import { DiaperPailIcon } from "./diaper-pail";
+import { DiaperWetIcon } from "./diaper-wet";
 import { DiceIcon } from "./dice";
 import { DiffIcon } from "./diff";
 import { DiplomaIcon } from "./diploma";
+import { DirndlIcon } from "./dirndl";
 import { DiscIcon } from "./disc";
+import { DiscountIcon } from "./discount";
 import { DishwasherIcon } from "./dishwasher";
+import { DisplayCaseIcon } from "./display-case";
+import { DisplayStandIcon } from "./display-stand";
+import { DisputeIcon } from "./dispute";
 import { DistributeHorizontalIcon } from "./distribute-horizontal";
 import { DistributeVerticalIcon } from "./distribute-vertical";
+import { DividedPlateIcon } from "./divided-plate";
 import { DnaIcon } from "./dna";
 import { DoctorIcon } from "./doctor";
 import { DogIcon } from "./dog";
@@ -403,49 +708,118 @@ import { DomeCameraIcon } from "./dome-camera";
 import { DonutIcon } from "./donut";
 import { DonutChartIcon } from "./donut-chart";
 import { DoorIcon } from "./door";
+import { DoorHangerIcon } from "./door-hanger";
+import { DoorJumperIcon } from "./door-jumper";
 import { DoorbellIcon } from "./doorbell";
+import { DoubleStrollerIcon } from "./double-stroller";
 import { DownloadIcon } from "./download";
+import { DressIcon } from "./dress";
+import { DressFormIcon } from "./dress-form";
+import { DressHeartIcon } from "./dress-heart";
 import { DresserIcon } from "./dresser";
+import { DressingTableIcon } from "./dressing-table";
 import { DrillIcon } from "./drill";
+import { DrinksFridgeIcon } from "./drinks-fridge";
 import { DroneIcon } from "./drone";
 import { DropCapIcon } from "./drop-cap";
+import { DropEarringsIcon } from "./drop-earrings";
+import { DropOffPointIcon } from "./drop-off-point";
 import { DropShadowIcon } from "./drop-shadow";
 import { DropletIcon } from "./droplet";
 import { DropletsIcon } from "./droplets";
+import { DropshipIcon } from "./dropship";
 import { DrumIcon } from "./drum";
 import { DrumstickIcon } from "./drumstick";
 import { DrumsticksIcon } from "./drumsticks";
+import { DueDateIcon } from "./due-date";
+import { DueDateCalculatorIcon } from "./due-date-calculator";
 import { DumbbellIcon } from "./dumbbell";
 import { DumpTruckIcon } from "./dump-truck";
+import { EInvoiceIcon } from "./e-invoice";
 import { ELearningIcon } from "./e-learning";
 import { EReaderIcon } from "./e-reader";
+import { EWalletIcon } from "./e-wallet";
+import { EarThermometerIcon } from "./ear-thermometer";
 import { EarbudsIcon } from "./earbuds";
+import { EarmuffsIcon } from "./earmuffs";
+import { EarnCoinsIcon } from "./earn-coins";
 import { EaselIcon } from "./easel";
 import { EclipseIcon } from "./eclipse";
+import { EcoBagIcon } from "./eco-bag";
+import { EcoClothingIcon } from "./eco-clothing";
+import { EcoPackagingIcon } from "./eco-packaging";
 import { EditIcon } from "./edit";
+import { EditListingIcon } from "./edit-listing";
 import { EggIcon } from "./egg";
+import { EggCellIcon } from "./egg-cell";
+import { EggFreezingIcon } from "./egg-freezing";
 import { EggFriedIcon } from "./egg-fried";
+import { EggSpermIcon } from "./egg-sperm";
 import { EjectIcon } from "./eject";
+import { ElevatorIcon } from "./elevator";
+import { EmbroideryHoopIcon } from "./embroidery-hoop";
+import { EmbryoIcon } from "./embryo";
+import { EmbryoTransferIcon } from "./embryo-transfer";
+import { EpiduralIcon } from "./epidural";
 import { EqualizerIcon } from "./equalizer";
 import { EraserIcon } from "./eraser";
+import { EscalatorIcon } from "./escalator";
+import { EssentialOilIcon } from "./essential-oil";
 import { EthernetPortIcon } from "./ethernet-port";
 import { EuroIcon } from "./euro";
 import { ExamIcon } from "./exam";
 import { ExcavatorIcon } from "./excavator";
 import { ExchangeIcon } from "./exchange";
+import { ExchangeItemIcon } from "./exchange-item";
+import { ExpectantParkingIcon } from "./expectant-parking";
+import { ExpiryDateIcon } from "./expiry-date";
 import { ExternalLinkIcon } from "./external-link";
 import { EyeIcon } from "./eye";
 import { EyeDropsIcon } from "./eye-drops";
 import { EyeOffIcon } from "./eye-off";
+import { EyebrowPencilIcon } from "./eyebrow-pencil";
+import { EyelashCurlerIcon } from "./eyelash-curler";
+import { EyelashesIcon } from "./eyelashes";
+import { EyelinerIcon } from "./eyeliner";
+import { EyeshadowPaletteIcon } from "./eyeshadow-palette";
+import { FabricRollIcon } from "./fabric-roll";
+import { FabricSwatchIcon } from "./fabric-swatch";
+import { FaceCreamIcon } from "./face-cream";
 import { FaceMaskIcon } from "./face-mask";
+import { FaceMistIcon } from "./face-mist";
+import { FaceRollerIcon } from "./face-roller";
+import { FaceWashIcon } from "./face-wash";
+import { FacialIcon } from "./facial";
+import { FalseLashesIcon } from "./false-lashes";
 import { FamilyIcon } from "./family";
 import { FanIcon } from "./fan";
+import { FashionSketchIcon } from "./fashion-sketch";
 import { FastForwardIcon } from "./fast-forward";
 import { FaucetIcon } from "./faucet";
 import { FeatherIcon } from "./feather";
+import { FedoraIcon } from "./fedora";
+import { FeedingLogIcon } from "./feeding-log";
+import { FeedingTimeIcon } from "./feeding-time";
+import { FemaleHeartIcon } from "./female-heart";
+import { FemaleSymbolIcon } from "./female-symbol";
 import { FencingIcon } from "./fencing";
 import { FerrisWheelIcon } from "./ferris-wheel";
 import { FerryIcon } from "./ferry";
+import { FertileWindowIcon } from "./fertile-window";
+import { FertilityInjectionIcon } from "./fertility-injection";
+import { FertilizationIcon } from "./fertilization";
+import { FetalDopplerIcon } from "./fetal-doppler";
+import { FetalGrowthIcon } from "./fetal-growth";
+import { FetalHeartbeatIcon } from "./fetal-heartbeat";
+import { FetalMeasurementIcon } from "./fetal-measurement";
+import { FetalMonitorIcon } from "./fetal-monitor";
+import { FetalWeightIcon } from "./fetal-weight";
+import { FetusIcon } from "./fetus";
+import { FetusInWombIcon } from "./fetus-in-womb";
+import { FetusTrimester1Icon } from "./fetus-trimester-1";
+import { FetusTrimester2Icon } from "./fetus-trimester-2";
+import { FetusTrimester3Icon } from "./fetus-trimester-3";
+import { FeverPatchIcon } from "./fever-patch";
 import { FileIcon } from "./file";
 import { FileArchiveIcon } from "./file-archive";
 import { FileAudioIcon } from "./file-audio";
@@ -486,19 +860,35 @@ import { FingerprintIcon } from "./fingerprint";
 import { FireplaceIcon } from "./fireplace";
 import { FirewallIcon } from "./firewall";
 import { FirstAidKitIcon } from "./first-aid-kit";
+import { FirstBirthdayIcon } from "./first-birthday";
+import { FirstHaircutIcon } from "./first-haircut";
+import { FirstStepsIcon } from "./first-steps";
+import { FirstToothIcon } from "./first-tooth";
+import { FirstWordIcon } from "./first-word";
 import { FishIcon } from "./fish";
 import { FishingRodIcon } from "./fishing-rod";
+import { FittingRoomIcon } from "./fitting-room";
 import { FlagIcon } from "./flag";
 import { FlameIcon } from "./flame";
+import { FlannelShirtIcon } from "./flannel-shirt";
 import { FlashSaleIcon } from "./flash-sale";
+import { FlashSaleTimerIcon } from "./flash-sale-timer";
 import { FlashcardsIcon } from "./flashcards";
 import { FlaskIcon } from "./flask";
+import { FlipFlopsIcon } from "./flip-flops";
 import { FlipHorizontalIcon } from "./flip-horizontal";
 import { FlipVerticalIcon } from "./flip-vertical";
 import { FloodIcon } from "./flood";
+import { FlowHeavyIcon } from "./flow-heavy";
+import { FlowLightIcon } from "./flow-light";
+import { FlowMediumIcon } from "./flow-medium";
 import { FlowerIcon } from "./flower";
+import { FlowerCrownIcon } from "./flower-crown";
+import { FlowerShopIcon } from "./flower-shop";
 import { FluteIcon } from "./flute";
 import { FocusIcon } from "./focus";
+import { FolateGreensIcon } from "./folate-greens";
+import { FoldedClothesIcon } from "./folded-clothes";
 import { FolderIcon } from "./folder";
 import { FolderCheckIcon } from "./folder-check";
 import { FolderClockIcon } from "./folder-clock";
@@ -513,33 +903,69 @@ import { FolderTreeIcon } from "./folder-tree";
 import { FolderUpIcon } from "./folder-up";
 import { FolderXIcon } from "./folder-x";
 import { FoldersIcon } from "./folders";
+import { FolicAcidIcon } from "./folic-acid";
 import { FontSizeIcon } from "./font-size";
 import { FontSizeDecreaseIcon } from "./font-size-decrease";
 import { FontSizeIncreaseIcon } from "./font-size-increase";
+import { FoodCartIcon } from "./food-cart";
+import { FoodCravingIcon } from "./food-craving";
+import { FootSoakIcon } from "./foot-soak";
 import { FootballIcon } from "./football";
+import { FootballBootIcon } from "./football-boot";
 import { FootballHelmetIcon } from "./football-helmet";
+import { FootedSleeperIcon } from "./footed-sleeper";
 import { FootprintsIcon } from "./footprints";
+import { ForYouIcon } from "./for-you";
+import { ForeheadThermometerIcon } from "./forehead-thermometer";
 import { ForkliftIcon } from "./forklift";
+import { FormulaScoopIcon } from "./formula-scoop";
 import { ForwardIcon } from "./forward";
+import { FoundationIcon } from "./foundation";
+import { FragileIcon } from "./fragile";
 import { FrameIcon } from "./frame";
+import { FreeSampleIcon } from "./free-sample";
+import { FreezerChestIcon } from "./freezer-chest";
 import { FrenchFriesIcon } from "./french-fries";
+import { FrequentUrinationIcon } from "./frequent-urination";
+import { FreshClothesIcon } from "./fresh-clothes";
 import { FridgeIcon } from "./fridge";
 import { FrownIcon } from "./frown";
+import { FruitBowlIcon } from "./fruit-bowl";
 import { FryingPanIcon } from "./frying-pan";
 import { FuelIcon } from "./fuel";
+import { FulfillmentCenterIcon } from "./fulfillment-center";
 import { FunctionSquareIcon } from "./function-square";
 import { FunnelChartIcon } from "./funnel-chart";
+import { GachaMachineIcon } from "./gacha-machine";
 import { GalleryIcon } from "./gallery";
 import { GamepadIcon } from "./gamepad";
 import { GanttChartIcon } from "./gantt-chart";
 import { GarageIcon } from "./garage";
+import { GarmentBagIcon } from "./garment-bag";
+import { GarmentSteamerIcon } from "./garment-steamer";
 import { GaugeIcon } from "./gauge";
 import { GemIcon } from "./gem";
+import { GenderEqualityIcon } from "./gender-equality";
+import { GenderRevealIcon } from "./gender-reveal";
+import { GenderSymbolsIcon } from "./gender-symbols";
+import { GeneticScreeningIcon } from "./genetic-screening";
 import { GeometryIcon } from "./geometry";
 import { GhostIcon } from "./ghost";
 import { GiftIcon } from "./gift";
+import { GiftBagIcon } from "./gift-bag";
+import { GiftBowIcon } from "./gift-bow";
 import { GiftCardIcon } from "./gift-card";
+import { GiftHamperIcon } from "./gift-hamper";
+import { GiftHeartIcon } from "./gift-heart";
+import { GiftOpenIcon } from "./gift-open";
+import { GiftReceiptIcon } from "./gift-receipt";
+import { GiftWithPurchaseIcon } from "./gift-with-purchase";
+import { GiftWrapIcon } from "./gift-wrap";
+import { GiftsIcon } from "./gifts";
 import { GirderIcon } from "./girder";
+import { GirlIcon } from "./girl";
+import { GirlFigureIcon } from "./girl-figure";
+import { GirlPowerIcon } from "./girl-power";
 import { GitBranchIcon } from "./git-branch";
 import { GitBranchPlusIcon } from "./git-branch-plus";
 import { GitCommitIcon } from "./git-commit";
@@ -557,31 +983,54 @@ import { GlassesIcon } from "./glasses";
 import { GlobeIcon } from "./globe";
 import { GlobeLockIcon } from "./globe-lock";
 import { GlobeStandIcon } from "./globe-stand";
+import { GlucoseTestIcon } from "./glucose-test";
 import { GlueStickIcon } from "./glue-stick";
 import { GoalIcon } from "./goal";
 import { GolfIcon } from "./golf";
 import { GongIcon } from "./gong";
 import { GradientIcon } from "./gradient";
 import { GraduationCapIcon } from "./graduation-cap";
+import { GraduationGownIcon } from "./graduation-gown";
+import { GrandmotherIcon } from "./grandmother";
+import { GrandmotherFaceIcon } from "./grandmother-face";
 import { GrapesIcon } from "./grapes";
 import { GraphicsCardIcon } from "./graphics-card";
 import { GrassIcon } from "./grass";
+import { GreengrocerIcon } from "./greengrocer";
 import { GridIcon } from "./grid";
+import { GroceryBagIcon } from "./grocery-bag";
 import { GroupIcon } from "./group";
+import { GroupBuyIcon } from "./group-buy";
+import { GrowingFamilyIcon } from "./growing-family";
+import { GrowthChartIcon } from "./growth-chart";
+import { GuaranteeIcon } from "./guarantee";
 import { GuitarIcon } from "./guitar";
 import { GuitarElectricIcon } from "./guitar-electric";
 import { GuitarPickIcon } from "./guitar-pick";
+import { GynecologyIcon } from "./gynecology";
 import { HacksawIcon } from "./hacksaw";
+import { HairDryerIcon } from "./hair-dryer";
+import { HairStraightenerIcon } from "./hair-straightener";
+import { HairbrushIcon } from "./hairbrush";
 import { HammerIcon } from "./hammer";
 import { HandCoinsIcon } from "./hand-coins";
+import { HandCreamIcon } from "./hand-cream";
+import { HandFanIcon } from "./hand-fan";
+import { HandMirrorIcon } from "./hand-mirror";
 import { HandSanitizerIcon } from "./hand-sanitizer";
+import { HandTagIcon } from "./hand-tag";
 import { HandTruckIcon } from "./hand-truck";
+import { HandbagIcon } from "./handbag";
 import { HandbellIcon } from "./handbell";
 import { HandcuffsIcon } from "./handcuffs";
 import { HandheldConsoleIcon } from "./handheld-console";
 import { HandprintIcon } from "./handprint";
 import { HandshakeIcon } from "./handshake";
+import { HangTagIcon } from "./hang-tag";
 import { HangerIcon } from "./hanger";
+import { HangerClipsIcon } from "./hanger-clips";
+import { HangerPlusIcon } from "./hanger-plus";
+import { HangingScaleIcon } from "./hanging-scale";
 import { HardDriveIcon } from "./hard-drive";
 import { HardHatIcon } from "./hard-hat";
 import { HarmonicaIcon } from "./harmonica";
@@ -593,73 +1042,123 @@ import { Heading1Icon } from "./heading-1";
 import { Heading2Icon } from "./heading-2";
 import { Heading3Icon } from "./heading-3";
 import { HeadphonesIcon } from "./headphones";
+import { HealthBookIcon } from "./health-book";
 import { HealthInsuranceIcon } from "./health-insurance";
+import { HealthyPlateIcon } from "./healthy-plate";
 import { HearingIcon } from "./hearing";
 import { HeartIcon } from "./heart";
 import { HeartCrackIcon } from "./heart-crack";
+import { HeartEarringsIcon } from "./heart-earrings";
 import { HeartMonitorIcon } from "./heart-monitor";
 import { HeartOffIcon } from "./heart-off";
 import { HeartPlusIcon } from "./heart-plus";
 import { HeartPulseIcon } from "./heart-pulse";
+import { HeartSunglassesIcon } from "./heart-sunglasses";
+import { HeartbeatBearIcon } from "./heartbeat-bear";
+import { HeartburnIcon } from "./heartburn";
 import { HeatWaveIcon } from "./heat-wave";
 import { HeatmapIcon } from "./heatmap";
+import { HeeledBootIcon } from "./heeled-boot";
+import { HeightChartIcon } from "./height-chart";
 import { HelicopterIcon } from "./helicopter";
 import { HelpCircleIcon } from "./help-circle";
+import { HelpfulReviewIcon } from "./helpful-review";
+import { HennaIcon } from "./henna";
 import { HexagonIcon } from "./hexagon";
 import { HighChairIcon } from "./high-chair";
+import { HighHeelIcon } from "./high-heel";
+import { HighTopIcon } from "./high-top";
 import { HighlighterIcon } from "./highlighter";
+import { HikingBootIcon } from "./hiking-boot";
 import { HistoryIcon } from "./history";
+import { HobbyHorseIcon } from "./hobby-horse";
 import { HockeyIcon } from "./hockey";
 import { HomeIcon } from "./home";
+import { HomeBirthIcon } from "./home-birth";
 import { HomeHeartIcon } from "./home-heart";
 import { HomeWifiIcon } from "./home-wifi";
 import { HoneycombIcon } from "./honeycomb";
+import { HoodieIcon } from "./hoodie";
+import { HoopEarringsIcon } from "./hoop-earrings";
+import { HormoneIcon } from "./hormone";
 import { HorseshoeIcon } from "./horseshoe";
 import { HospitalIcon } from "./hospital";
+import { HospitalBagIcon } from "./hospital-bag";
 import { HospitalBedIcon } from "./hospital-bed";
+import { HospitalRouteIcon } from "./hospital-route";
 import { HotAirBalloonIcon } from "./hot-air-balloon";
+import { HotDealIcon } from "./hot-deal";
 import { HotDogIcon } from "./hot-dog";
+import { HotFlashIcon } from "./hot-flash";
+import { HotItemIcon } from "./hot-item";
+import { HotWaterBottleIcon } from "./hot-water-bottle";
 import { HotelIcon } from "./hotel";
 import { HourglassIcon } from "./hourglass";
 import { HouseFrameIcon } from "./house-frame";
 import { HouseLockIcon } from "./house-lock";
+import { HumidifierIcon } from "./humidifier";
 import { HumidityIcon } from "./humidity";
 import { HurricaneIcon } from "./hurricane";
 import { IceCreamIcon } from "./ice-cream";
 import { IceSkateIcon } from "./ice-skate";
 import { IciclesIcon } from "./icicles";
+import { IcsiIcon } from "./icsi";
 import { IdBadgeIcon } from "./id-badge";
 import { IdCardIcon } from "./id-card";
 import { ImageIcon } from "./image";
 import { ImageOffIcon } from "./image-off";
 import { ImagePlusIcon } from "./image-plus";
 import { ImagesIcon } from "./images";
+import { InTransitIcon } from "./in-transit";
 import { InboxIcon } from "./inbox";
 import { IncognitoIcon } from "./incognito";
 import { IndentIcon } from "./indent";
 import { InfinityIcon } from "./infinity";
 import { InfoIcon } from "./info";
+import { InfoDeskIcon } from "./info-desk";
 import { InfoSquareIcon } from "./info-square";
 import { InhalerIcon } from "./inhaler";
 import { InkwellIcon } from "./inkwell";
 import { InspectIcon } from "./inspect";
+import { InstallmentIcon } from "./installment";
+import { InstantDeliveryIcon } from "./instant-delivery";
 import { InsuranceIcon } from "./insurance";
+import { InternationalShippingIcon } from "./international-shipping";
+import { InventoryIcon } from "./inventory";
 import { InvestmentIcon } from "./investment";
 import { InvoiceIcon } from "./invoice";
 import { IronIcon } from "./iron";
+import { IronSupplementIcon } from "./iron-supplement";
+import { IroningBoardIcon } from "./ironing-board";
 import { IslandIcon } from "./island";
 import { ItalicIcon } from "./italic";
+import { ItsABoyIcon } from "./its-a-boy";
+import { ItsAGirlIcon } from "./its-a-girl";
+import { IudIcon } from "./iud";
 import { IvDripIcon } from "./iv-drip";
+import { IvfPetriIcon } from "./ivf-petri";
 import { JackInTheBoxIcon } from "./jack-in-the-box";
 import { JackhammerIcon } from "./jackhammer";
+import { JeansIcon } from "./jeans";
 import { JellyfishIcon } from "./jellyfish";
+import { JerrycanIcon } from "./jerrycan";
 import { JerseyIcon } from "./jersey";
+import { JewelryBoxIcon } from "./jewelry-box";
+import { JewelryPouchIcon } from "./jewelry-pouch";
+import { JoggersIcon } from "./joggers";
+import { JoggingStrollerIcon } from "./jogging-stroller";
 import { JoystickIcon } from "./joystick";
+import { JuiceBoxIcon } from "./juice-box";
 import { JumpRopeIcon } from "./jump-rope";
+import { JumpsuitIcon } from "./jumpsuit";
+import { KaftanIcon } from "./kaftan";
 import { KalimbaIcon } from "./kalimba";
 import { KanbanIcon } from "./kanban";
 import { KaraokeIcon } from "./karaoke";
 import { KayakIcon } from "./kayak";
+import { KebayaIcon } from "./kebaya";
+import { KeepDryIcon } from "./keep-dry";
+import { KeepsakeBoxIcon } from "./keepsake-box";
 import { KettleIcon } from "./kettle";
 import { KettlebellIcon } from "./kettlebell";
 import { KeyIcon } from "./key";
@@ -672,7 +1171,19 @@ import { KeyboardIcon } from "./keyboard";
 import { KeyboardMusicIcon } from "./keyboard-music";
 import { KeychainIcon } from "./keychain";
 import { KeyholeIcon } from "./keyhole";
+import { KickCounterIcon } from "./kick-counter";
+import { KiltIcon } from "./kilt";
+import { KimonoIcon } from "./kimono";
+import { KioskIcon } from "./kiosk";
+import { KiteIcon } from "./kite";
+import { KneeSocksIcon } from "./knee-socks";
+import { KnittingIcon } from "./knitting";
 import { KpiCardIcon } from "./kpi-card";
+import { KurtaIcon } from "./kurta";
+import { LabCoatIcon } from "./lab-coat";
+import { LabelPrinterIcon } from "./label-printer";
+import { LaborIcon } from "./labor";
+import { LaborHotlineIcon } from "./labor-hotline";
 import { LadderIcon } from "./ladder";
 import { LambdaIcon } from "./lambda";
 import { LampIcon } from "./lamp";
@@ -680,6 +1191,7 @@ import { LanguagesIcon } from "./languages";
 import { LaptopIcon } from "./laptop";
 import { LassoIcon } from "./lasso";
 import { LaughIcon } from "./laugh";
+import { LaundryBagIcon } from "./laundry-bag";
 import { LaundryBasketIcon } from "./laundry-basket";
 import { LayerMaskIcon } from "./layer-mask";
 import { LayersIcon } from "./layers";
@@ -689,36 +1201,57 @@ import { LayoutListIcon } from "./layout-list";
 import { LayoutRowsIcon } from "./layout-rows";
 import { LeafIcon } from "./leaf";
 import { LeafMapleIcon } from "./leaf-maple";
+import { LeatherJacketIcon } from "./leather-jacket";
 import { LecternIcon } from "./lectern";
+import { LederhosenIcon } from "./lederhosen";
+import { LedgerIcon } from "./ledger";
+import { LegCrampIcon } from "./leg-cramp";
+import { LeggingsIcon } from "./leggings";
+import { LemonWaterIcon } from "./lemon-water";
 import { LetterCaseIcon } from "./letter-case";
 import { LetterSpacingIcon } from "./letter-spacing";
 import { LibraryIcon } from "./library";
 import { LifebuoyIcon } from "./lifebuoy";
 import { LightSwitchIcon } from "./light-switch";
 import { LightbulbIcon } from "./lightbulb";
+import { LimitedTimeIcon } from "./limited-time";
 import { LineBreakIcon } from "./line-break";
 import { LineChartIcon } from "./line-chart";
 import { LineHeightIcon } from "./line-height";
+import { LingerieSetIcon } from "./lingerie-set";
 import { LinkIcon } from "./link";
+import { LintRollerIcon } from "./lint-roller";
+import { LipBalmIcon } from "./lip-balm";
+import { LipGlossIcon } from "./lip-gloss";
+import { LipLinerIcon } from "./lip-liner";
+import { LipsIcon } from "./lips";
+import { LipstickIcon } from "./lipstick";
 import { ListIcon } from "./list";
 import { ListChecksIcon } from "./list-checks";
 import { ListFilterIcon } from "./list-filter";
 import { ListNestedIcon } from "./list-nested";
 import { ListOrderedIcon } from "./list-ordered";
+import { ListingApprovedIcon } from "./listing-approved";
 import { LiveIcon } from "./live";
+import { LiveShoppingIcon } from "./live-shopping";
 import { LoaderIcon } from "./loader";
 import { LoaderDotsIcon } from "./loader-dots";
 import { LoaderSpokesIcon } from "./loader-spokes";
+import { LoaferIcon } from "./loafer";
 import { LocateIcon } from "./locate";
 import { LockIcon } from "./lock";
 import { LockCheckIcon } from "./lock-check";
 import { LockKeyholeIcon } from "./lock-keyhole";
 import { LockKeyholeOpenIcon } from "./lock-keyhole-open";
+import { LocketIcon } from "./locket";
 import { LocomotiveIcon } from "./locomotive";
 import { LogIcon } from "./log";
 import { LogInIcon } from "./log-in";
 import { LogOutIcon } from "./log-out";
 import { LollipopIcon } from "./lollipop";
+import { LongPantsIcon } from "./long-pants";
+import { LongSkirtIcon } from "./long-skirt";
+import { LongSleeveTeeIcon } from "./long-sleeve-tee";
 import { LotusIcon } from "./lotus";
 import { LoyaltyCardIcon } from "./loyalty-card";
 import { LuggageIcon } from "./luggage";
@@ -737,22 +1270,49 @@ import { MailWarningIcon } from "./mail-warning";
 import { MailXIcon } from "./mail-x";
 import { MailboxIcon } from "./mailbox";
 import { MailsIcon } from "./mails";
+import { MakeOfferIcon } from "./make-offer";
+import { MakeupBrushIcon } from "./makeup-brush";
+import { MakeupOrganizerIcon } from "./makeup-organizer";
+import { MallIcon } from "./mall";
+import { MallBadgeIcon } from "./mall-badge";
+import { ManicureIcon } from "./manicure";
 import { MapIcon } from "./map";
 import { MapPinIcon } from "./map-pin";
 import { MaracasIcon } from "./maracas";
+import { MarketBasketIcon } from "./market-basket";
+import { MarketStallIcon } from "./market-stall";
+import { MarketplaceIcon } from "./marketplace";
+import { MarkupIcon } from "./markup";
 import { MartialArtsIcon } from "./martial-arts";
 import { MartiniIcon } from "./martini";
+import { MascaraIcon } from "./mascara";
+import { MassageBedIcon } from "./massage-bed";
+import { MaternityBadgeIcon } from "./maternity-badge";
+import { MaternityCardIcon } from "./maternity-card";
+import { MaternityDressIcon } from "./maternity-dress";
+import { MaternityHospitalIcon } from "./maternity-hospital";
+import { MaternityLeaveIcon } from "./maternity-leave";
+import { MaternityPantsIcon } from "./maternity-pants";
+import { MaternityShirtIcon } from "./maternity-shirt";
 import { MathIcon } from "./math";
+import { MaxiDressIcon } from "./maxi-dress";
 import { MaximizeIcon } from "./maximize";
+import { MeatThermometerIcon } from "./meat-thermometer";
 import { MedalIcon } from "./medal";
 import { MedicalCrossIcon } from "./medical-cross";
 import { MedicalRecordIcon } from "./medical-record";
+import { MedicineDropperIcon } from "./medicine-dropper";
+import { MedicineTimeIcon } from "./medicine-time";
 import { MeetingIcon } from "./meeting";
 import { MegaphoneIcon } from "./megaphone";
 import { MehIcon } from "./meh";
+import { MembersOnlyIcon } from "./members-only";
 import { MemoryStickIcon } from "./memory-stick";
+import { MenopauseIcon } from "./menopause";
+import { MenstrualCupIcon } from "./menstrual-cup";
 import { MentalHealthIcon } from "./mental-health";
 import { MenuIcon } from "./menu";
+import { MermaidDressIcon } from "./mermaid-dress";
 import { MessageAlertIcon } from "./message-alert";
 import { MessageCheckIcon } from "./message-check";
 import { MessageCircleIcon } from "./message-circle";
@@ -775,19 +1335,28 @@ import { MicStandIcon } from "./mic-stand";
 import { MicVocalIcon } from "./mic-vocal";
 import { MicroscopeIcon } from "./microscope";
 import { MicrowaveIcon } from "./microwave";
+import { MidnightSnackIcon } from "./midnight-snack";
 import { MilestoneIcon } from "./milestone";
 import { MilkIcon } from "./milk";
+import { MilkCoolerIcon } from "./milk-cooler";
+import { MilkStorageBagIcon } from "./milk-storage-bag";
+import { MiniSkirtIcon } from "./mini-skirt";
 import { MinimizeIcon } from "./minimize";
 import { MinusIcon } from "./minus";
 import { MinusCircleIcon } from "./minus-circle";
 import { MinusSquareIcon } from "./minus-square";
 import { MirrorIcon } from "./mirror";
+import { MittensIcon } from "./mittens";
+import { MobileShopIcon } from "./mobile-shop";
+import { MocktailIcon } from "./mocktail";
 import { MoneyBagIcon } from "./money-bag";
+import { MoneyCounterIcon } from "./money-counter";
 import { MonitorIcon } from "./monitor";
 import { MonitorCodeIcon } from "./monitor-code";
 import { MonitorOffIcon } from "./monitor-off";
 import { MonitorPlayIcon } from "./monitor-play";
 import { MonitorSmartphoneIcon } from "./monitor-smartphone";
+import { MoodSwingsIcon } from "./mood-swings";
 import { MoonIcon } from "./moon";
 import { MoonFullIcon } from "./moon-full";
 import { MoonHalfIcon } from "./moon-half";
@@ -795,7 +1364,11 @@ import { MoonStarIcon } from "./moon-star";
 import { MoonriseIcon } from "./moonrise";
 import { MoreHorizontalIcon } from "./more-horizontal";
 import { MoreVerticalIcon } from "./more-vertical";
+import { MorningSicknessIcon } from "./morning-sickness";
 import { MortarPestleIcon } from "./mortar-pestle";
+import { MosquitoNetIcon } from "./mosquito-net";
+import { MotherChildIcon } from "./mother-child";
+import { MotherStrollerIcon } from "./mother-stroller";
 import { MotionSensorIcon } from "./motion-sensor";
 import { MotorcycleIcon } from "./motorcycle";
 import { MountainIcon } from "./mountain";
@@ -805,33 +1378,90 @@ import { MousePointerIcon } from "./mouse-pointer";
 import { MousePointerClickIcon } from "./mouse-pointer-click";
 import { MoveHorizontalIcon } from "./move-horizontal";
 import { MoveVerticalIcon } from "./move-vertical";
+import { MultipackIcon } from "./multipack";
 import { MushroomIcon } from "./mushroom";
 import { MusicIcon } from "./music";
+import { MusicBoxIcon } from "./music-box";
 import { MusicNoteIcon } from "./music-note";
 import { MusicNotePlusIcon } from "./music-note-plus";
 import { MusicOffIcon } from "./music-off";
 import { MusicStandIcon } from "./music-stand";
+import { MysteryBoxIcon } from "./mystery-box";
 import { NailIcon } from "./nail";
+import { NailClipperIcon } from "./nail-clipper";
+import { NailFileIcon } from "./nail-file";
+import { NailLampIcon } from "./nail-lamp";
+import { NailPolishIcon } from "./nail-polish";
+import { NapTimeIcon } from "./nap-time";
 import { NavigationIcon } from "./navigation";
+import { NecklaceIcon } from "./necklace";
+import { NecktieIcon } from "./necktie";
+import { NeedleThreadIcon } from "./needle-thread";
 import { NestIcon } from "./nest";
+import { NestingCleaningIcon } from "./nesting-cleaning";
+import { NestingDollIcon } from "./nesting-doll";
+import { NewArrivalIcon } from "./new-arrival";
+import { NewStoreIcon } from "./new-store";
+import { NewbornIcon } from "./newborn";
+import { NewbornScreeningIcon } from "./newborn-screening";
 import { NewspaperIcon } from "./newspaper";
+import { NextDayDeliveryIcon } from "./next-day-delivery";
+import { NightFeedIcon } from "./night-feed";
 import { NightLightIcon } from "./night-light";
+import { NightgownIcon } from "./nightgown";
+import { NoAlcoholIcon } from "./no-alcohol";
+import { NoCaffeineIcon } from "./no-caffeine";
+import { NoEnergyDrinkIcon } from "./no-energy-drink";
+import { NoHeavyLiftingIcon } from "./no-heavy-lifting";
+import { NoHighHeelsIcon } from "./no-high-heels";
+import { NoHighMercuryFishIcon } from "./no-high-mercury-fish";
+import { NoHotTubIcon } from "./no-hot-tub";
+import { NoRawEggIcon } from "./no-raw-egg";
+import { NoRawMeatIcon } from "./no-raw-meat";
+import { NoSmokingIcon } from "./no-smoking";
+import { NoSoftCheeseIcon } from "./no-soft-cheese";
 import { NoodlesIcon } from "./noodles";
+import { NosebleedIcon } from "./nosebleed";
 import { NotebookIcon } from "./notebook";
 import { NotebookPenIcon } from "./notebook-pen";
 import { NotepadTextIcon } from "./notepad-text";
 import { NurseIcon } from "./nurse";
+import { NurseryPaintIcon } from "./nursery-paint";
+import { NurserySetupIcon } from "./nursery-setup";
 import { NutIcon } from "./nut";
+import { ObstetricianIcon } from "./obstetrician";
 import { OctagonIcon } from "./octagon";
 import { OctagonPauseIcon } from "./octagon-pause";
 import { OctagonXIcon } from "./octagon-x";
+import { OffShoulderTopIcon } from "./off-shoulder-top";
+import { OfficialStoreIcon } from "./official-store";
 import { OnesieIcon } from "./onesie";
+import { OnlineStoreIcon } from "./online-store";
+import { OrderCancelledIcon } from "./order-cancelled";
+import { OrderCompletedIcon } from "./order-completed";
+import { OrderDetailsIcon } from "./order-details";
+import { OrderHistoryIcon } from "./order-history";
+import { OrderListIcon } from "./order-list";
+import { OrderNoteIcon } from "./order-note";
+import { OrderPackedIcon } from "./order-packed";
+import { OrderPadIcon } from "./order-pad";
+import { OrderPaidIcon } from "./order-paid";
+import { OrderPendingIcon } from "./order-pending";
+import { OrderTrackingIcon } from "./order-tracking";
+import { OrderUpdateIcon } from "./order-update";
 import { OrgChartIcon } from "./org-chart";
 import { OtpIcon } from "./otp";
+import { OutForDeliveryIcon } from "./out-for-delivery";
+import { OutOfStockIcon } from "./out-of-stock";
 import { OutboxIcon } from "./outbox";
 import { OutdentIcon } from "./outdent";
+import { OutfitIcon } from "./outfit";
 import { OvenIcon } from "./oven";
+import { OverallsIcon } from "./overalls";
+import { OvulationCalendarIcon } from "./ovulation-calendar";
+import { OvulationTestIcon } from "./ovulation-test";
 import { OwlIcon } from "./owl";
+import { OxfordShoeIcon } from "./oxford-shoe";
 import { PacifierIcon } from "./pacifier";
 import { PackageIcon } from "./package";
 import { PackageCheckIcon } from "./package-check";
@@ -841,42 +1471,89 @@ import { PackagePlusIcon } from "./package-plus";
 import { PackageReturnIcon } from "./package-return";
 import { PackageSearchIcon } from "./package-search";
 import { PackageXIcon } from "./package-x";
+import { PackingIcon } from "./packing";
+import { PackingStationIcon } from "./packing-station";
 import { PaintBucketIcon } from "./paint-bucket";
 import { PaintCanIcon } from "./paint-can";
 import { PaintRollerIcon } from "./paint-roller";
 import { PaintbrushIcon } from "./paintbrush";
+import { PajamasIcon } from "./pajamas";
 import { PaletteIcon } from "./palette";
+import { PalletIcon } from "./pallet";
+import { PalletJackIcon } from "./pallet-jack";
 import { PalmTreeIcon } from "./palm-tree";
 import { PanelBottomIcon } from "./panel-bottom";
 import { PanelLeftCloseIcon } from "./panel-left-close";
 import { PanelLeftOpenIcon } from "./panel-left-open";
 import { PanelRightIcon } from "./panel-right";
 import { PanelTopIcon } from "./panel-top";
+import { PantiesIcon } from "./panties";
+import { PantsOnHangerIcon } from "./pants-on-hanger";
 import { PaperclipIcon } from "./paperclip";
+import { ParasolIcon } from "./parasol";
+import { ParcelDamagedIcon } from "./parcel-damaged";
+import { ParcelLockerIcon } from "./parcel-locker";
+import { ParcelMissingIcon } from "./parcel-missing";
+import { ParcelReceivedIcon } from "./parcel-received";
+import { ParcelSentIcon } from "./parcel-sent";
+import { ParcelSizeIcon } from "./parcel-size";
+import { ParcelWeightIcon } from "./parcel-weight";
 import { ParenthesesIcon } from "./parentheses";
+import { ParkaIcon } from "./parka";
 import { ParkingIcon } from "./parking";
+import { ParkingCartIcon } from "./parking-cart";
+import { ParkingTicketIcon } from "./parking-ticket";
+import { PartnerEarBellyIcon } from "./partner-ear-belly";
+import { PartyHatIcon } from "./party-hat";
 import { PartyPopperIcon } from "./party-popper";
 import { PasskeyIcon } from "./passkey";
 import { PassportIcon } from "./passport";
 import { PasswordIcon } from "./password";
+import { PasteurizedMilkIcon } from "./pasteurized-milk";
 import { PauseIcon } from "./pause";
 import { PauseCircleIcon } from "./pause-circle";
 import { PawPrintIcon } from "./paw-print";
+import { PayAtStoreIcon } from "./pay-at-store";
+import { PayCashIcon } from "./pay-cash";
+import { PayLaterIcon } from "./pay-later";
+import { PaymentDueIcon } from "./payment-due";
+import { PaymentFailedIcon } from "./payment-failed";
+import { PaymentLinkIcon } from "./payment-link";
+import { PaymentMethodsIcon } from "./payment-methods";
+import { PaymentPendingIcon } from "./payment-pending";
+import { PaymentProofIcon } from "./payment-proof";
+import { PaymentReminderIcon } from "./payment-reminder";
+import { PaymentSuccessIcon } from "./payment-success";
 import { PcCaseIcon } from "./pc-case";
 import { PearIcon } from "./pear";
+import { PearlEarringsIcon } from "./pearl-earrings";
+import { PearlNecklaceIcon } from "./pearl-necklace";
+import { PeciIcon } from "./peci";
 import { PenNibIcon } from "./pen-nib";
 import { PenToolIcon } from "./pen-tool";
 import { PencilCaseIcon } from "./pencil-case";
 import { PencilLineIcon } from "./pencil-line";
 import { PencilOffIcon } from "./pencil-off";
 import { PencilRulerIcon } from "./pencil-ruler";
+import { PencilSkirtIcon } from "./pencil-skirt";
 import { PentagonIcon } from "./pentagon";
 import { PercentIcon } from "./percent";
+import { PerfumeIcon } from "./perfume";
+import { PerfumeAtomizerIcon } from "./perfume-atomizer";
+import { PerfumeHeartIcon } from "./perfume-heart";
+import { PerfumeRoundIcon } from "./perfume-round";
+import { PeriodCalendarIcon } from "./period-calendar";
+import { PeriodCrampsIcon } from "./period-cramps";
+import { PeriodKitIcon } from "./period-kit";
+import { PeriodLateIcon } from "./period-late";
+import { PeriodReminderIcon } from "./period-reminder";
+import { PeriodTrackerIcon } from "./period-tracker";
 import { PersonCaneIcon } from "./person-cane";
 import { PersonCheeringIcon } from "./person-cheering";
 import { PersonRunningIcon } from "./person-running";
 import { PersonStandingIcon } from "./person-standing";
 import { PersonWalkingIcon } from "./person-walking";
+import { PetShopIcon } from "./pet-shop";
 import { PetriDishIcon } from "./petri-dish";
 import { PharmacyIcon } from "./pharmacy";
 import { PhoneIcon } from "./phone";
@@ -886,9 +1563,13 @@ import { PhoneIncomingIcon } from "./phone-incoming";
 import { PhoneMissedIcon } from "./phone-missed";
 import { PhoneOffIcon } from "./phone-off";
 import { PhoneOutgoingIcon } from "./phone-outgoing";
+import { PhotoReviewIcon } from "./photo-review";
+import { PhototherapyIcon } from "./phototherapy";
 import { PiIcon } from "./pi";
 import { PianoIcon } from "./piano";
 import { PickaxeIcon } from "./pickaxe";
+import { PickupInStoreIcon } from "./pickup-in-store";
+import { PickupPointIcon } from "./pickup-point";
 import { PictureInPictureIcon } from "./picture-in-picture";
 import { PieChartIcon } from "./pie-chart";
 import { PiggyBankIcon } from "./piggy-bank";
@@ -900,17 +1581,23 @@ import { PillowIcon } from "./pillow";
 import { PinIcon } from "./pin";
 import { PinOffIcon } from "./pin-off";
 import { PineconeIcon } from "./pinecone";
+import { PinnedProductIcon } from "./pinned-product";
 import { PinwheelIcon } from "./pinwheel";
 import { PipeIcon } from "./pipe";
 import { PipetteIcon } from "./pipette";
 import { PizzaIcon } from "./pizza";
+import { PlacentaIcon } from "./placenta";
 import { PlaneIcon } from "./plane";
 import { PlaneLandingIcon } from "./plane-landing";
 import { PlaneTakeoffIcon } from "./plane-takeoff";
+import { PlatformTrolleyIcon } from "./platform-trolley";
 import { PlayIcon } from "./play";
 import { PlayCircleIcon } from "./play-circle";
 import { PlayMatIcon } from "./play-mat";
+import { PlayTentIcon } from "./play-tent";
 import { PlaylistIcon } from "./playlist";
+import { PlaypenIcon } from "./playpen";
+import { PleatedSkirtIcon } from "./pleated-skirt";
 import { PliersIcon } from "./pliers";
 import { PlugIcon } from "./plug";
 import { PlugZapIcon } from "./plug-zap";
@@ -919,31 +1606,113 @@ import { PlusIcon } from "./plus";
 import { PlusCircleIcon } from "./plus-circle";
 import { PlusSquareIcon } from "./plus-square";
 import { PlushBunnyIcon } from "./plush-bunny";
+import { PlushElephantIcon } from "./plush-elephant";
+import { PlushLambIcon } from "./plush-lamb";
+import { PlushPuppyIcon } from "./plush-puppy";
+import { PmsIcon } from "./pms";
 import { PodiumIcon } from "./podium";
 import { PolaroidIcon } from "./polaroid";
 import { PoliceBadgeIcon } from "./police-badge";
+import { PoloShirtIcon } from "./polo-shirt";
+import { PonchoIcon } from "./poncho";
 import { PopcornIcon } from "./popcorn";
 import { PopsicleIcon } from "./popsicle";
+import { PopupTentIcon } from "./popup-tent";
 import { PortfolioIcon } from "./portfolio";
 import { PosTerminalIcon } from "./pos-terminal";
+import { PostpartumRecoveryIcon } from "./postpartum-recovery";
 import { PottedPlantIcon } from "./potted-plant";
 import { PottyIcon } from "./potty";
+import { PottyTimeIcon } from "./potty-time";
 import { PoundIcon } from "./pound";
+import { PoundAPegIcon } from "./pound-a-peg";
+import { PowderCompactIcon } from "./powder-compact";
 import { PowerIcon } from "./power";
 import { PowerSocketIcon } from "./power-socket";
+import { PreOrderIcon } from "./pre-order";
+import { PregnancyAnnouncementIcon } from "./pregnancy-announcement";
+import { PregnancyAnxietyIcon } from "./pregnancy-anxiety";
+import { PregnancyAppIcon } from "./pregnancy-app";
+import { PregnancyBrainIcon } from "./pregnancy-brain";
+import { PregnancyDentalIcon } from "./pregnancy-dental";
+import { PregnancyDizzinessIcon } from "./pregnancy-dizziness";
+import { PregnancyEmotionalIcon } from "./pregnancy-emotional";
+import { PregnancyFatigueIcon } from "./pregnancy-fatigue";
+import { PregnancyGlowIcon } from "./pregnancy-glow";
+import { PregnancyInsomniaIcon } from "./pregnancy-insomnia";
+import { PregnancyJournalIcon } from "./pregnancy-journal";
+import { PregnancyLossIcon } from "./pregnancy-loss";
+import { PregnancyPillowIcon } from "./pregnancy-pillow";
+import { PregnancySafeIcon } from "./pregnancy-safe";
+import { PregnancySleepIcon } from "./pregnancy-sleep";
 import { PregnancyTestIcon } from "./pregnancy-test";
+import { PregnancyWarningIcon } from "./pregnancy-warning";
+import { PregnancyWeekIcon } from "./pregnancy-week";
 import { PregnantIcon } from "./pregnant";
+import { PregnantAddIcon } from "./pregnant-add";
+import { PregnantAvatarIcon } from "./pregnant-avatar";
+import { PregnantCoupleIcon } from "./pregnant-couple";
+import { PregnantHighRiskIcon } from "./pregnant-high-risk";
+import { PregnantHijabIcon } from "./pregnant-hijab";
+import { PregnantHoldingBellyIcon } from "./pregnant-holding-belly";
+import { PregnantPriorityIcon } from "./pregnant-priority";
+import { PregnantSittingIcon } from "./pregnant-sitting";
+import { PregnantWalkingIcon } from "./pregnant-walking";
+import { PregnantWomanIcon } from "./pregnant-woman";
+import { PrelovedIcon } from "./preloved";
+import { PremiumStoreIcon } from "./premium-store";
+import { PrenatalBpIcon } from "./prenatal-bp";
+import { PrenatalCareIcon } from "./prenatal-care";
+import { PrenatalCheckupIcon } from "./prenatal-checkup";
+import { PrenatalClassIcon } from "./prenatal-class";
+import { PrenatalStretchIcon } from "./prenatal-stretch";
+import { PrenatalTelehealthIcon } from "./prenatal-telehealth";
+import { PrenatalVaccineIcon } from "./prenatal-vaccine";
+import { PrenatalVitaminIcon } from "./prenatal-vitamin";
+import { PrenatalYogaIcon } from "./prenatal-yoga";
 import { PrescriptionIcon } from "./prescription";
 import { PresentationIcon } from "./presentation";
+import { PriceCheckerIcon } from "./price-checker";
+import { PriceCompareIcon } from "./price-compare";
+import { PriceDropAlertIcon } from "./price-drop-alert";
+import { PriceListIcon } from "./price-list";
+import { PriceLockIcon } from "./price-lock";
+import { PriceMatchIcon } from "./price-match";
+import { PriceRangeIcon } from "./price-range";
 import { PrinterIcon } from "./printer";
+import { ProduceCrateIcon } from "./produce-crate";
+import { ProductBarcodeIcon } from "./product-barcode";
+import { ProductCardIcon } from "./product-card";
+import { ProductChatIcon } from "./product-chat";
+import { ProductCollectionIcon } from "./product-collection";
+import { ProductGridIcon } from "./product-grid";
+import { ProductQnaIcon } from "./product-qna";
+import { ProductRankingIcon } from "./product-ranking";
+import { ProductSearchIcon } from "./product-search";
+import { ProductShelfIcon } from "./product-shelf";
+import { ProductStackIcon } from "./product-stack";
+import { ProductVideoIcon } from "./product-video";
 import { ProgressBarIcon } from "./progress-bar";
 import { ProgressHalfIcon } from "./progress-half";
 import { ProgressQuarterIcon } from "./progress-quarter";
 import { ProgressThreeQuartersIcon } from "./progress-three-quarters";
+import { PromoCampaignIcon } from "./promo-campaign";
+import { PromoCodeIcon } from "./promo-code";
+import { PromoFlagIcon } from "./promo-flag";
+import { PromoFlyerIcon } from "./promo-flyer";
 import { ProtractorIcon } from "./protractor";
+import { PufferJacketIcon } from "./puffer-jacket";
+import { PufferVestIcon } from "./puffer-vest";
+import { PullAlongDuckIcon } from "./pull-along-duck";
 import { PunchingBagIcon } from "./punching-bag";
 import { PuzzleIcon } from "./puzzle";
 import { QrCodeIcon } from "./qr-code";
+import { QrPaymentIcon } from "./qr-payment";
+import { QrStandIcon } from "./qr-stand";
+import { QueueIcon } from "./queue";
+import { QueueBarrierIcon } from "./queue-barrier";
+import { QueueTicketIcon } from "./queue-ticket";
+import { QuickViewIcon } from "./quick-view";
 import { QuizIcon } from "./quiz";
 import { QuoteIcon } from "./quote";
 import { RabbitIcon } from "./rabbit";
@@ -954,14 +1723,33 @@ import { RadiationIcon } from "./radiation";
 import { RadiatorIcon } from "./radiator";
 import { RadioIcon } from "./radio";
 import { RadioTowerIcon } from "./radio-tower";
+import { RaffleBoxIcon } from "./raffle-box";
+import { RainBootIcon } from "./rain-boot";
 import { RainbowIcon } from "./rainbow";
+import { RainbowBabyIcon } from "./rainbow-baby";
+import { RaincoatIcon } from "./raincoat";
+import { RaisedFistIcon } from "./raised-fist";
+import { RateOrderIcon } from "./rate-order";
+import { RatingBreakdownIcon } from "./rating-breakdown";
 import { RattleIcon } from "./rattle";
+import { RazorIcon } from "./razor";
+import { ReadToBumpIcon } from "./read-to-bump";
+import { ReadyToShipIcon } from "./ready-to-ship";
 import { ReceiptIcon } from "./receipt";
+import { ReceiptCheckIcon } from "./receipt-check";
+import { ReceiptDollarIcon } from "./receipt-dollar";
 import { ReceiptPercentIcon } from "./receipt-percent";
+import { ReceiptPrinterIcon } from "./receipt-printer";
 import { ReceiptRefundIcon } from "./receipt-refund";
+import { ReceiptRollIcon } from "./receipt-roll";
+import { ReceiptXIcon } from "./receipt-x";
+import { RecentlyViewedIcon } from "./recently-viewed";
 import { RecordIcon } from "./record";
+import { RedEnvelopeIcon } from "./red-envelope";
 import { RedoIcon } from "./redo";
+import { ReferFriendIcon } from "./refer-friend";
 import { RefreshIcon } from "./refresh";
+import { RefundIcon } from "./refund";
 import { RegexIcon } from "./regex";
 import { RemoteControlIcon } from "./remote-control";
 import { RemoveFormattingIcon } from "./remove-formatting";
@@ -972,17 +1760,37 @@ import { ReplyIcon } from "./reply";
 import { ReplyAllIcon } from "./reply-all";
 import { RepoIcon } from "./repo";
 import { ReportCardIcon } from "./report-card";
+import { ReportProductIcon } from "./report-product";
+import { RequestPickupIcon } from "./request-pickup";
+import { ResellerIcon } from "./reseller";
+import { ResponseTimeIcon } from "./response-time";
+import { RestockIcon } from "./restock";
+import { RestroomWomenIcon } from "./restroom-women";
+import { ReturnPeriodIcon } from "./return-period";
+import { ReturnRequestIcon } from "./return-request";
 import { ReviewIcon } from "./review";
+import { ReviewReplyIcon } from "./review-reply";
+import { RewardChartIcon } from "./reward-chart";
+import { RewardChestIcon } from "./reward-chest";
+import { RewardCoinIcon } from "./reward-coin";
 import { RewindIcon } from "./rewind";
+import { RhFactorIcon } from "./rh-factor";
 import { RibbonIcon } from "./ribbon";
+import { RibbonCuttingIcon } from "./ribbon-cutting";
+import { RingBoxIcon } from "./ring-box";
+import { RingHeartIcon } from "./ring-heart";
 import { RingStackerIcon } from "./ring-stacker";
 import { RoadIcon } from "./road";
 import { RoadBarrierIcon } from "./road-barrier";
 import { RockIcon } from "./rock";
 import { RocketIcon } from "./rocket";
+import { RockingChairIcon } from "./rocking-chair";
 import { RockingHorseIcon } from "./rocking-horse";
+import { RomperIcon } from "./romper";
+import { RoomTemperatureIcon } from "./room-temperature";
 import { RoseIcon } from "./rose";
 import { RotateSquareIcon } from "./rotate-square";
+import { RoundBrushIcon } from "./round-brush";
 import { RouteIcon } from "./route";
 import { RouterIcon } from "./router";
 import { RssIcon } from "./rss";
@@ -991,36 +1799,61 @@ import { RubleIcon } from "./ruble";
 import { RugIcon } from "./rug";
 import { RugbyIcon } from "./rugby";
 import { RulerIcon } from "./ruler";
+import { RunningShoeIcon } from "./running-shoe";
 import { RupeeIcon } from "./rupee";
 import { RupiahIcon } from "./rupiah";
+import { SackIcon } from "./sack";
+import { SafeFishIcon } from "./safe-fish";
+import { SafeSpaceIcon } from "./safe-space";
 import { SafetyGogglesIcon } from "./safety-goggles";
 import { SafetyPinIcon } from "./safety-pin";
 import { SafetyVestIcon } from "./safety-vest";
 import { SailboatIcon } from "./sailboat";
+import { SailorTopIcon } from "./sailor-top";
 import { SaladIcon } from "./salad";
 import { SalaryIcon } from "./salary";
+import { SaleDayIcon } from "./sale-day";
+import { SaleSignIcon } from "./sale-sign";
+import { SalesGrowthIcon } from "./sales-growth";
+import { SalonChairIcon } from "./salon-chair";
+import { SaltineCrackerIcon } from "./saltine-cracker";
+import { SameDayDeliveryIcon } from "./same-day-delivery";
+import { SandBucketIcon } from "./sand-bucket";
+import { SandalIcon } from "./sandal";
 import { SandwichIcon } from "./sandwich";
+import { SanitaryPadIcon } from "./sanitary-pad";
+import { SariIcon } from "./sari";
+import { SarungIcon } from "./sarung";
 import { SatelliteDishIcon } from "./satellite-dish";
 import { SaveIcon } from "./save";
+import { SaveForLaterIcon } from "./save-for-later";
+import { SavedItemsIcon } from "./saved-items";
 import { SawIcon } from "./saw";
 import { SawBladeIcon } from "./saw-blade";
 import { SaxophoneIcon } from "./saxophone";
 import { ScaffoldingIcon } from "./scaffolding";
 import { ScaleIcon } from "./scale";
+import { ScaleWeightsIcon } from "./scale-weights";
 import { ScalingIcon } from "./scaling";
 import { ScalpelIcon } from "./scalpel";
 import { ScanIcon } from "./scan";
+import { ScanAppointmentIcon } from "./scan-appointment";
 import { ScanBarcodeIcon } from "./scan-barcode";
 import { ScanCodeIcon } from "./scan-code";
 import { ScanEyeIcon } from "./scan-eye";
 import { ScanFaceIcon } from "./scan-face";
 import { ScanFingerprintIcon } from "./scan-fingerprint";
+import { ScanProductIcon } from "./scan-product";
+import { ScanTagIcon } from "./scan-tag";
 import { ScannerIcon } from "./scanner";
+import { ScarfIcon } from "./scarf";
 import { ScatterChartIcon } from "./scatter-chart";
+import { ScheduledDeliveryIcon } from "./scheduled-delivery";
 import { SchoolIcon } from "./school";
 import { SchoolBellIcon } from "./school-bell";
 import { SchoolBusIcon } from "./school-bus";
 import { SchoolDeskIcon } from "./school-desk";
+import { SchoolUniformIcon } from "./school-uniform";
 import { ScissorsIcon } from "./scissors";
 import { ScooterIcon } from "./scooter";
 import { ScoreboardIcon } from "./scoreboard";
@@ -1031,23 +1864,46 @@ import { ScribbleIcon } from "./scribble";
 import { ScrollIcon } from "./scroll";
 import { ScrollTextIcon } from "./scroll-text";
 import { SdCardIcon } from "./sd-card";
+import { SeaFreightIcon } from "./sea-freight";
 import { SearchIcon } from "./search";
 import { SearchCheckIcon } from "./search-check";
+import { SearchHistoryIcon } from "./search-history";
+import { SearchImageIcon } from "./search-image";
 import { SearchXIcon } from "./search-x";
 import { SeatIcon } from "./seat";
+import { SecondhandTagIcon } from "./secondhand-tag";
+import { SecurePaymentIcon } from "./secure-payment";
+import { SecurityGateIcon } from "./security-gate";
 import { SecurityGuardIcon } from "./security-guard";
 import { SecurityKeyIcon } from "./security-key";
 import { SeedIcon } from "./seed";
+import { SeesawIcon } from "./seesaw";
 import { SelectionIcon } from "./selection";
+import { SelfCareIcon } from "./self-care";
+import { SelfServiceKioskIcon } from "./self-service-kiosk";
+import { SellerCenterIcon } from "./seller-center";
+import { SellerLevelIcon } from "./seller-level";
+import { SellerProfileIcon } from "./seller-profile";
+import { SellerScoreIcon } from "./seller-score";
+import { SellerVerificationIcon } from "./seller-verification";
 import { SendIcon } from "./send";
+import { SendGiftIcon } from "./send-gift";
 import { SendToBackIcon } from "./send-to-back";
+import { SensitiveSmellIcon } from "./sensitive-smell";
+import { SerumDropperIcon } from "./serum-dropper";
 import { ServerIcon } from "./server";
 import { ServerCogIcon } from "./server-cog";
 import { SettingsIcon } from "./settings";
 import { SettingsCodeIcon } from "./settings-code";
+import { SewingMachineIcon } from "./sewing-machine";
+import { ShampooIcon } from "./shampoo";
+import { ShapeSorterIcon } from "./shape-sorter";
 import { ShapesIcon } from "./shapes";
 import { ShareIcon } from "./share";
+import { ShareProductIcon } from "./share-product";
 import { ShareUpIcon } from "./share-up";
+import { SheetMaskIcon } from "./sheet-mask";
+import { ShelfLabelIcon } from "./shelf-label";
 import { ShellIcon } from "./shell";
 import { ShieldIcon } from "./shield";
 import { ShieldAlertIcon } from "./shield-alert";
@@ -1061,15 +1917,48 @@ import { ShieldQuestionIcon } from "./shield-question";
 import { ShieldUserIcon } from "./shield-user";
 import { ShieldXIcon } from "./shield-x";
 import { ShipIcon } from "./ship";
+import { ShippingAddressIcon } from "./shipping-address";
+import { ShippingFeeIcon } from "./shipping-fee";
+import { ShippingInsuranceIcon } from "./shipping-insurance";
+import { ShippingLabelIcon } from "./shipping-label";
+import { ShirtCollarIcon } from "./shirt-collar";
+import { ShirtDressIcon } from "./shirt-dress";
+import { ShirtOnHangerIcon } from "./shirt-on-hanger";
+import { ShoeBoxIcon } from "./shoe-box";
+import { ShoeRackIcon } from "./shoe-rack";
+import { ShoeRepairIcon } from "./shoe-repair";
+import { ShoeShineIcon } from "./shoe-shine";
+import { ShoeSizeIcon } from "./shoe-size";
+import { ShoelaceIcon } from "./shoelace";
+import { ShopAssistantIcon } from "./shop-assistant";
+import { ShopDoorIcon } from "./shop-door";
+import { ShopDoorBellIcon } from "./shop-door-bell";
+import { ShopNowIcon } from "./shop-now";
+import { ShopWindowIcon } from "./shop-window";
+import { ShoppablePostIcon } from "./shoppable-post";
+import { ShopperIcon } from "./shopper";
+import { ShopperCartIcon } from "./shopper-cart";
+import { ShoppingAppIcon } from "./shopping-app";
+import { ShoppingAssistantIcon } from "./shopping-assistant";
 import { ShoppingBagIcon } from "./shopping-bag";
+import { ShoppingBagsIcon } from "./shopping-bags";
 import { ShoppingBasketIcon } from "./shopping-basket";
 import { ShoppingCartIcon } from "./shopping-cart";
+import { ShoppingDayIcon } from "./shopping-day";
+import { ShoppingListIcon } from "./shopping-list";
+import { ShortsIcon } from "./shorts";
+import { ShoulderBagIcon } from "./shoulder-bag";
 import { ShovelIcon } from "./shovel";
 import { ShowerIcon } from "./shower";
+import { ShowerInviteIcon } from "./shower-invite";
 import { ShrubIcon } from "./shrub";
 import { ShuffleIcon } from "./shuffle";
 import { SidebarIcon } from "./sidebar";
+import { SidewalkSignIcon } from "./sidewalk-sign";
 import { SigmaIcon } from "./sigma";
+import { SignClosedIcon } from "./sign-closed";
+import { SignHoursIcon } from "./sign-hours";
+import { SignOpenIcon } from "./sign-open";
 import { SignalIcon } from "./signal";
 import { SignalLowIcon } from "./signal-low";
 import { SignalMediumIcon } from "./signal-medium";
@@ -1079,16 +1968,47 @@ import { SimCardIcon } from "./sim-card";
 import { SinkIcon } from "./sink";
 import { SippyCupIcon } from "./sippy-cup";
 import { SirenIcon } from "./siren";
+import { SisterhoodIcon } from "./sisterhood";
 import { SitemapIcon } from "./sitemap";
+import { SizeAvocadoIcon } from "./size-avocado";
+import { SizeBananaIcon } from "./size-banana";
+import { SizeBlueberryIcon } from "./size-blueberry";
+import { SizeCoconutIcon } from "./size-coconut";
+import { SizeEggplantIcon } from "./size-eggplant";
+import { SizeGuideIcon } from "./size-guide";
+import { SizeLIcon } from "./size-l";
+import { SizeLemonIcon } from "./size-lemon";
+import { SizeLimeIcon } from "./size-lime";
+import { SizeMIcon } from "./size-m";
+import { SizeMangoIcon } from "./size-mango";
+import { SizeMelonIcon } from "./size-melon";
+import { SizePineappleIcon } from "./size-pineapple";
+import { SizePoppySeedIcon } from "./size-poppy-seed";
+import { SizeRaspberryIcon } from "./size-raspberry";
+import { SizeSIcon } from "./size-s";
+import { SizeWatermelonIcon } from "./size-watermelon";
+import { SizeXlIcon } from "./size-xl";
+import { SizeXsIcon } from "./size-xs";
 import { SkateboardIcon } from "./skateboard";
 import { SkiIcon } from "./ski";
+import { SkinToSkinIcon } from "./skin-to-skin";
+import { SkincareSetIcon } from "./skincare-set";
 import { SkipBackIcon } from "./skip-back";
 import { SkipForwardIcon } from "./skip-forward";
+import { SkirtIcon } from "./skirt";
 import { SkullIcon } from "./skull";
 import { SledIcon } from "./sled";
 import { SledgehammerIcon } from "./sledgehammer";
+import { SleepGoalIcon } from "./sleep-goal";
+import { SleepLogIcon } from "./sleep-log";
+import { SleepMaskIcon } from "./sleep-mask";
+import { SleepMonitorIcon } from "./sleep-monitor";
+import { SleepSackIcon } from "./sleep-sack";
+import { SleepingSignIcon } from "./sleeping-sign";
 import { SliceIcon } from "./slice";
+import { SlideSandalIcon } from "./slide-sandal";
 import { SlidersIcon } from "./sliders";
+import { SlippersIcon } from "./slippers";
 import { SmartLockIcon } from "./smart-lock";
 import { SmartSpeakerIcon } from "./smart-speaker";
 import { SmartphoneIcon } from "./smartphone";
@@ -1098,27 +2018,39 @@ import { SmartwatchIcon } from "./smartwatch";
 import { SmileIcon } from "./smile";
 import { SmilePlusIcon } from "./smile-plus";
 import { SmokeDetectorIcon } from "./smoke-detector";
+import { SnackCupIcon } from "./snack-cup";
 import { SnailIcon } from "./snail";
 import { SneakerIcon } from "./sneaker";
 import { SnowboardIcon } from "./snowboard";
 import { SnowflakeIcon } from "./snowflake";
 import { SnowmanIcon } from "./snowman";
 import { SocketWrenchIcon } from "./socket-wrench";
+import { SocksIcon } from "./socks";
 import { SodaIcon } from "./soda";
 import { SofaIcon } from "./sofa";
+import { SoftBookIcon } from "./soft-book";
 import { SortAscIcon } from "./sort-asc";
 import { SortDescIcon } from "./sort-desc";
+import { SortPriceIcon } from "./sort-price";
 import { SoupIcon } from "./soup";
+import { SpaStonesIcon } from "./spa-stones";
+import { SpaTowelsIcon } from "./spa-towels";
 import { SpaceIcon } from "./space";
 import { SparkleIcon } from "./sparkle";
 import { SparklesIcon } from "./sparkles";
 import { SpeakerIcon } from "./speaker";
 import { SpellCheckIcon } from "./spell-check";
+import { SpermAnalysisIcon } from "./sperm-analysis";
+import { SpermCellIcon } from "./sperm-cell";
 import { SpiderIcon } from "./spider";
+import { SpinWheelIcon } from "./spin-wheel";
 import { SpinningTopIcon } from "./spinning-top";
 import { SpiritLevelIcon } from "./spirit-level";
 import { SplineIcon } from "./spline";
 import { SplineChartIcon } from "./spline-chart";
+import { SplitShipmentIcon } from "./split-shipment";
+import { SponsoredAdIcon } from "./sponsored-ad";
+import { SpoonFeedingIcon } from "./spoon-feeding";
 import { SprayBottleIcon } from "./spray-bottle";
 import { SprayCanIcon } from "./spray-can";
 import { SproutIcon } from "./sprout";
@@ -1130,41 +2062,83 @@ import { SquarePenIcon } from "./square-pen";
 import { SquarePlayIcon } from "./square-play";
 import { SquareRootIcon } from "./square-root";
 import { SquareTerminalIcon } from "./square-terminal";
+import { StackingCupsIcon } from "./stacking-cups";
 import { StadiumIcon } from "./stadium";
 import { StairsIcon } from "./stairs";
 import { StampIcon } from "./stamp";
+import { StampCardIcon } from "./stamp-card";
 import { StarIcon } from "./star";
 import { StarHalfIcon } from "./star-half";
+import { StarProjectorIcon } from "./star-projector";
+import { StarRatingIcon } from "./star-rating";
+import { StarSellerIcon } from "./star-seller";
 import { StethoscopeIcon } from "./stethoscope";
 import { StickerIcon } from "./sticker";
 import { StickyNoteIcon } from "./sticky-note";
+import { StockAlertIcon } from "./stock-alert";
+import { StockClerkIcon } from "./stock-clerk";
+import { StockFullIcon } from "./stock-full";
+import { StockInIcon } from "./stock-in";
+import { StockLowIcon } from "./stock-low";
+import { StockOutIcon } from "./stock-out";
+import { StockTransferIcon } from "./stock-transfer";
 import { StopIcon } from "./stop";
 import { StopCircleIcon } from "./stop-circle";
+import { StorageRackIcon } from "./storage-rack";
 import { StoreIcon } from "./store";
+import { StoreChatIcon } from "./store-chat";
+import { StoreDirectoryIcon } from "./store-directory";
+import { StoreFavoriteIcon } from "./store-favorite";
+import { StoreFollowersIcon } from "./store-followers";
+import { StoreHoursIcon } from "./store-hours";
+import { StoreRatingIcon } from "./store-rating";
+import { StoreSaleIcon } from "./store-sale";
+import { StoreSearchIcon } from "./store-search";
+import { StoreShutterIcon } from "./store-shutter";
+import { StoreVacationIcon } from "./store-vacation";
+import { StoreWifiIcon } from "./store-wifi";
+import { StorefrontIcon } from "./storefront";
+import { StrappyHeelIcon } from "./strappy-heel";
+import { StrawCupIcon } from "./straw-cup";
 import { StrawberryIcon } from "./strawberry";
+import { StretchMarksIcon } from "./stretch-marks";
 import { StrikethroughIcon } from "./strikethrough";
+import { StripedTeeIcon } from "./striped-tee";
 import { StrokeWidthIcon } from "./stroke-width";
 import { StrollerIcon } from "./stroller";
 import { StudentIcon } from "./student";
 import { StudentCardIcon } from "./student-card";
 import { SubscriptIcon } from "./subscript";
 import { SubtitlesIcon } from "./subtitles";
+import { SuitIcon } from "./suit";
 import { SuitcaseRollingIcon } from "./suitcase-rolling";
 import { SunIcon } from "./sun";
 import { SunDimIcon } from "./sun-dim";
+import { SunHatIcon } from "./sun-hat";
 import { SunMoonIcon } from "./sun-moon";
+import { SundressIcon } from "./sundress";
 import { SunflowerIcon } from "./sunflower";
 import { SunglassesIcon } from "./sunglasses";
 import { SunriseIcon } from "./sunrise";
+import { SunscreenIcon } from "./sunscreen";
 import { SunsetIcon } from "./sunset";
+import { SupermarketIcon } from "./supermarket";
 import { SuperscriptIcon } from "./superscript";
 import { SupportAgentIcon } from "./support-agent";
 import { SurfboardIcon } from "./surfboard";
 import { SushiIcon } from "./sushi";
+import { SuspendersIcon } from "./suspenders";
 import { SwaddleIcon } from "./swaddle";
 import { SwatchBookIcon } from "./swatch-book";
+import { SweaterIcon } from "./sweater";
+import { SweaterVestIcon } from "./sweater-vest";
+import { SweatshirtIcon } from "./sweatshirt";
+import { SwimTrunksIcon } from "./swim-trunks";
 import { SwimmingIcon } from "./swimming";
+import { SwimsuitIcon } from "./swimsuit";
+import { SwollenFeetIcon } from "./swollen-feet";
 import { SyringeIcon } from "./syringe";
+import { TShirtIcon } from "./t-shirt";
 import { TableIcon } from "./table";
 import { TableOfContentsIcon } from "./table-of-contents";
 import { TableTennisIcon } from "./table-tennis";
@@ -1173,9 +2147,20 @@ import { TabletSmartphoneIcon } from "./tablet-smartphone";
 import { TabletsIcon } from "./tablets";
 import { TacoIcon } from "./taco";
 import { TagIcon } from "./tag";
+import { TagArrowDownIcon } from "./tag-arrow-down";
+import { TagArrowUpIcon } from "./tag-arrow-up";
+import { TagCheckIcon } from "./tag-check";
+import { TagDollarIcon } from "./tag-dollar";
+import { TagHeartIcon } from "./tag-heart";
 import { TagPercentIcon } from "./tag-percent";
+import { TagPlusIcon } from "./tag-plus";
+import { TagStarIcon } from "./tag-star";
 import { TagsIcon } from "./tags";
+import { TailorTapeIcon } from "./tailor-tape";
 import { TambourineIcon } from "./tambourine";
+import { TamponIcon } from "./tampon";
+import { TankTopIcon } from "./tank-top";
+import { TapToPayIcon } from "./tap-to-pay";
 import { TapeMeasureIcon } from "./tape-measure";
 import { TargetIcon } from "./target";
 import { TaxiIcon } from "./taxi";
@@ -1188,6 +2173,10 @@ import { TennisBallIcon } from "./tennis-ball";
 import { TennisRacketIcon } from "./tennis-racket";
 import { TentIcon } from "./tent";
 import { TerminalIcon } from "./terminal";
+import { TestDigitalIcon } from "./test-digital";
+import { TestNegativeIcon } from "./test-negative";
+import { TestPositiveIcon } from "./test-positive";
+import { TestResultsIcon } from "./test-results";
 import { TestTubeIcon } from "./test-tube";
 import { TextBoxIcon } from "./text-box";
 import { TextColorIcon } from "./text-color";
@@ -1205,25 +2194,51 @@ import { ThermometerDigitalIcon } from "./thermometer-digital";
 import { ThermometerSnowflakeIcon } from "./thermometer-snowflake";
 import { ThermometerSunIcon } from "./thermometer-sun";
 import { ThermostatIcon } from "./thermostat";
+import { ThimbleIcon } from "./thimble";
+import { ThisSideUpIcon } from "./this-side-up";
+import { ThobeIcon } from "./thobe";
+import { ThreadSpoolIcon } from "./thread-spool";
 import { ThumbsDownIcon } from "./thumbs-down";
 import { ThumbsUpIcon } from "./thumbs-up";
+import { TiaraIcon } from "./tiara";
 import { TicketIcon } from "./ticket";
 import { TicketMusicIcon } from "./ticket-music";
 import { TicketPercentIcon } from "./ticket-percent";
+import { TightsIcon } from "./tights";
 import { TimerIcon } from "./timer";
 import { TimerOffIcon } from "./timer-off";
 import { TimetableIcon } from "./timetable";
+import { TipJarIcon } from "./tip-jar";
 import { ToasterIcon } from "./toaster";
+import { ToddlerIcon } from "./toddler";
+import { ToddlerBedIcon } from "./toddler-bed";
 import { ToggleLeftIcon } from "./toggle-left";
 import { ToggleRightIcon } from "./toggle-right";
 import { ToiletIcon } from "./toilet";
+import { TonerIcon } from "./toner";
 import { ToolboxIcon } from "./toolbox";
 import { ToothIcon } from "./tooth";
+import { TopHatIcon } from "./top-hat";
+import { TopUpIcon } from "./top-up";
 import { TornadoIcon } from "./tornado";
 import { TouchpadIcon } from "./touchpad";
 import { TowelRackIcon } from "./towel-rack";
 import { ToyBallIcon } from "./toy-ball";
 import { ToyBlocksIcon } from "./toy-blocks";
+import { ToyBrickIcon } from "./toy-brick";
+import { ToyCarIcon } from "./toy-car";
+import { ToyChestIcon } from "./toy-chest";
+import { ToyDinoIcon } from "./toy-dino";
+import { ToyGiraffeIcon } from "./toy-giraffe";
+import { ToyPhoneIcon } from "./toy-phone";
+import { ToyRobotIcon } from "./toy-robot";
+import { ToySlideIcon } from "./toy-slide";
+import { ToyTrainIcon } from "./toy-train";
+import { ToyWagonIcon } from "./toy-wagon";
+import { TrackPantsIcon } from "./track-pants";
+import { TrackingMapIcon } from "./tracking-map";
+import { TrackingNumberIcon } from "./tracking-number";
+import { TrackingTimelineIcon } from "./tracking-timeline";
 import { TrafficConeIcon } from "./traffic-cone";
 import { TrafficLightIcon } from "./traffic-light";
 import { TrainIcon } from "./train";
@@ -1235,32 +2250,67 @@ import { TreeIcon } from "./tree";
 import { TreePineIcon } from "./tree-pine";
 import { TreemapIcon } from "./treemap";
 import { TreesIcon } from "./trees";
+import { TrenchCoatIcon } from "./trench-coat";
+import { TrendingIcon } from "./trending";
 import { TrendingDownIcon } from "./trending-down";
+import { TrendingSearchIcon } from "./trending-search";
 import { TrendingUpIcon } from "./trending-up";
 import { TriangleIcon } from "./triangle";
+import { TricycleIcon } from "./tricycle";
+import { TrifoldMirrorIcon } from "./trifold-mirror";
+import { TripletsWombIcon } from "./triplets-womb";
+import { TrolleyBayIcon } from "./trolley-bay";
 import { TrophyIcon } from "./trophy";
+import { TrousersIcon } from "./trousers";
 import { TrowelIcon } from "./trowel";
 import { TruckIcon } from "./truck";
 import { TruckCheckIcon } from "./truck-check";
 import { TruckFastIcon } from "./truck-fast";
+import { TruckReturnIcon } from "./truck-return";
 import { TrumpetIcon } from "./trumpet";
+import { TshirtCheckIcon } from "./tshirt-check";
+import { TshirtHeartIcon } from "./tshirt-heart";
+import { TshirtPlusIcon } from "./tshirt-plus";
+import { TshirtSparkleIcon } from "./tshirt-sparkle";
+import { TshirtXIcon } from "./tshirt-x";
 import { TsunamiIcon } from "./tsunami";
 import { TulipIcon } from "./tulip";
+import { TummyTimeIcon } from "./tummy-time";
 import { TuningForkIcon } from "./tuning-fork";
 import { TurntableIcon } from "./turntable";
 import { TurtleIcon } from "./turtle";
+import { TurtleneckIcon } from "./turtleneck";
+import { TutuIcon } from "./tutu";
+import { TuxedoIcon } from "./tuxedo";
 import { TvIcon } from "./tv";
+import { TweezersIcon } from "./tweezers";
+import { TwinsIcon } from "./twins";
+import { TwinsWombIcon } from "./twins-womb";
 import { TwoFactorIcon } from "./two-factor";
+import { TwoWomenIcon } from "./two-women";
 import { TypeIcon } from "./type";
 import { UltrasoundIcon } from "./ultrasound";
+import { UltrasoundFrameIcon } from "./ultrasound-frame";
+import { UltrasoundGelIcon } from "./ultrasound-gel";
+import { UltrasoundHeartIcon } from "./ultrasound-heart";
+import { UltrasoundPrintoutIcon } from "./ultrasound-printout";
+import { UltrasoundScreenIcon } from "./ultrasound-screen";
+import { UltrasoundVideoIcon } from "./ultrasound-video";
+import { UmbilicalCordIcon } from "./umbilical-cord";
 import { UmbrellaIcon } from "./umbrella";
 import { UmbrellaRainIcon } from "./umbrella-rain";
+import { UmbrellaStallIcon } from "./umbrella-stall";
+import { UmbrellaStrollerIcon } from "./umbrella-stroller";
+import { UnboxingIcon } from "./unboxing";
 import { UnderlineIcon } from "./underline";
 import { UndoIcon } from "./undo";
 import { UngroupIcon } from "./ungroup";
+import { UniformShirtIcon } from "./uniform-shirt";
 import { UnlinkIcon } from "./unlink";
 import { UnlockIcon } from "./unlock";
 import { UploadIcon } from "./upload";
+import { UrineDipstickIcon } from "./urine-dipstick";
+import { UrineSampleIcon } from "./urine-sample";
 import { UsbIcon } from "./usb";
 import { UsbDriveIcon } from "./usb-drive";
 import { UserIcon } from "./user";
@@ -1296,20 +2346,32 @@ import { UserVoiceIcon } from "./user-voice";
 import { UserXIcon } from "./user-x";
 import { UsersIcon } from "./users";
 import { UtensilsIcon } from "./utensils";
+import { UterusIcon } from "./uterus";
 import { UtilityKnifeIcon } from "./utility-knife";
+import { VNeckTeeIcon } from "./v-neck-tee";
+import { VaccineScheduleIcon } from "./vaccine-schedule";
 import { VacuumIcon } from "./vacuum";
+import { VanityMirrorIcon } from "./vanity-mirror";
 import { VariableIcon } from "./variable";
+import { VarsityJacketIcon } from "./varsity-jacket";
 import { VaultIcon } from "./vault";
 import { VectorSquareIcon } from "./vector-square";
+import { VendingMachineIcon } from "./vending-machine";
 import { VenetianMaskIcon } from "./venetian-mask";
 import { VersionsIcon } from "./versions";
 import { VialIcon } from "./vial";
 import { VideoIcon } from "./video";
 import { VideoOffIcon } from "./video-off";
 import { VideoPlusIcon } from "./video-plus";
+import { VideoReviewIcon } from "./video-review";
+import { View360Icon } from "./view-360";
 import { VinylIcon } from "./vinyl";
 import { ViolinIcon } from "./violin";
+import { VipMemberIcon } from "./vip-member";
+import { VirtualAccountIcon } from "./virtual-account";
+import { VirtualTryOnIcon } from "./virtual-try-on";
 import { VirusIcon } from "./virus";
+import { VoiceSearchIcon } from "./voice-search";
 import { VoicemailIcon } from "./voicemail";
 import { VolcanoIcon } from "./volcano";
 import { VolleyballIcon } from "./volleyball";
@@ -1320,22 +2382,38 @@ import { VolumeMinusIcon } from "./volume-minus";
 import { VolumeOffIcon } from "./volume-off";
 import { VolumePlusIcon } from "./volume-plus";
 import { VolumeXIcon } from "./volume-x";
+import { VoucherIcon } from "./voucher";
+import { VoucherExpiringIcon } from "./voucher-expiring";
+import { VouchersIcon } from "./vouchers";
 import { VrHeadsetIcon } from "./vr-headset";
+import { WaistSizeIcon } from "./waist-size";
+import { WaistcoatIcon } from "./waistcoat";
 import { WalkieTalkieIcon } from "./walkie-talkie";
 import { WalletIcon } from "./wallet";
 import { WalletCardsIcon } from "./wallet-cards";
 import { WandIcon } from "./wand";
 import { WardrobeIcon } from "./wardrobe";
 import { WarehouseIcon } from "./warehouse";
+import { WarrantyIcon } from "./warranty";
+import { WashBabyClothesIcon } from "./wash-baby-clothes";
+import { WashProduceIcon } from "./wash-produce";
 import { WashingMachineIcon } from "./washing-machine";
 import { WatchIcon } from "./watch";
+import { WaterBirthIcon } from "./water-birth";
+import { WaterBreakingIcon } from "./water-breaking";
+import { WaterIntakeIcon } from "./water-intake";
 import { WaterfallChartIcon } from "./waterfall-chart";
 import { WatermelonIcon } from "./watermelon";
 import { WavesIcon } from "./waves";
 import { WavingHandIcon } from "./waving-hand";
+import { WaybillIcon } from "./waybill";
 import { WeatherVaneIcon } from "./weather-vane";
+import { WebShopIcon } from "./web-shop";
 import { WebcamIcon } from "./webcam";
 import { WebhookIcon } from "./webhook";
+import { WeddingRingsIcon } from "./wedding-rings";
+import { WedgeHeelIcon } from "./wedge-heel";
+import { WeightGainIcon } from "./weight-gain";
 import { WeightPlateIcon } from "./weight-plate";
 import { WeightScaleIcon } from "./weight-scale";
 import { WhaleIcon } from "./whale";
@@ -1343,31 +2421,105 @@ import { WheatIcon } from "./wheat";
 import { WheelbarrowIcon } from "./wheelbarrow";
 import { WheelchairIcon } from "./wheelchair";
 import { WhistleIcon } from "./whistle";
+import { WhiteNoiseIcon } from "./white-noise";
+import { WideLegPantsIcon } from "./wide-leg-pants";
 import { WidgetIcon } from "./widget";
 import { WifiIcon } from "./wifi";
 import { WifiLockIcon } from "./wifi-lock";
 import { WifiOffIcon } from "./wifi-off";
 import { WindIcon } from "./wind";
+import { WindbreakerIcon } from "./windbreaker";
 import { WindowIcon } from "./window";
 import { WindsockIcon } from "./windsock";
 import { WineIcon } from "./wine";
+import { WinterBootIcon } from "./winter-boot";
 import { WireframeIcon } from "./wireframe";
+import { WishlistIcon } from "./wishlist";
+import { WomanIcon } from "./woman";
+import { WomanArtistIcon } from "./woman-artist";
+import { WomanCelebratingIcon } from "./woman-celebrating";
+import { WomanChampionIcon } from "./woman-champion";
+import { WomanChatIcon } from "./woman-chat";
+import { WomanCheckIcon } from "./woman-check";
+import { WomanChefIcon } from "./woman-chef";
+import { WomanCircleIcon } from "./woman-circle";
+import { WomanCoderIcon } from "./woman-coder";
+import { WomanCogIcon } from "./woman-cog";
+import { WomanCurlyHairIcon } from "./woman-curly-hair";
+import { WomanCyclingIcon } from "./woman-cycling";
+import { WomanDancingIcon } from "./woman-dancing";
+import { WomanDoctorIcon } from "./woman-doctor";
+import { WomanDriverIcon } from "./woman-driver";
+import { WomanEngineerIcon } from "./woman-engineer";
+import { WomanFaceIcon } from "./woman-face";
+import { WomanFarmerIcon } from "./woman-farmer";
+import { WomanFigureIcon } from "./woman-figure";
+import { WomanGardenerIcon } from "./woman-gardener";
+import { WomanGlassesIcon } from "./woman-glasses";
+import { WomanGraduateIcon } from "./woman-graduate";
+import { WomanHeadacheIcon } from "./woman-headache";
+import { WomanHeartIcon } from "./woman-heart";
+import { WomanHijabIcon } from "./woman-hijab";
+import { WomanHikingIcon } from "./woman-hiking";
+import { WomanIdeaIcon } from "./woman-idea";
+import { WomanLaptopIcon } from "./woman-laptop";
+import { WomanLeaderIcon } from "./woman-leader";
+import { WomanLongHairIcon } from "./woman-long-hair";
+import { WomanMechanicIcon } from "./woman-mechanic";
+import { WomanMeditatingIcon } from "./woman-meditating";
+import { WomanMinusIcon } from "./woman-minus";
+import { WomanMusicianIcon } from "./woman-musician";
+import { WomanPhoneIcon } from "./woman-phone";
+import { WomanPhotographerIcon } from "./woman-photographer";
+import { WomanPlusIcon } from "./woman-plus";
+import { WomanPoliceIcon } from "./woman-police";
+import { WomanPonytailIcon } from "./woman-ponytail";
+import { WomanProfileIcon } from "./woman-profile";
+import { WomanReadingIcon } from "./woman-reading";
+import { WomanRunningIcon } from "./woman-running";
+import { WomanScientistIcon } from "./woman-scientist";
+import { WomanSearchIcon } from "./woman-search";
+import { WomanShoppingIcon } from "./woman-shopping";
+import { WomanSpeakerIcon } from "./woman-speaker";
+import { WomanStarIcon } from "./woman-star";
+import { WomanTeacherIcon } from "./woman-teacher";
+import { WomanTennisIcon } from "./woman-tennis";
+import { WomanThinkingIcon } from "./woman-thinking";
+import { WomanTravelerIcon } from "./woman-traveler";
+import { WomanVoteIcon } from "./woman-vote";
+import { WomanWalkingIcon } from "./woman-walking";
+import { WomanWeightliftingIcon } from "./woman-weightlifting";
+import { WomanWheelchairIcon } from "./woman-wheelchair";
+import { WomanWritingIcon } from "./woman-writing";
+import { WomanXIcon } from "./woman-x";
+import { WomanYogaIcon } from "./woman-yoga";
+import { WomenGroupIcon } from "./women-group";
+import { WomenSafetyIcon } from "./women-safety";
+import { WomenWellnessIcon } from "./women-wellness";
+import { WomensClinicIcon } from "./womens-clinic";
+import { WomensDayIcon } from "./womens-day";
 import { WonIcon } from "./won";
 import { WorkGlovesIcon } from "./work-gloves";
 import { WorkflowIcon } from "./workflow";
+import { WrapDressIcon } from "./wrap-dress";
 import { WrapTextIcon } from "./wrap-text";
 import { WrenchIcon } from "./wrench";
+import { WriteReviewIcon } from "./write-review";
 import { XIcon } from "./x";
 import { XCircleIcon } from "./x-circle";
 import { XRayIcon } from "./x-ray";
 import { XSquareIcon } from "./x-square";
 import { XylophoneIcon } from "./xylophone";
+import { YarnBallIcon } from "./yarn-ball";
 import { YenIcon } from "./yen";
 import { YogaMatIcon } from "./yoga-mat";
+import { YogurtCupIcon } from "./yogurt-cup";
 import { ZapIcon } from "./zap";
 import { ZapOffIcon } from "./zap-off";
+import { ZipHoodieIcon } from "./zip-hoodie";
 import { ZoomInIcon } from "./zoom-in";
 import { ZoomOutIcon } from "./zoom-out";
+import { ZygoteIcon } from "./zygote";
 
 export {
   AbacusIcon,
@@ -1375,7 +2527,13 @@ export {
   AccordionIcon,
   AcornIcon,
   ActivityIcon,
+  ActivityCubeIcon,
+  AddListingIcon,
   AddressBookIcon,
+  AddressEditIcon,
+  AddressListIcon,
+  AffiliateLinkIcon,
+  AirCargoIcon,
   AirConditionerIcon,
   AirplayIcon,
   AlarmClockIcon,
@@ -1393,18 +2551,24 @@ export {
   AlignLeftIcon,
   AlignRightIcon,
   AlignVerticalBottomIcon,
+  AlohaShirtIcon,
   AmbulanceIcon,
   AmericanFootballIcon,
+  AmniocentesisIcon,
+  AmnioticSacIcon,
   AmpersandIcon,
   AmplifierIcon,
   AnchorIcon,
   AnemometerIcon,
   AngryIcon,
+  AnkleBootIcon,
   AntIcon,
   AnvilIcon,
   ApertureIcon,
   AppleIcon,
   AppsIcon,
+  ApronIcon,
+  ArViewIcon,
   ArcheryIcon,
   ArchiveIcon,
   AreaChartIcon,
@@ -1428,33 +2592,88 @@ export {
   ArrowUpRightIcon,
   ArrowUpToLineIcon,
   ArtboardIcon,
+  AskMidwifeIcon,
   AspectRatioIcon,
   AsteriskIcon,
   AtSignIcon,
   AtmIcon,
   AtomIcon,
+  AuctionBidIcon,
   AudioJackIcon,
   AudioMixerIcon,
   AudioWaveformIcon,
+  AutoDeliveryIcon,
+  AutoReplyIcon,
   AvocadoIcon,
   AwardIcon,
   AxeIcon,
   BabyIcon,
   BabyBathIcon,
   BabyBlanketIcon,
+  BabyBluesIcon,
+  BabyBonnetIcon,
   BabyBottleIcon,
+  BabyBowlIcon,
+  BabyBoyIcon,
+  BabyCameraIcon,
   BabyCarrierIcon,
+  BabyCerealIcon,
+  BabyCheckIcon,
+  BabyCheckupIcon,
+  BabyCogIcon,
+  BabyCryingIcon,
+  BabyCutleryIcon,
+  BabyDollIcon,
+  BabyDressIcon,
+  BabyFeverIcon,
   BabyFoodIcon,
   BabyFormulaIcon,
   BabyGateIcon,
+  BabyGirlIcon,
   BabyHatIcon,
+  BabyHeadDownIcon,
+  BabyHeartIcon,
+  BabyKickIcon,
+  BabyLaughingIcon,
+  BabyLotionIcon,
+  BabyMilestoneIcon,
+  BabyMinusIcon,
   BabyMobileIcon,
   BabyMonitorIcon,
+  BabyMonitorAppIcon,
+  BabyNamesIcon,
+  BabyOilIcon,
+  BabyOnBoardIcon,
+  BabyPhotoIcon,
+  BabyPinIcon,
+  BabyPlusIcon,
+  BabyPowderIcon,
+  BabyRegistryIcon,
+  BabyRomperIcon,
+  BabySavingsIcon,
   BabyScaleIcon,
+  BabyShampooIcon,
+  BabyShoeIcon,
+  BabyShoppingIcon,
+  BabyShowerIcon,
+  BabySittingIcon,
+  BabySleepingIcon,
+  BabySoapIcon,
   BabySockIcon,
   BabySpoonIcon,
+  BabySurprisedIcon,
   BabySwingIcon,
+  BabySyrupIcon,
+  BabyToothbrushIcon,
+  BabyTurningIcon,
+  BabyVaccineIcon,
+  BabyWalkerIcon,
   BabyWipesIcon,
+  BabyXIcon,
+  BabymoonIcon,
+  BabysitterIcon,
+  BackInStockIcon,
+  BackPainIcon,
   BackpackIcon,
   BacteriaIcon,
   BadgeAlertIcon,
@@ -1466,66 +2685,130 @@ export {
   BadgePlusIcon,
   BadgeXIcon,
   BadmintonIcon,
+  BagCharmIcon,
   BagCheckIcon,
+  BagClockIcon,
   BagHeartIcon,
+  BagMinusIcon,
+  BagPercentIcon,
   BagPlusIcon,
+  BagStarIcon,
   BagXIcon,
   BaggageClaimIcon,
+  BajuKokoIcon,
+  BallGownIcon,
+  BallPitIcon,
+  BalletFlatIcon,
   BalloonIcon,
   BanIcon,
   BananaIcon,
   BandageIcon,
+  BanglesIcon,
   BanjoIcon,
   BankIcon,
+  BankTransferIcon,
   BanknoteIcon,
   BanknoteArrowDownIcon,
   BanknoteArrowUpIcon,
+  BanknoteCheckIcon,
+  BannerCarouselIcon,
+  BannerStandIcon,
   BarChartIcon,
   BarChartHorizontalIcon,
   BarChartStackedIcon,
   BarcodeIcon,
+  BarcodeLabelIcon,
+  BargainBinIcon,
   BarometerIcon,
+  BarrelIcon,
+  BarterIcon,
   BaseballIcon,
+  BaseballCapIcon,
   BaselineIcon,
+  BasketCheckIcon,
+  BasketHeartIcon,
+  BasketMinusIcon,
   BasketPlusIcon,
+  BasketTrolleyIcon,
+  BasketXIcon,
   BasketballIcon,
+  BassinetIcon,
+  BathMittIcon,
+  BathSpongeIcon,
+  BathThermometerIcon,
+  BathTimeIcon,
+  BathrobeIcon,
   BathtubIcon,
+  BatikShirtIcon,
   BatteryIcon,
   BatteryChargingIcon,
   BatteryLowIcon,
   BatteryWarningIcon,
+  BeachBallIcon,
   BeachUmbrellaIcon,
   BeakerIcon,
+  BeanieIcon,
   BeatPadIcon,
   BedIcon,
   BedDoubleIcon,
+  BedtimeStoryIcon,
   BeeIcon,
   BeerIcon,
   BellIcon,
+  BellBottomsIcon,
   BellDotIcon,
   BellOffIcon,
   BellPlusIcon,
   BellRingIcon,
+  BellyBandIcon,
+  BellyMeasureIcon,
+  BellyMusicIcon,
+  BellyOilIcon,
+  BellyPaintingIcon,
+  BellyUltrasoundIcon,
+  BeltIcon,
+  BeretIcon,
+  BestPriceIcon,
+  BestSellerIcon,
   BezierCurveIcon,
   BibIcon,
   BicycleIcon,
+  BigSiblingIcon,
+  BikeCourierIcon,
   BinaryIcon,
   BinocularsIcon,
   BirdIcon,
+  BirthIcon,
+  BirthCertificateIcon,
+  BirthControlPillsIcon,
+  BirthCountdownIcon,
+  BirthPlanIcon,
+  BirthTimeIcon,
   BitcoinIcon,
+  BlackoutBlindIcon,
+  BladeSignIcon,
+  BlastocystIcon,
+  BlazerIcon,
   BlendIcon,
   BlenderIcon,
   BlisterPackIcon,
   BloodDropIcon,
   BloodPressureIcon,
   BloodTestIcon,
+  BlouseIcon,
   BlueprintIcon,
   BluetoothIcon,
   BluetoothOffIcon,
+  BlushIcon,
+  BoardShortsIcon,
   BoardingPassIcon,
+  BobbyPinIcon,
+  BodysuitLongSleeveIcon,
+  BogoIcon,
   BoldIcon,
   BoltIcon,
   BombIcon,
+  BomberJacketIcon,
   BoneIcon,
   BookIcon,
   BookCodeIcon,
@@ -1534,6 +2817,7 @@ export {
   BookOpenCheckIcon,
   BookOpenTextIcon,
   BookSearchIcon,
+  BookShopIcon,
   BookmarkIcon,
   BooksIcon,
   BookshelfIcon,
@@ -1542,34 +2826,78 @@ export {
   BooleanSubtractIcon,
   BooleanUnionIcon,
   BoomboxIcon,
+  BoostListingIcon,
+  BootIcon,
+  BootiesIcon,
   BotIcon,
+  BottleBrushIcon,
+  BottleCheckIcon,
+  BottleCrateIcon,
+  BottleFeedingIcon,
+  BottleMeasureIcon,
+  BottleNippleIcon,
+  BottlePlusIcon,
+  BottleShakeIcon,
+  BottleSterilizerIcon,
+  BottleWarmerIcon,
+  BouncerSeatIcon,
+  BouncyCastleIcon,
+  BoutiqueIcon,
+  BowTieIcon,
   BowlingIcon,
+  BoxTagIcon,
+  BoxersIcon,
   BoxesIcon,
   BoxingIcon,
+  BraIcon,
+  BraceletIcon,
   BracesIcon,
   BracketsIcon,
+  BraidIcon,
   BrainIcon,
   BranchIcon,
   BreadIcon,
   BreadcrumbIcon,
   BreakpointIcon,
+  BreastMilkIcon,
+  BreastPumpIcon,
+  BreastfeedingIcon,
+  BreathingExerciseIcon,
   BrickWallIcon,
+  BrideIcon,
   BridgeIcon,
+  BriefsIcon,
   BringToFrontIcon,
   BroadcastIcon,
   BroccoliIcon,
   BroomIcon,
   BrowserCodeIcon,
   BrushIcon,
+  BrushCupIcon,
   BubbleChartIcon,
+  BubbleWandIcon,
+  BubbleWrapIcon,
   BucketIcon,
+  BucketHatIcon,
   BugIcon,
   BugPlayIcon,
+  BulkListingIcon,
+  BulkOrderIcon,
   BulldozerIcon,
+  BumpHeartIcon,
+  BumpPhotoIcon,
+  BumpProgressIcon,
+  BumpSelfieIcon,
   BurgerIcon,
   BusIcon,
   BusStopIcon,
+  BusinesswomanIcon,
   ButterflyIcon,
+  ButtonShirtIcon,
+  BuyAgainIcon,
+  BuyNowIcon,
+  BuyerProtectionIcon,
+  CabinetLockIcon,
   CableIcon,
   CableCarIcon,
   CactusIcon,
@@ -1580,31 +2908,71 @@ export {
   CameraIcon,
   CameraFlipIcon,
   CameraOffIcon,
+  CamisoleIcon,
   CamperVanIcon,
   CandleIcon,
   CandlestickIcon,
   CandyIcon,
+  CandyJarIcon,
   CaneIcon,
+  CapeIcon,
   CaptionsIcon,
   CarIcon,
   CarKeyIcon,
   CarSeatIcon,
   CarabinerIcon,
   CaravanIcon,
+  CardOnlineIcon,
+  CardiganIcon,
+  CareDoNotWashIcon,
+  CareDripDryIcon,
+  CareDryCleanIcon,
+  CareDryFlatIcon,
+  CareDryShadeIcon,
+  CareHandWashIcon,
+  CareIronHighIcon,
+  CareIronLowIcon,
+  CareLabelIcon,
+  CareLineDryIcon,
+  CareNoBleachIcon,
+  CareNoDryCleanIcon,
+  CareNoIronIcon,
+  CareNoTumbleDryIcon,
+  CareNonChlorineBleachIcon,
+  CareTumbleDryIcon,
+  CareTumbleDryLowIcon,
+  CareWashIcon,
+  CareWashColdIcon,
+  CareWashGentleIcon,
+  CareWashHotIcon,
+  CareWashWarmIcon,
+  CargoPantsIcon,
+  CargoShortsIcon,
   CarpenterSquareIcon,
   CarrotIcon,
   CartCheckIcon,
+  CartClockIcon,
+  CartFullIcon,
+  CartHeartIcon,
   CartMinusIcon,
   CartPlusIcon,
+  CartReturnIcon,
   CartXIcon,
+  CartonIcon,
   CaseUpperIcon,
+  CashDrawerIcon,
+  CashOnDeliveryIcon,
   CashRegisterIcon,
   CashStackIcon,
   CashbackIcon,
+  CashierIcon,
   CassetteIcon,
   CastIcon,
   CastleIcon,
   CatIcon,
+  CatEyeGlassesIcon,
+  CatalogIcon,
+  CategoriesIcon,
   CautionTapeIcon,
   CctvIcon,
   CeilingLightIcon,
@@ -1612,13 +2980,22 @@ export {
   CertificateIcon,
   ChairIcon,
   ChalkboardIcon,
+  ChangingMatIcon,
+  ChangingTableIcon,
+  CharmBraceletIcon,
   ChartColumnIcon,
   CheckIcon,
   CheckCheckIcon,
   CheckCircleIcon,
   CheckSquareIcon,
+  CheckoutIcon,
+  CheckoutPageIcon,
+  CheckupDateIcon,
+  CheckupReminderIcon,
   CheeseIcon,
   ChefHatIcon,
+  ChefJacketIcon,
+  CheongsamIcon,
   ChequeIcon,
   CherryIcon,
   CherryBlossomIcon,
@@ -1635,8 +3012,10 @@ export {
   ChevronsRightIcon,
   ChevronsUpIcon,
   ChevronsUpDownIcon,
+  ChildSafetyIcon,
   ChiliIcon,
   ChiselIcon,
+  ChocolateCravingIcon,
   CircleIcon,
   CircleArrowDownIcon,
   CircleArrowLeftIcon,
@@ -1651,10 +3030,13 @@ export {
   CirclePercentIcon,
   CircuitBoardIcon,
   CitrusIcon,
+  ClaimVoucherIcon,
   ClampIcon,
   ClapperboardIcon,
   ClarinetIcon,
   ClassroomIcon,
+  ClawMachineIcon,
+  ClayMaskIcon,
   ClefBassIcon,
   ClefTrebleIcon,
   ClipboardIcon,
@@ -1668,6 +3050,14 @@ export {
   ClockCheckIcon,
   ClockPauseIcon,
   ClockXIcon,
+  ClogIcon,
+  ClothesButtonIcon,
+  ClothesDonationIcon,
+  ClothesPegIcon,
+  ClothesRackIcon,
+  ClothesStainIcon,
+  ClothesSwapIcon,
+  ClotheslineIcon,
   CloudIcon,
   CloudAlertIcon,
   CloudCodeIcon,
@@ -1692,43 +3082,74 @@ export {
   CloudsIcon,
   CloverIcon,
   ClusterIcon,
+  ClutchIcon,
+  CoatIcon,
+  CoatRackIcon,
+  CocktailDressIcon,
   CodeIcon,
   CodeReviewIcon,
   CodeSearchIcon,
   CodeXmlIcon,
   CoffeeIcon,
   CoinIcon,
+  CoinPurseIcon,
   CoinsIcon,
   CoinsSwapIcon,
   ColorWheelIcon,
+  CombIcon,
   CombinationLockIcon,
   ComboChartIcon,
   CommandIcon,
+  CompareProductsIcon,
   CompassIcon,
+  ComplaintIcon,
   ComponentIcon,
+  CompressionSocksIcon,
   ConciergeBellIcon,
+  ConicalHatIcon,
   ContactIcon,
   ContactlessIcon,
   ContainerIcon,
+  ContractionTimerIcon,
   ContrastIcon,
   ControlTowerIcon,
+  ConvenienceStoreIcon,
   ConveyorBeltIcon,
   CookieIcon,
   CookingPotIcon,
   CopyIcon,
   CopyCheckIcon,
   CopyPlusIcon,
+  CordBloodBankIcon,
+  CordCutIcon,
   CornIcon,
   CornerDownLeftIcon,
   CornerDownRightIcon,
   CornerRadiusIcon,
   CornerUpLeftIcon,
   CornerUpRightIcon,
+  CosmeticBagIcon,
+  CosmeticsIcon,
+  CottonBudsIcon,
+  CottonPadsIcon,
   CoupleIcon,
+  CouponCutIcon,
+  CourierIcon,
+  CourierCallIcon,
+  CourierLocationIcon,
+  CourierMotorbikeIcon,
+  CourierRatingIcon,
+  CourierVanIcon,
+  CoverallsIcon,
+  CowboyBootIcon,
+  CowboyHatIcon,
   CpuIcon,
   CradleIcon,
   CraneIcon,
   CraneHookIcon,
+  CrateIcon,
+  CravingBubbleIcon,
+  CrawlingBabyIcon,
   CrayonIcon,
   CreditCardIcon,
   CreditCardCheckIcon,
@@ -1738,34 +3159,70 @@ export {
   CricketIcon,
   CroissantIcon,
   CropIcon,
+  CropTopIcon,
+  CrossBorderIcon,
   CrosshairIcon,
   CrowbarIcon,
   CrowdIcon,
   CrownIcon,
   CrutchIcon,
   CryptoTokenIcon,
+  CulottesIcon,
   CupcakeIcon,
   CurrencyIcon,
   CurtainsIcon,
+  CustomsFormIcon,
+  CycleTrackerIcon,
   CymbalIcon,
+  DadToBeIcon,
+  DailyCheckInIcon,
+  DailyRoutineIcon,
   DaisyIcon,
   DatabaseIcon,
   DatabaseLockIcon,
   DatabaseSearchIcon,
   DatabaseZapIcon,
+  DaycareIcon,
+  DealAlertIcon,
   DeleteIcon,
+  DeliScaleIcon,
+  DeliveredIcon,
+  DeliveryDelayedIcon,
+  DeliveryEtaIcon,
+  DeliveryFailedIcon,
+  DeliveryPhotoIcon,
+  DeliverySignatureIcon,
+  DenimJacketIcon,
+  DenimShortsIcon,
+  DeodorantIcon,
+  DepartmentStoreIcon,
   DependencyTreeIcon,
+  DepositBagIcon,
   DeskLampIcon,
+  DhaCapsuleIcon,
   DiamondIcon,
+  DiamondRingIcon,
   DiaperIcon,
   DiaperBagIcon,
+  DiaperCakeIcon,
+  DiaperChangeIcon,
+  DiaperDirtyIcon,
+  DiaperPackIcon,
+  DiaperPailIcon,
+  DiaperWetIcon,
   DiceIcon,
   DiffIcon,
   DiplomaIcon,
+  DirndlIcon,
   DiscIcon,
+  DiscountIcon,
   DishwasherIcon,
+  DisplayCaseIcon,
+  DisplayStandIcon,
+  DisputeIcon,
   DistributeHorizontalIcon,
   DistributeVerticalIcon,
+  DividedPlateIcon,
   DnaIcon,
   DoctorIcon,
   DogIcon,
@@ -1774,49 +3231,118 @@ export {
   DonutIcon,
   DonutChartIcon,
   DoorIcon,
+  DoorHangerIcon,
+  DoorJumperIcon,
   DoorbellIcon,
+  DoubleStrollerIcon,
   DownloadIcon,
+  DressIcon,
+  DressFormIcon,
+  DressHeartIcon,
   DresserIcon,
+  DressingTableIcon,
   DrillIcon,
+  DrinksFridgeIcon,
   DroneIcon,
   DropCapIcon,
+  DropEarringsIcon,
+  DropOffPointIcon,
   DropShadowIcon,
   DropletIcon,
   DropletsIcon,
+  DropshipIcon,
   DrumIcon,
   DrumstickIcon,
   DrumsticksIcon,
+  DueDateIcon,
+  DueDateCalculatorIcon,
   DumbbellIcon,
   DumpTruckIcon,
+  EInvoiceIcon,
   ELearningIcon,
   EReaderIcon,
+  EWalletIcon,
+  EarThermometerIcon,
   EarbudsIcon,
+  EarmuffsIcon,
+  EarnCoinsIcon,
   EaselIcon,
   EclipseIcon,
+  EcoBagIcon,
+  EcoClothingIcon,
+  EcoPackagingIcon,
   EditIcon,
+  EditListingIcon,
   EggIcon,
+  EggCellIcon,
+  EggFreezingIcon,
   EggFriedIcon,
+  EggSpermIcon,
   EjectIcon,
+  ElevatorIcon,
+  EmbroideryHoopIcon,
+  EmbryoIcon,
+  EmbryoTransferIcon,
+  EpiduralIcon,
   EqualizerIcon,
   EraserIcon,
+  EscalatorIcon,
+  EssentialOilIcon,
   EthernetPortIcon,
   EuroIcon,
   ExamIcon,
   ExcavatorIcon,
   ExchangeIcon,
+  ExchangeItemIcon,
+  ExpectantParkingIcon,
+  ExpiryDateIcon,
   ExternalLinkIcon,
   EyeIcon,
   EyeDropsIcon,
   EyeOffIcon,
+  EyebrowPencilIcon,
+  EyelashCurlerIcon,
+  EyelashesIcon,
+  EyelinerIcon,
+  EyeshadowPaletteIcon,
+  FabricRollIcon,
+  FabricSwatchIcon,
+  FaceCreamIcon,
   FaceMaskIcon,
+  FaceMistIcon,
+  FaceRollerIcon,
+  FaceWashIcon,
+  FacialIcon,
+  FalseLashesIcon,
   FamilyIcon,
   FanIcon,
+  FashionSketchIcon,
   FastForwardIcon,
   FaucetIcon,
   FeatherIcon,
+  FedoraIcon,
+  FeedingLogIcon,
+  FeedingTimeIcon,
+  FemaleHeartIcon,
+  FemaleSymbolIcon,
   FencingIcon,
   FerrisWheelIcon,
   FerryIcon,
+  FertileWindowIcon,
+  FertilityInjectionIcon,
+  FertilizationIcon,
+  FetalDopplerIcon,
+  FetalGrowthIcon,
+  FetalHeartbeatIcon,
+  FetalMeasurementIcon,
+  FetalMonitorIcon,
+  FetalWeightIcon,
+  FetusIcon,
+  FetusInWombIcon,
+  FetusTrimester1Icon,
+  FetusTrimester2Icon,
+  FetusTrimester3Icon,
+  FeverPatchIcon,
   FileIcon,
   FileArchiveIcon,
   FileAudioIcon,
@@ -1857,19 +3383,35 @@ export {
   FireplaceIcon,
   FirewallIcon,
   FirstAidKitIcon,
+  FirstBirthdayIcon,
+  FirstHaircutIcon,
+  FirstStepsIcon,
+  FirstToothIcon,
+  FirstWordIcon,
   FishIcon,
   FishingRodIcon,
+  FittingRoomIcon,
   FlagIcon,
   FlameIcon,
+  FlannelShirtIcon,
   FlashSaleIcon,
+  FlashSaleTimerIcon,
   FlashcardsIcon,
   FlaskIcon,
+  FlipFlopsIcon,
   FlipHorizontalIcon,
   FlipVerticalIcon,
   FloodIcon,
+  FlowHeavyIcon,
+  FlowLightIcon,
+  FlowMediumIcon,
   FlowerIcon,
+  FlowerCrownIcon,
+  FlowerShopIcon,
   FluteIcon,
   FocusIcon,
+  FolateGreensIcon,
+  FoldedClothesIcon,
   FolderIcon,
   FolderCheckIcon,
   FolderClockIcon,
@@ -1884,33 +3426,69 @@ export {
   FolderUpIcon,
   FolderXIcon,
   FoldersIcon,
+  FolicAcidIcon,
   FontSizeIcon,
   FontSizeDecreaseIcon,
   FontSizeIncreaseIcon,
+  FoodCartIcon,
+  FoodCravingIcon,
+  FootSoakIcon,
   FootballIcon,
+  FootballBootIcon,
   FootballHelmetIcon,
+  FootedSleeperIcon,
   FootprintsIcon,
+  ForYouIcon,
+  ForeheadThermometerIcon,
   ForkliftIcon,
+  FormulaScoopIcon,
   ForwardIcon,
+  FoundationIcon,
+  FragileIcon,
   FrameIcon,
+  FreeSampleIcon,
+  FreezerChestIcon,
   FrenchFriesIcon,
+  FrequentUrinationIcon,
+  FreshClothesIcon,
   FridgeIcon,
   FrownIcon,
+  FruitBowlIcon,
   FryingPanIcon,
   FuelIcon,
+  FulfillmentCenterIcon,
   FunctionSquareIcon,
   FunnelChartIcon,
+  GachaMachineIcon,
   GalleryIcon,
   GamepadIcon,
   GanttChartIcon,
   GarageIcon,
+  GarmentBagIcon,
+  GarmentSteamerIcon,
   GaugeIcon,
   GemIcon,
+  GenderEqualityIcon,
+  GenderRevealIcon,
+  GenderSymbolsIcon,
+  GeneticScreeningIcon,
   GeometryIcon,
   GhostIcon,
   GiftIcon,
+  GiftBagIcon,
+  GiftBowIcon,
   GiftCardIcon,
+  GiftHamperIcon,
+  GiftHeartIcon,
+  GiftOpenIcon,
+  GiftReceiptIcon,
+  GiftWithPurchaseIcon,
+  GiftWrapIcon,
+  GiftsIcon,
   GirderIcon,
+  GirlIcon,
+  GirlFigureIcon,
+  GirlPowerIcon,
   GitBranchIcon,
   GitBranchPlusIcon,
   GitCommitIcon,
@@ -1928,31 +3506,54 @@ export {
   GlobeIcon,
   GlobeLockIcon,
   GlobeStandIcon,
+  GlucoseTestIcon,
   GlueStickIcon,
   GoalIcon,
   GolfIcon,
   GongIcon,
   GradientIcon,
   GraduationCapIcon,
+  GraduationGownIcon,
+  GrandmotherIcon,
+  GrandmotherFaceIcon,
   GrapesIcon,
   GraphicsCardIcon,
   GrassIcon,
+  GreengrocerIcon,
   GridIcon,
+  GroceryBagIcon,
   GroupIcon,
+  GroupBuyIcon,
+  GrowingFamilyIcon,
+  GrowthChartIcon,
+  GuaranteeIcon,
   GuitarIcon,
   GuitarElectricIcon,
   GuitarPickIcon,
+  GynecologyIcon,
   HacksawIcon,
+  HairDryerIcon,
+  HairStraightenerIcon,
+  HairbrushIcon,
   HammerIcon,
   HandCoinsIcon,
+  HandCreamIcon,
+  HandFanIcon,
+  HandMirrorIcon,
   HandSanitizerIcon,
+  HandTagIcon,
   HandTruckIcon,
+  HandbagIcon,
   HandbellIcon,
   HandcuffsIcon,
   HandheldConsoleIcon,
   HandprintIcon,
   HandshakeIcon,
+  HangTagIcon,
   HangerIcon,
+  HangerClipsIcon,
+  HangerPlusIcon,
+  HangingScaleIcon,
   HardDriveIcon,
   HardHatIcon,
   HarmonicaIcon,
@@ -1964,73 +3565,123 @@ export {
   Heading2Icon,
   Heading3Icon,
   HeadphonesIcon,
+  HealthBookIcon,
   HealthInsuranceIcon,
+  HealthyPlateIcon,
   HearingIcon,
   HeartIcon,
   HeartCrackIcon,
+  HeartEarringsIcon,
   HeartMonitorIcon,
   HeartOffIcon,
   HeartPlusIcon,
   HeartPulseIcon,
+  HeartSunglassesIcon,
+  HeartbeatBearIcon,
+  HeartburnIcon,
   HeatWaveIcon,
   HeatmapIcon,
+  HeeledBootIcon,
+  HeightChartIcon,
   HelicopterIcon,
   HelpCircleIcon,
+  HelpfulReviewIcon,
+  HennaIcon,
   HexagonIcon,
   HighChairIcon,
+  HighHeelIcon,
+  HighTopIcon,
   HighlighterIcon,
+  HikingBootIcon,
   HistoryIcon,
+  HobbyHorseIcon,
   HockeyIcon,
   HomeIcon,
+  HomeBirthIcon,
   HomeHeartIcon,
   HomeWifiIcon,
   HoneycombIcon,
+  HoodieIcon,
+  HoopEarringsIcon,
+  HormoneIcon,
   HorseshoeIcon,
   HospitalIcon,
+  HospitalBagIcon,
   HospitalBedIcon,
+  HospitalRouteIcon,
   HotAirBalloonIcon,
+  HotDealIcon,
   HotDogIcon,
+  HotFlashIcon,
+  HotItemIcon,
+  HotWaterBottleIcon,
   HotelIcon,
   HourglassIcon,
   HouseFrameIcon,
   HouseLockIcon,
+  HumidifierIcon,
   HumidityIcon,
   HurricaneIcon,
   IceCreamIcon,
   IceSkateIcon,
   IciclesIcon,
+  IcsiIcon,
   IdBadgeIcon,
   IdCardIcon,
   ImageIcon,
   ImageOffIcon,
   ImagePlusIcon,
   ImagesIcon,
+  InTransitIcon,
   InboxIcon,
   IncognitoIcon,
   IndentIcon,
   InfinityIcon,
   InfoIcon,
+  InfoDeskIcon,
   InfoSquareIcon,
   InhalerIcon,
   InkwellIcon,
   InspectIcon,
+  InstallmentIcon,
+  InstantDeliveryIcon,
   InsuranceIcon,
+  InternationalShippingIcon,
+  InventoryIcon,
   InvestmentIcon,
   InvoiceIcon,
   IronIcon,
+  IronSupplementIcon,
+  IroningBoardIcon,
   IslandIcon,
   ItalicIcon,
+  ItsABoyIcon,
+  ItsAGirlIcon,
+  IudIcon,
   IvDripIcon,
+  IvfPetriIcon,
   JackInTheBoxIcon,
   JackhammerIcon,
+  JeansIcon,
   JellyfishIcon,
+  JerrycanIcon,
   JerseyIcon,
+  JewelryBoxIcon,
+  JewelryPouchIcon,
+  JoggersIcon,
+  JoggingStrollerIcon,
   JoystickIcon,
+  JuiceBoxIcon,
   JumpRopeIcon,
+  JumpsuitIcon,
+  KaftanIcon,
   KalimbaIcon,
   KanbanIcon,
   KaraokeIcon,
   KayakIcon,
+  KebayaIcon,
+  KeepDryIcon,
+  KeepsakeBoxIcon,
   KettleIcon,
   KettlebellIcon,
   KeyIcon,
@@ -2043,7 +3694,19 @@ export {
   KeyboardMusicIcon,
   KeychainIcon,
   KeyholeIcon,
+  KickCounterIcon,
+  KiltIcon,
+  KimonoIcon,
+  KioskIcon,
+  KiteIcon,
+  KneeSocksIcon,
+  KnittingIcon,
   KpiCardIcon,
+  KurtaIcon,
+  LabCoatIcon,
+  LabelPrinterIcon,
+  LaborIcon,
+  LaborHotlineIcon,
   LadderIcon,
   LambdaIcon,
   LampIcon,
@@ -2051,6 +3714,7 @@ export {
   LaptopIcon,
   LassoIcon,
   LaughIcon,
+  LaundryBagIcon,
   LaundryBasketIcon,
   LayerMaskIcon,
   LayersIcon,
@@ -2060,36 +3724,57 @@ export {
   LayoutRowsIcon,
   LeafIcon,
   LeafMapleIcon,
+  LeatherJacketIcon,
   LecternIcon,
+  LederhosenIcon,
+  LedgerIcon,
+  LegCrampIcon,
+  LeggingsIcon,
+  LemonWaterIcon,
   LetterCaseIcon,
   LetterSpacingIcon,
   LibraryIcon,
   LifebuoyIcon,
   LightSwitchIcon,
   LightbulbIcon,
+  LimitedTimeIcon,
   LineBreakIcon,
   LineChartIcon,
   LineHeightIcon,
+  LingerieSetIcon,
   LinkIcon,
+  LintRollerIcon,
+  LipBalmIcon,
+  LipGlossIcon,
+  LipLinerIcon,
+  LipsIcon,
+  LipstickIcon,
   ListIcon,
   ListChecksIcon,
   ListFilterIcon,
   ListNestedIcon,
   ListOrderedIcon,
+  ListingApprovedIcon,
   LiveIcon,
+  LiveShoppingIcon,
   LoaderIcon,
   LoaderDotsIcon,
   LoaderSpokesIcon,
+  LoaferIcon,
   LocateIcon,
   LockIcon,
   LockCheckIcon,
   LockKeyholeIcon,
   LockKeyholeOpenIcon,
+  LocketIcon,
   LocomotiveIcon,
   LogIcon,
   LogInIcon,
   LogOutIcon,
   LollipopIcon,
+  LongPantsIcon,
+  LongSkirtIcon,
+  LongSleeveTeeIcon,
   LotusIcon,
   LoyaltyCardIcon,
   LuggageIcon,
@@ -2108,22 +3793,49 @@ export {
   MailXIcon,
   MailboxIcon,
   MailsIcon,
+  MakeOfferIcon,
+  MakeupBrushIcon,
+  MakeupOrganizerIcon,
+  MallIcon,
+  MallBadgeIcon,
+  ManicureIcon,
   MapIcon,
   MapPinIcon,
   MaracasIcon,
+  MarketBasketIcon,
+  MarketStallIcon,
+  MarketplaceIcon,
+  MarkupIcon,
   MartialArtsIcon,
   MartiniIcon,
+  MascaraIcon,
+  MassageBedIcon,
+  MaternityBadgeIcon,
+  MaternityCardIcon,
+  MaternityDressIcon,
+  MaternityHospitalIcon,
+  MaternityLeaveIcon,
+  MaternityPantsIcon,
+  MaternityShirtIcon,
   MathIcon,
+  MaxiDressIcon,
   MaximizeIcon,
+  MeatThermometerIcon,
   MedalIcon,
   MedicalCrossIcon,
   MedicalRecordIcon,
+  MedicineDropperIcon,
+  MedicineTimeIcon,
   MeetingIcon,
   MegaphoneIcon,
   MehIcon,
+  MembersOnlyIcon,
   MemoryStickIcon,
+  MenopauseIcon,
+  MenstrualCupIcon,
   MentalHealthIcon,
   MenuIcon,
+  MermaidDressIcon,
   MessageAlertIcon,
   MessageCheckIcon,
   MessageCircleIcon,
@@ -2146,19 +3858,28 @@ export {
   MicVocalIcon,
   MicroscopeIcon,
   MicrowaveIcon,
+  MidnightSnackIcon,
   MilestoneIcon,
   MilkIcon,
+  MilkCoolerIcon,
+  MilkStorageBagIcon,
+  MiniSkirtIcon,
   MinimizeIcon,
   MinusIcon,
   MinusCircleIcon,
   MinusSquareIcon,
   MirrorIcon,
+  MittensIcon,
+  MobileShopIcon,
+  MocktailIcon,
   MoneyBagIcon,
+  MoneyCounterIcon,
   MonitorIcon,
   MonitorCodeIcon,
   MonitorOffIcon,
   MonitorPlayIcon,
   MonitorSmartphoneIcon,
+  MoodSwingsIcon,
   MoonIcon,
   MoonFullIcon,
   MoonHalfIcon,
@@ -2166,7 +3887,11 @@ export {
   MoonriseIcon,
   MoreHorizontalIcon,
   MoreVerticalIcon,
+  MorningSicknessIcon,
   MortarPestleIcon,
+  MosquitoNetIcon,
+  MotherChildIcon,
+  MotherStrollerIcon,
   MotionSensorIcon,
   MotorcycleIcon,
   MountainIcon,
@@ -2176,33 +3901,90 @@ export {
   MousePointerClickIcon,
   MoveHorizontalIcon,
   MoveVerticalIcon,
+  MultipackIcon,
   MushroomIcon,
   MusicIcon,
+  MusicBoxIcon,
   MusicNoteIcon,
   MusicNotePlusIcon,
   MusicOffIcon,
   MusicStandIcon,
+  MysteryBoxIcon,
   NailIcon,
+  NailClipperIcon,
+  NailFileIcon,
+  NailLampIcon,
+  NailPolishIcon,
+  NapTimeIcon,
   NavigationIcon,
+  NecklaceIcon,
+  NecktieIcon,
+  NeedleThreadIcon,
   NestIcon,
+  NestingCleaningIcon,
+  NestingDollIcon,
+  NewArrivalIcon,
+  NewStoreIcon,
+  NewbornIcon,
+  NewbornScreeningIcon,
   NewspaperIcon,
+  NextDayDeliveryIcon,
+  NightFeedIcon,
   NightLightIcon,
+  NightgownIcon,
+  NoAlcoholIcon,
+  NoCaffeineIcon,
+  NoEnergyDrinkIcon,
+  NoHeavyLiftingIcon,
+  NoHighHeelsIcon,
+  NoHighMercuryFishIcon,
+  NoHotTubIcon,
+  NoRawEggIcon,
+  NoRawMeatIcon,
+  NoSmokingIcon,
+  NoSoftCheeseIcon,
   NoodlesIcon,
+  NosebleedIcon,
   NotebookIcon,
   NotebookPenIcon,
   NotepadTextIcon,
   NurseIcon,
+  NurseryPaintIcon,
+  NurserySetupIcon,
   NutIcon,
+  ObstetricianIcon,
   OctagonIcon,
   OctagonPauseIcon,
   OctagonXIcon,
+  OffShoulderTopIcon,
+  OfficialStoreIcon,
   OnesieIcon,
+  OnlineStoreIcon,
+  OrderCancelledIcon,
+  OrderCompletedIcon,
+  OrderDetailsIcon,
+  OrderHistoryIcon,
+  OrderListIcon,
+  OrderNoteIcon,
+  OrderPackedIcon,
+  OrderPadIcon,
+  OrderPaidIcon,
+  OrderPendingIcon,
+  OrderTrackingIcon,
+  OrderUpdateIcon,
   OrgChartIcon,
   OtpIcon,
+  OutForDeliveryIcon,
+  OutOfStockIcon,
   OutboxIcon,
   OutdentIcon,
+  OutfitIcon,
   OvenIcon,
+  OverallsIcon,
+  OvulationCalendarIcon,
+  OvulationTestIcon,
   OwlIcon,
+  OxfordShoeIcon,
   PacifierIcon,
   PackageIcon,
   PackageCheckIcon,
@@ -2212,42 +3994,89 @@ export {
   PackageReturnIcon,
   PackageSearchIcon,
   PackageXIcon,
+  PackingIcon,
+  PackingStationIcon,
   PaintBucketIcon,
   PaintCanIcon,
   PaintRollerIcon,
   PaintbrushIcon,
+  PajamasIcon,
   PaletteIcon,
+  PalletIcon,
+  PalletJackIcon,
   PalmTreeIcon,
   PanelBottomIcon,
   PanelLeftCloseIcon,
   PanelLeftOpenIcon,
   PanelRightIcon,
   PanelTopIcon,
+  PantiesIcon,
+  PantsOnHangerIcon,
   PaperclipIcon,
+  ParasolIcon,
+  ParcelDamagedIcon,
+  ParcelLockerIcon,
+  ParcelMissingIcon,
+  ParcelReceivedIcon,
+  ParcelSentIcon,
+  ParcelSizeIcon,
+  ParcelWeightIcon,
   ParenthesesIcon,
+  ParkaIcon,
   ParkingIcon,
+  ParkingCartIcon,
+  ParkingTicketIcon,
+  PartnerEarBellyIcon,
+  PartyHatIcon,
   PartyPopperIcon,
   PasskeyIcon,
   PassportIcon,
   PasswordIcon,
+  PasteurizedMilkIcon,
   PauseIcon,
   PauseCircleIcon,
   PawPrintIcon,
+  PayAtStoreIcon,
+  PayCashIcon,
+  PayLaterIcon,
+  PaymentDueIcon,
+  PaymentFailedIcon,
+  PaymentLinkIcon,
+  PaymentMethodsIcon,
+  PaymentPendingIcon,
+  PaymentProofIcon,
+  PaymentReminderIcon,
+  PaymentSuccessIcon,
   PcCaseIcon,
   PearIcon,
+  PearlEarringsIcon,
+  PearlNecklaceIcon,
+  PeciIcon,
   PenNibIcon,
   PenToolIcon,
   PencilCaseIcon,
   PencilLineIcon,
   PencilOffIcon,
   PencilRulerIcon,
+  PencilSkirtIcon,
   PentagonIcon,
   PercentIcon,
+  PerfumeIcon,
+  PerfumeAtomizerIcon,
+  PerfumeHeartIcon,
+  PerfumeRoundIcon,
+  PeriodCalendarIcon,
+  PeriodCrampsIcon,
+  PeriodKitIcon,
+  PeriodLateIcon,
+  PeriodReminderIcon,
+  PeriodTrackerIcon,
   PersonCaneIcon,
   PersonCheeringIcon,
   PersonRunningIcon,
   PersonStandingIcon,
   PersonWalkingIcon,
+  PetShopIcon,
   PetriDishIcon,
   PharmacyIcon,
   PhoneIcon,
@@ -2257,9 +4086,13 @@ export {
   PhoneMissedIcon,
   PhoneOffIcon,
   PhoneOutgoingIcon,
+  PhotoReviewIcon,
+  PhototherapyIcon,
   PiIcon,
   PianoIcon,
   PickaxeIcon,
+  PickupInStoreIcon,
+  PickupPointIcon,
   PictureInPictureIcon,
   PieChartIcon,
   PiggyBankIcon,
@@ -2271,17 +4104,23 @@ export {
   PinIcon,
   PinOffIcon,
   PineconeIcon,
+  PinnedProductIcon,
   PinwheelIcon,
   PipeIcon,
   PipetteIcon,
   PizzaIcon,
+  PlacentaIcon,
   PlaneIcon,
   PlaneLandingIcon,
   PlaneTakeoffIcon,
+  PlatformTrolleyIcon,
   PlayIcon,
   PlayCircleIcon,
   PlayMatIcon,
+  PlayTentIcon,
   PlaylistIcon,
+  PlaypenIcon,
+  PleatedSkirtIcon,
   PliersIcon,
   PlugIcon,
   PlugZapIcon,
@@ -2290,31 +4129,113 @@ export {
   PlusCircleIcon,
   PlusSquareIcon,
   PlushBunnyIcon,
+  PlushElephantIcon,
+  PlushLambIcon,
+  PlushPuppyIcon,
+  PmsIcon,
   PodiumIcon,
   PolaroidIcon,
   PoliceBadgeIcon,
+  PoloShirtIcon,
+  PonchoIcon,
   PopcornIcon,
   PopsicleIcon,
+  PopupTentIcon,
   PortfolioIcon,
   PosTerminalIcon,
+  PostpartumRecoveryIcon,
   PottedPlantIcon,
   PottyIcon,
+  PottyTimeIcon,
   PoundIcon,
+  PoundAPegIcon,
+  PowderCompactIcon,
   PowerIcon,
   PowerSocketIcon,
+  PreOrderIcon,
+  PregnancyAnnouncementIcon,
+  PregnancyAnxietyIcon,
+  PregnancyAppIcon,
+  PregnancyBrainIcon,
+  PregnancyDentalIcon,
+  PregnancyDizzinessIcon,
+  PregnancyEmotionalIcon,
+  PregnancyFatigueIcon,
+  PregnancyGlowIcon,
+  PregnancyInsomniaIcon,
+  PregnancyJournalIcon,
+  PregnancyLossIcon,
+  PregnancyPillowIcon,
+  PregnancySafeIcon,
+  PregnancySleepIcon,
   PregnancyTestIcon,
+  PregnancyWarningIcon,
+  PregnancyWeekIcon,
   PregnantIcon,
+  PregnantAddIcon,
+  PregnantAvatarIcon,
+  PregnantCoupleIcon,
+  PregnantHighRiskIcon,
+  PregnantHijabIcon,
+  PregnantHoldingBellyIcon,
+  PregnantPriorityIcon,
+  PregnantSittingIcon,
+  PregnantWalkingIcon,
+  PregnantWomanIcon,
+  PrelovedIcon,
+  PremiumStoreIcon,
+  PrenatalBpIcon,
+  PrenatalCareIcon,
+  PrenatalCheckupIcon,
+  PrenatalClassIcon,
+  PrenatalStretchIcon,
+  PrenatalTelehealthIcon,
+  PrenatalVaccineIcon,
+  PrenatalVitaminIcon,
+  PrenatalYogaIcon,
   PrescriptionIcon,
   PresentationIcon,
+  PriceCheckerIcon,
+  PriceCompareIcon,
+  PriceDropAlertIcon,
+  PriceListIcon,
+  PriceLockIcon,
+  PriceMatchIcon,
+  PriceRangeIcon,
   PrinterIcon,
+  ProduceCrateIcon,
+  ProductBarcodeIcon,
+  ProductCardIcon,
+  ProductChatIcon,
+  ProductCollectionIcon,
+  ProductGridIcon,
+  ProductQnaIcon,
+  ProductRankingIcon,
+  ProductSearchIcon,
+  ProductShelfIcon,
+  ProductStackIcon,
+  ProductVideoIcon,
   ProgressBarIcon,
   ProgressHalfIcon,
   ProgressQuarterIcon,
   ProgressThreeQuartersIcon,
+  PromoCampaignIcon,
+  PromoCodeIcon,
+  PromoFlagIcon,
+  PromoFlyerIcon,
   ProtractorIcon,
+  PufferJacketIcon,
+  PufferVestIcon,
+  PullAlongDuckIcon,
   PunchingBagIcon,
   PuzzleIcon,
   QrCodeIcon,
+  QrPaymentIcon,
+  QrStandIcon,
+  QueueIcon,
+  QueueBarrierIcon,
+  QueueTicketIcon,
+  QuickViewIcon,
   QuizIcon,
   QuoteIcon,
   RabbitIcon,
@@ -2325,14 +4246,33 @@ export {
   RadiatorIcon,
   RadioIcon,
   RadioTowerIcon,
+  RaffleBoxIcon,
+  RainBootIcon,
   RainbowIcon,
+  RainbowBabyIcon,
+  RaincoatIcon,
+  RaisedFistIcon,
+  RateOrderIcon,
+  RatingBreakdownIcon,
   RattleIcon,
+  RazorIcon,
+  ReadToBumpIcon,
+  ReadyToShipIcon,
   ReceiptIcon,
+  ReceiptCheckIcon,
+  ReceiptDollarIcon,
   ReceiptPercentIcon,
+  ReceiptPrinterIcon,
   ReceiptRefundIcon,
+  ReceiptRollIcon,
+  ReceiptXIcon,
+  RecentlyViewedIcon,
   RecordIcon,
+  RedEnvelopeIcon,
   RedoIcon,
+  ReferFriendIcon,
   RefreshIcon,
+  RefundIcon,
   RegexIcon,
   RemoteControlIcon,
   RemoveFormattingIcon,
@@ -2343,17 +4283,37 @@ export {
   ReplyAllIcon,
   RepoIcon,
   ReportCardIcon,
+  ReportProductIcon,
+  RequestPickupIcon,
+  ResellerIcon,
+  ResponseTimeIcon,
+  RestockIcon,
+  RestroomWomenIcon,
+  ReturnPeriodIcon,
+  ReturnRequestIcon,
   ReviewIcon,
+  ReviewReplyIcon,
+  RewardChartIcon,
+  RewardChestIcon,
+  RewardCoinIcon,
   RewindIcon,
+  RhFactorIcon,
   RibbonIcon,
+  RibbonCuttingIcon,
+  RingBoxIcon,
+  RingHeartIcon,
   RingStackerIcon,
   RoadIcon,
   RoadBarrierIcon,
   RockIcon,
   RocketIcon,
+  RockingChairIcon,
   RockingHorseIcon,
+  RomperIcon,
+  RoomTemperatureIcon,
   RoseIcon,
   RotateSquareIcon,
+  RoundBrushIcon,
   RouteIcon,
   RouterIcon,
   RssIcon,
@@ -2362,36 +4322,61 @@ export {
   RugIcon,
   RugbyIcon,
   RulerIcon,
+  RunningShoeIcon,
   RupeeIcon,
   RupiahIcon,
+  SackIcon,
+  SafeFishIcon,
+  SafeSpaceIcon,
   SafetyGogglesIcon,
   SafetyPinIcon,
   SafetyVestIcon,
   SailboatIcon,
+  SailorTopIcon,
   SaladIcon,
   SalaryIcon,
+  SaleDayIcon,
+  SaleSignIcon,
+  SalesGrowthIcon,
+  SalonChairIcon,
+  SaltineCrackerIcon,
+  SameDayDeliveryIcon,
+  SandBucketIcon,
+  SandalIcon,
   SandwichIcon,
+  SanitaryPadIcon,
+  SariIcon,
+  SarungIcon,
   SatelliteDishIcon,
   SaveIcon,
+  SaveForLaterIcon,
+  SavedItemsIcon,
   SawIcon,
   SawBladeIcon,
   SaxophoneIcon,
   ScaffoldingIcon,
   ScaleIcon,
+  ScaleWeightsIcon,
   ScalingIcon,
   ScalpelIcon,
   ScanIcon,
+  ScanAppointmentIcon,
   ScanBarcodeIcon,
   ScanCodeIcon,
   ScanEyeIcon,
   ScanFaceIcon,
   ScanFingerprintIcon,
+  ScanProductIcon,
+  ScanTagIcon,
   ScannerIcon,
+  ScarfIcon,
   ScatterChartIcon,
+  ScheduledDeliveryIcon,
   SchoolIcon,
   SchoolBellIcon,
   SchoolBusIcon,
   SchoolDeskIcon,
+  SchoolUniformIcon,
   ScissorsIcon,
   ScooterIcon,
   ScoreboardIcon,
@@ -2402,23 +4387,46 @@ export {
   ScrollIcon,
   ScrollTextIcon,
   SdCardIcon,
+  SeaFreightIcon,
   SearchIcon,
   SearchCheckIcon,
+  SearchHistoryIcon,
+  SearchImageIcon,
   SearchXIcon,
   SeatIcon,
+  SecondhandTagIcon,
+  SecurePaymentIcon,
+  SecurityGateIcon,
   SecurityGuardIcon,
   SecurityKeyIcon,
   SeedIcon,
+  SeesawIcon,
   SelectionIcon,
+  SelfCareIcon,
+  SelfServiceKioskIcon,
+  SellerCenterIcon,
+  SellerLevelIcon,
+  SellerProfileIcon,
+  SellerScoreIcon,
+  SellerVerificationIcon,
   SendIcon,
+  SendGiftIcon,
   SendToBackIcon,
+  SensitiveSmellIcon,
+  SerumDropperIcon,
   ServerIcon,
   ServerCogIcon,
   SettingsIcon,
   SettingsCodeIcon,
+  SewingMachineIcon,
+  ShampooIcon,
+  ShapeSorterIcon,
   ShapesIcon,
   ShareIcon,
+  ShareProductIcon,
   ShareUpIcon,
+  SheetMaskIcon,
+  ShelfLabelIcon,
   ShellIcon,
   ShieldIcon,
   ShieldAlertIcon,
@@ -2432,15 +4440,48 @@ export {
   ShieldUserIcon,
   ShieldXIcon,
   ShipIcon,
+  ShippingAddressIcon,
+  ShippingFeeIcon,
+  ShippingInsuranceIcon,
+  ShippingLabelIcon,
+  ShirtCollarIcon,
+  ShirtDressIcon,
+  ShirtOnHangerIcon,
+  ShoeBoxIcon,
+  ShoeRackIcon,
+  ShoeRepairIcon,
+  ShoeShineIcon,
+  ShoeSizeIcon,
+  ShoelaceIcon,
+  ShopAssistantIcon,
+  ShopDoorIcon,
+  ShopDoorBellIcon,
+  ShopNowIcon,
+  ShopWindowIcon,
+  ShoppablePostIcon,
+  ShopperIcon,
+  ShopperCartIcon,
+  ShoppingAppIcon,
+  ShoppingAssistantIcon,
   ShoppingBagIcon,
+  ShoppingBagsIcon,
   ShoppingBasketIcon,
   ShoppingCartIcon,
+  ShoppingDayIcon,
+  ShoppingListIcon,
+  ShortsIcon,
+  ShoulderBagIcon,
   ShovelIcon,
   ShowerIcon,
+  ShowerInviteIcon,
   ShrubIcon,
   ShuffleIcon,
   SidebarIcon,
+  SidewalkSignIcon,
   SigmaIcon,
+  SignClosedIcon,
+  SignHoursIcon,
+  SignOpenIcon,
   SignalIcon,
   SignalLowIcon,
   SignalMediumIcon,
@@ -2450,16 +4491,47 @@ export {
   SinkIcon,
   SippyCupIcon,
   SirenIcon,
+  SisterhoodIcon,
   SitemapIcon,
+  SizeAvocadoIcon,
+  SizeBananaIcon,
+  SizeBlueberryIcon,
+  SizeCoconutIcon,
+  SizeEggplantIcon,
+  SizeGuideIcon,
+  SizeLIcon,
+  SizeLemonIcon,
+  SizeLimeIcon,
+  SizeMIcon,
+  SizeMangoIcon,
+  SizeMelonIcon,
+  SizePineappleIcon,
+  SizePoppySeedIcon,
+  SizeRaspberryIcon,
+  SizeSIcon,
+  SizeWatermelonIcon,
+  SizeXlIcon,
+  SizeXsIcon,
   SkateboardIcon,
   SkiIcon,
+  SkinToSkinIcon,
+  SkincareSetIcon,
   SkipBackIcon,
   SkipForwardIcon,
+  SkirtIcon,
   SkullIcon,
   SledIcon,
   SledgehammerIcon,
+  SleepGoalIcon,
+  SleepLogIcon,
+  SleepMaskIcon,
+  SleepMonitorIcon,
+  SleepSackIcon,
+  SleepingSignIcon,
   SliceIcon,
+  SlideSandalIcon,
   SlidersIcon,
+  SlippersIcon,
   SmartLockIcon,
   SmartSpeakerIcon,
   SmartphoneIcon,
@@ -2469,27 +4541,39 @@ export {
   SmileIcon,
   SmilePlusIcon,
   SmokeDetectorIcon,
+  SnackCupIcon,
   SnailIcon,
   SneakerIcon,
   SnowboardIcon,
   SnowflakeIcon,
   SnowmanIcon,
   SocketWrenchIcon,
+  SocksIcon,
   SodaIcon,
   SofaIcon,
+  SoftBookIcon,
   SortAscIcon,
   SortDescIcon,
+  SortPriceIcon,
   SoupIcon,
+  SpaStonesIcon,
+  SpaTowelsIcon,
   SpaceIcon,
   SparkleIcon,
   SparklesIcon,
   SpeakerIcon,
   SpellCheckIcon,
+  SpermAnalysisIcon,
+  SpermCellIcon,
   SpiderIcon,
+  SpinWheelIcon,
   SpinningTopIcon,
   SpiritLevelIcon,
   SplineIcon,
   SplineChartIcon,
+  SplitShipmentIcon,
+  SponsoredAdIcon,
+  SpoonFeedingIcon,
   SprayBottleIcon,
   SprayCanIcon,
   SproutIcon,
@@ -2501,41 +4585,83 @@ export {
   SquarePlayIcon,
   SquareRootIcon,
   SquareTerminalIcon,
+  StackingCupsIcon,
   StadiumIcon,
   StairsIcon,
   StampIcon,
+  StampCardIcon,
   StarIcon,
   StarHalfIcon,
+  StarProjectorIcon,
+  StarRatingIcon,
+  StarSellerIcon,
   StethoscopeIcon,
   StickerIcon,
   StickyNoteIcon,
+  StockAlertIcon,
+  StockClerkIcon,
+  StockFullIcon,
+  StockInIcon,
+  StockLowIcon,
+  StockOutIcon,
+  StockTransferIcon,
   StopIcon,
   StopCircleIcon,
+  StorageRackIcon,
   StoreIcon,
+  StoreChatIcon,
+  StoreDirectoryIcon,
+  StoreFavoriteIcon,
+  StoreFollowersIcon,
+  StoreHoursIcon,
+  StoreRatingIcon,
+  StoreSaleIcon,
+  StoreSearchIcon,
+  StoreShutterIcon,
+  StoreVacationIcon,
+  StoreWifiIcon,
+  StorefrontIcon,
+  StrappyHeelIcon,
+  StrawCupIcon,
   StrawberryIcon,
+  StretchMarksIcon,
   StrikethroughIcon,
+  StripedTeeIcon,
   StrokeWidthIcon,
   StrollerIcon,
   StudentIcon,
   StudentCardIcon,
   SubscriptIcon,
   SubtitlesIcon,
+  SuitIcon,
   SuitcaseRollingIcon,
   SunIcon,
   SunDimIcon,
+  SunHatIcon,
   SunMoonIcon,
+  SundressIcon,
   SunflowerIcon,
   SunglassesIcon,
   SunriseIcon,
+  SunscreenIcon,
   SunsetIcon,
+  SupermarketIcon,
   SuperscriptIcon,
   SupportAgentIcon,
   SurfboardIcon,
   SushiIcon,
+  SuspendersIcon,
   SwaddleIcon,
   SwatchBookIcon,
+  SweaterIcon,
+  SweaterVestIcon,
+  SweatshirtIcon,
+  SwimTrunksIcon,
   SwimmingIcon,
+  SwimsuitIcon,
+  SwollenFeetIcon,
   SyringeIcon,
+  TShirtIcon,
   TableIcon,
   TableOfContentsIcon,
   TableTennisIcon,
@@ -2544,9 +4670,20 @@ export {
   TabletsIcon,
   TacoIcon,
   TagIcon,
+  TagArrowDownIcon,
+  TagArrowUpIcon,
+  TagCheckIcon,
+  TagDollarIcon,
+  TagHeartIcon,
   TagPercentIcon,
+  TagPlusIcon,
+  TagStarIcon,
   TagsIcon,
+  TailorTapeIcon,
   TambourineIcon,
+  TamponIcon,
+  TankTopIcon,
+  TapToPayIcon,
   TapeMeasureIcon,
   TargetIcon,
   TaxiIcon,
@@ -2559,6 +4696,10 @@ export {
   TennisRacketIcon,
   TentIcon,
   TerminalIcon,
+  TestDigitalIcon,
+  TestNegativeIcon,
+  TestPositiveIcon,
+  TestResultsIcon,
   TestTubeIcon,
   TextBoxIcon,
   TextColorIcon,
@@ -2576,25 +4717,51 @@ export {
   ThermometerSnowflakeIcon,
   ThermometerSunIcon,
   ThermostatIcon,
+  ThimbleIcon,
+  ThisSideUpIcon,
+  ThobeIcon,
+  ThreadSpoolIcon,
   ThumbsDownIcon,
   ThumbsUpIcon,
+  TiaraIcon,
   TicketIcon,
   TicketMusicIcon,
   TicketPercentIcon,
+  TightsIcon,
   TimerIcon,
   TimerOffIcon,
   TimetableIcon,
+  TipJarIcon,
   ToasterIcon,
+  ToddlerIcon,
+  ToddlerBedIcon,
   ToggleLeftIcon,
   ToggleRightIcon,
   ToiletIcon,
+  TonerIcon,
   ToolboxIcon,
   ToothIcon,
+  TopHatIcon,
+  TopUpIcon,
   TornadoIcon,
   TouchpadIcon,
   TowelRackIcon,
   ToyBallIcon,
   ToyBlocksIcon,
+  ToyBrickIcon,
+  ToyCarIcon,
+  ToyChestIcon,
+  ToyDinoIcon,
+  ToyGiraffeIcon,
+  ToyPhoneIcon,
+  ToyRobotIcon,
+  ToySlideIcon,
+  ToyTrainIcon,
+  ToyWagonIcon,
+  TrackPantsIcon,
+  TrackingMapIcon,
+  TrackingNumberIcon,
+  TrackingTimelineIcon,
   TrafficConeIcon,
   TrafficLightIcon,
   TrainIcon,
@@ -2606,32 +4773,67 @@ export {
   TreePineIcon,
   TreemapIcon,
   TreesIcon,
+  TrenchCoatIcon,
+  TrendingIcon,
   TrendingDownIcon,
+  TrendingSearchIcon,
   TrendingUpIcon,
   TriangleIcon,
+  TricycleIcon,
+  TrifoldMirrorIcon,
+  TripletsWombIcon,
+  TrolleyBayIcon,
   TrophyIcon,
+  TrousersIcon,
   TrowelIcon,
   TruckIcon,
   TruckCheckIcon,
   TruckFastIcon,
+  TruckReturnIcon,
   TrumpetIcon,
+  TshirtCheckIcon,
+  TshirtHeartIcon,
+  TshirtPlusIcon,
+  TshirtSparkleIcon,
+  TshirtXIcon,
   TsunamiIcon,
   TulipIcon,
+  TummyTimeIcon,
   TuningForkIcon,
   TurntableIcon,
   TurtleIcon,
+  TurtleneckIcon,
+  TutuIcon,
+  TuxedoIcon,
   TvIcon,
+  TweezersIcon,
+  TwinsIcon,
+  TwinsWombIcon,
   TwoFactorIcon,
+  TwoWomenIcon,
   TypeIcon,
   UltrasoundIcon,
+  UltrasoundFrameIcon,
+  UltrasoundGelIcon,
+  UltrasoundHeartIcon,
+  UltrasoundPrintoutIcon,
+  UltrasoundScreenIcon,
+  UltrasoundVideoIcon,
+  UmbilicalCordIcon,
   UmbrellaIcon,
   UmbrellaRainIcon,
+  UmbrellaStallIcon,
+  UmbrellaStrollerIcon,
+  UnboxingIcon,
   UnderlineIcon,
   UndoIcon,
   UngroupIcon,
+  UniformShirtIcon,
   UnlinkIcon,
   UnlockIcon,
   UploadIcon,
+  UrineDipstickIcon,
+  UrineSampleIcon,
   UsbIcon,
   UsbDriveIcon,
   UserIcon,
@@ -2667,20 +4869,32 @@ export {
   UserXIcon,
   UsersIcon,
   UtensilsIcon,
+  UterusIcon,
   UtilityKnifeIcon,
+  VNeckTeeIcon,
+  VaccineScheduleIcon,
   VacuumIcon,
+  VanityMirrorIcon,
   VariableIcon,
+  VarsityJacketIcon,
   VaultIcon,
   VectorSquareIcon,
+  VendingMachineIcon,
   VenetianMaskIcon,
   VersionsIcon,
   VialIcon,
   VideoIcon,
   VideoOffIcon,
   VideoPlusIcon,
+  VideoReviewIcon,
+  View360Icon,
   VinylIcon,
   ViolinIcon,
+  VipMemberIcon,
+  VirtualAccountIcon,
+  VirtualTryOnIcon,
   VirusIcon,
+  VoiceSearchIcon,
   VoicemailIcon,
   VolcanoIcon,
   VolleyballIcon,
@@ -2691,22 +4905,38 @@ export {
   VolumeOffIcon,
   VolumePlusIcon,
   VolumeXIcon,
+  VoucherIcon,
+  VoucherExpiringIcon,
+  VouchersIcon,
   VrHeadsetIcon,
+  WaistSizeIcon,
+  WaistcoatIcon,
   WalkieTalkieIcon,
   WalletIcon,
   WalletCardsIcon,
   WandIcon,
   WardrobeIcon,
   WarehouseIcon,
+  WarrantyIcon,
+  WashBabyClothesIcon,
+  WashProduceIcon,
   WashingMachineIcon,
   WatchIcon,
+  WaterBirthIcon,
+  WaterBreakingIcon,
+  WaterIntakeIcon,
   WaterfallChartIcon,
   WatermelonIcon,
   WavesIcon,
   WavingHandIcon,
+  WaybillIcon,
   WeatherVaneIcon,
+  WebShopIcon,
   WebcamIcon,
   WebhookIcon,
+  WeddingRingsIcon,
+  WedgeHeelIcon,
+  WeightGainIcon,
   WeightPlateIcon,
   WeightScaleIcon,
   WhaleIcon,
@@ -2714,31 +4944,105 @@ export {
   WheelbarrowIcon,
   WheelchairIcon,
   WhistleIcon,
+  WhiteNoiseIcon,
+  WideLegPantsIcon,
   WidgetIcon,
   WifiIcon,
   WifiLockIcon,
   WifiOffIcon,
   WindIcon,
+  WindbreakerIcon,
   WindowIcon,
   WindsockIcon,
   WineIcon,
+  WinterBootIcon,
   WireframeIcon,
+  WishlistIcon,
+  WomanIcon,
+  WomanArtistIcon,
+  WomanCelebratingIcon,
+  WomanChampionIcon,
+  WomanChatIcon,
+  WomanCheckIcon,
+  WomanChefIcon,
+  WomanCircleIcon,
+  WomanCoderIcon,
+  WomanCogIcon,
+  WomanCurlyHairIcon,
+  WomanCyclingIcon,
+  WomanDancingIcon,
+  WomanDoctorIcon,
+  WomanDriverIcon,
+  WomanEngineerIcon,
+  WomanFaceIcon,
+  WomanFarmerIcon,
+  WomanFigureIcon,
+  WomanGardenerIcon,
+  WomanGlassesIcon,
+  WomanGraduateIcon,
+  WomanHeadacheIcon,
+  WomanHeartIcon,
+  WomanHijabIcon,
+  WomanHikingIcon,
+  WomanIdeaIcon,
+  WomanLaptopIcon,
+  WomanLeaderIcon,
+  WomanLongHairIcon,
+  WomanMechanicIcon,
+  WomanMeditatingIcon,
+  WomanMinusIcon,
+  WomanMusicianIcon,
+  WomanPhoneIcon,
+  WomanPhotographerIcon,
+  WomanPlusIcon,
+  WomanPoliceIcon,
+  WomanPonytailIcon,
+  WomanProfileIcon,
+  WomanReadingIcon,
+  WomanRunningIcon,
+  WomanScientistIcon,
+  WomanSearchIcon,
+  WomanShoppingIcon,
+  WomanSpeakerIcon,
+  WomanStarIcon,
+  WomanTeacherIcon,
+  WomanTennisIcon,
+  WomanThinkingIcon,
+  WomanTravelerIcon,
+  WomanVoteIcon,
+  WomanWalkingIcon,
+  WomanWeightliftingIcon,
+  WomanWheelchairIcon,
+  WomanWritingIcon,
+  WomanXIcon,
+  WomanYogaIcon,
+  WomenGroupIcon,
+  WomenSafetyIcon,
+  WomenWellnessIcon,
+  WomensClinicIcon,
+  WomensDayIcon,
   WonIcon,
   WorkGlovesIcon,
   WorkflowIcon,
+  WrapDressIcon,
   WrapTextIcon,
   WrenchIcon,
+  WriteReviewIcon,
   XIcon,
   XCircleIcon,
   XRayIcon,
   XSquareIcon,
   XylophoneIcon,
+  YarnBallIcon,
   YenIcon,
   YogaMatIcon,
+  YogurtCupIcon,
   ZapIcon,
   ZapOffIcon,
+  ZipHoodieIcon,
   ZoomInIcon,
   ZoomOutIcon,
+  ZygoteIcon,
 };
 
 /** Every built-in icon by name. Importing this pulls in the whole set. */
@@ -2748,7 +5052,13 @@ export const icons = {
   "accordion": AccordionIcon,
   "acorn": AcornIcon,
   "activity": ActivityIcon,
+  "activity-cube": ActivityCubeIcon,
+  "add-listing": AddListingIcon,
   "address-book": AddressBookIcon,
+  "address-edit": AddressEditIcon,
+  "address-list": AddressListIcon,
+  "affiliate-link": AffiliateLinkIcon,
+  "air-cargo": AirCargoIcon,
   "air-conditioner": AirConditionerIcon,
   "airplay": AirplayIcon,
   "alarm-clock": AlarmClockIcon,
@@ -2766,18 +5076,24 @@ export const icons = {
   "align-left": AlignLeftIcon,
   "align-right": AlignRightIcon,
   "align-vertical-bottom": AlignVerticalBottomIcon,
+  "aloha-shirt": AlohaShirtIcon,
   "ambulance": AmbulanceIcon,
   "american-football": AmericanFootballIcon,
+  "amniocentesis": AmniocentesisIcon,
+  "amniotic-sac": AmnioticSacIcon,
   "ampersand": AmpersandIcon,
   "amplifier": AmplifierIcon,
   "anchor": AnchorIcon,
   "anemometer": AnemometerIcon,
   "angry": AngryIcon,
+  "ankle-boot": AnkleBootIcon,
   "ant": AntIcon,
   "anvil": AnvilIcon,
   "aperture": ApertureIcon,
   "apple": AppleIcon,
   "apps": AppsIcon,
+  "apron": ApronIcon,
+  "ar-view": ArViewIcon,
   "archery": ArcheryIcon,
   "archive": ArchiveIcon,
   "area-chart": AreaChartIcon,
@@ -2801,33 +5117,88 @@ export const icons = {
   "arrow-up-right": ArrowUpRightIcon,
   "arrow-up-to-line": ArrowUpToLineIcon,
   "artboard": ArtboardIcon,
+  "ask-midwife": AskMidwifeIcon,
   "aspect-ratio": AspectRatioIcon,
   "asterisk": AsteriskIcon,
   "at-sign": AtSignIcon,
   "atm": AtmIcon,
   "atom": AtomIcon,
+  "auction-bid": AuctionBidIcon,
   "audio-jack": AudioJackIcon,
   "audio-mixer": AudioMixerIcon,
   "audio-waveform": AudioWaveformIcon,
+  "auto-delivery": AutoDeliveryIcon,
+  "auto-reply": AutoReplyIcon,
   "avocado": AvocadoIcon,
   "award": AwardIcon,
   "axe": AxeIcon,
   "baby": BabyIcon,
   "baby-bath": BabyBathIcon,
   "baby-blanket": BabyBlanketIcon,
+  "baby-blues": BabyBluesIcon,
+  "baby-bonnet": BabyBonnetIcon,
   "baby-bottle": BabyBottleIcon,
+  "baby-bowl": BabyBowlIcon,
+  "baby-boy": BabyBoyIcon,
+  "baby-camera": BabyCameraIcon,
   "baby-carrier": BabyCarrierIcon,
+  "baby-cereal": BabyCerealIcon,
+  "baby-check": BabyCheckIcon,
+  "baby-checkup": BabyCheckupIcon,
+  "baby-cog": BabyCogIcon,
+  "baby-crying": BabyCryingIcon,
+  "baby-cutlery": BabyCutleryIcon,
+  "baby-doll": BabyDollIcon,
+  "baby-dress": BabyDressIcon,
+  "baby-fever": BabyFeverIcon,
   "baby-food": BabyFoodIcon,
   "baby-formula": BabyFormulaIcon,
   "baby-gate": BabyGateIcon,
+  "baby-girl": BabyGirlIcon,
   "baby-hat": BabyHatIcon,
+  "baby-head-down": BabyHeadDownIcon,
+  "baby-heart": BabyHeartIcon,
+  "baby-kick": BabyKickIcon,
+  "baby-laughing": BabyLaughingIcon,
+  "baby-lotion": BabyLotionIcon,
+  "baby-milestone": BabyMilestoneIcon,
+  "baby-minus": BabyMinusIcon,
   "baby-mobile": BabyMobileIcon,
   "baby-monitor": BabyMonitorIcon,
+  "baby-monitor-app": BabyMonitorAppIcon,
+  "baby-names": BabyNamesIcon,
+  "baby-oil": BabyOilIcon,
+  "baby-on-board": BabyOnBoardIcon,
+  "baby-photo": BabyPhotoIcon,
+  "baby-pin": BabyPinIcon,
+  "baby-plus": BabyPlusIcon,
+  "baby-powder": BabyPowderIcon,
+  "baby-registry": BabyRegistryIcon,
+  "baby-romper": BabyRomperIcon,
+  "baby-savings": BabySavingsIcon,
   "baby-scale": BabyScaleIcon,
+  "baby-shampoo": BabyShampooIcon,
+  "baby-shoe": BabyShoeIcon,
+  "baby-shopping": BabyShoppingIcon,
+  "baby-shower": BabyShowerIcon,
+  "baby-sitting": BabySittingIcon,
+  "baby-sleeping": BabySleepingIcon,
+  "baby-soap": BabySoapIcon,
   "baby-sock": BabySockIcon,
   "baby-spoon": BabySpoonIcon,
+  "baby-surprised": BabySurprisedIcon,
   "baby-swing": BabySwingIcon,
+  "baby-syrup": BabySyrupIcon,
+  "baby-toothbrush": BabyToothbrushIcon,
+  "baby-turning": BabyTurningIcon,
+  "baby-vaccine": BabyVaccineIcon,
+  "baby-walker": BabyWalkerIcon,
   "baby-wipes": BabyWipesIcon,
+  "baby-x": BabyXIcon,
+  "babymoon": BabymoonIcon,
+  "babysitter": BabysitterIcon,
+  "back-in-stock": BackInStockIcon,
+  "back-pain": BackPainIcon,
   "backpack": BackpackIcon,
   "bacteria": BacteriaIcon,
   "badge-alert": BadgeAlertIcon,
@@ -2839,66 +5210,130 @@ export const icons = {
   "badge-plus": BadgePlusIcon,
   "badge-x": BadgeXIcon,
   "badminton": BadmintonIcon,
+  "bag-charm": BagCharmIcon,
   "bag-check": BagCheckIcon,
+  "bag-clock": BagClockIcon,
   "bag-heart": BagHeartIcon,
+  "bag-minus": BagMinusIcon,
+  "bag-percent": BagPercentIcon,
   "bag-plus": BagPlusIcon,
+  "bag-star": BagStarIcon,
   "bag-x": BagXIcon,
   "baggage-claim": BaggageClaimIcon,
+  "baju-koko": BajuKokoIcon,
+  "ball-gown": BallGownIcon,
+  "ball-pit": BallPitIcon,
+  "ballet-flat": BalletFlatIcon,
   "balloon": BalloonIcon,
   "ban": BanIcon,
   "banana": BananaIcon,
   "bandage": BandageIcon,
+  "bangles": BanglesIcon,
   "banjo": BanjoIcon,
   "bank": BankIcon,
+  "bank-transfer": BankTransferIcon,
   "banknote": BanknoteIcon,
   "banknote-arrow-down": BanknoteArrowDownIcon,
   "banknote-arrow-up": BanknoteArrowUpIcon,
+  "banknote-check": BanknoteCheckIcon,
+  "banner-carousel": BannerCarouselIcon,
+  "banner-stand": BannerStandIcon,
   "bar-chart": BarChartIcon,
   "bar-chart-horizontal": BarChartHorizontalIcon,
   "bar-chart-stacked": BarChartStackedIcon,
   "barcode": BarcodeIcon,
+  "barcode-label": BarcodeLabelIcon,
+  "bargain-bin": BargainBinIcon,
   "barometer": BarometerIcon,
+  "barrel": BarrelIcon,
+  "barter": BarterIcon,
   "baseball": BaseballIcon,
+  "baseball-cap": BaseballCapIcon,
   "baseline": BaselineIcon,
+  "basket-check": BasketCheckIcon,
+  "basket-heart": BasketHeartIcon,
+  "basket-minus": BasketMinusIcon,
   "basket-plus": BasketPlusIcon,
+  "basket-trolley": BasketTrolleyIcon,
+  "basket-x": BasketXIcon,
   "basketball": BasketballIcon,
+  "bassinet": BassinetIcon,
+  "bath-mitt": BathMittIcon,
+  "bath-sponge": BathSpongeIcon,
+  "bath-thermometer": BathThermometerIcon,
+  "bath-time": BathTimeIcon,
+  "bathrobe": BathrobeIcon,
   "bathtub": BathtubIcon,
+  "batik-shirt": BatikShirtIcon,
   "battery": BatteryIcon,
   "battery-charging": BatteryChargingIcon,
   "battery-low": BatteryLowIcon,
   "battery-warning": BatteryWarningIcon,
+  "beach-ball": BeachBallIcon,
   "beach-umbrella": BeachUmbrellaIcon,
   "beaker": BeakerIcon,
+  "beanie": BeanieIcon,
   "beat-pad": BeatPadIcon,
   "bed": BedIcon,
   "bed-double": BedDoubleIcon,
+  "bedtime-story": BedtimeStoryIcon,
   "bee": BeeIcon,
   "beer": BeerIcon,
   "bell": BellIcon,
+  "bell-bottoms": BellBottomsIcon,
   "bell-dot": BellDotIcon,
   "bell-off": BellOffIcon,
   "bell-plus": BellPlusIcon,
   "bell-ring": BellRingIcon,
+  "belly-band": BellyBandIcon,
+  "belly-measure": BellyMeasureIcon,
+  "belly-music": BellyMusicIcon,
+  "belly-oil": BellyOilIcon,
+  "belly-painting": BellyPaintingIcon,
+  "belly-ultrasound": BellyUltrasoundIcon,
+  "belt": BeltIcon,
+  "beret": BeretIcon,
+  "best-price": BestPriceIcon,
+  "best-seller": BestSellerIcon,
   "bezier-curve": BezierCurveIcon,
   "bib": BibIcon,
   "bicycle": BicycleIcon,
+  "big-sibling": BigSiblingIcon,
+  "bike-courier": BikeCourierIcon,
   "binary": BinaryIcon,
   "binoculars": BinocularsIcon,
   "bird": BirdIcon,
+  "birth": BirthIcon,
+  "birth-certificate": BirthCertificateIcon,
+  "birth-control-pills": BirthControlPillsIcon,
+  "birth-countdown": BirthCountdownIcon,
+  "birth-plan": BirthPlanIcon,
+  "birth-time": BirthTimeIcon,
   "bitcoin": BitcoinIcon,
+  "blackout-blind": BlackoutBlindIcon,
+  "blade-sign": BladeSignIcon,
+  "blastocyst": BlastocystIcon,
+  "blazer": BlazerIcon,
   "blend": BlendIcon,
   "blender": BlenderIcon,
   "blister-pack": BlisterPackIcon,
   "blood-drop": BloodDropIcon,
   "blood-pressure": BloodPressureIcon,
   "blood-test": BloodTestIcon,
+  "blouse": BlouseIcon,
   "blueprint": BlueprintIcon,
   "bluetooth": BluetoothIcon,
   "bluetooth-off": BluetoothOffIcon,
+  "blush": BlushIcon,
+  "board-shorts": BoardShortsIcon,
   "boarding-pass": BoardingPassIcon,
+  "bobby-pin": BobbyPinIcon,
+  "bodysuit-long-sleeve": BodysuitLongSleeveIcon,
+  "bogo": BogoIcon,
   "bold": BoldIcon,
   "bolt": BoltIcon,
   "bomb": BombIcon,
+  "bomber-jacket": BomberJacketIcon,
   "bone": BoneIcon,
   "book": BookIcon,
   "book-code": BookCodeIcon,
@@ -2907,6 +5342,7 @@ export const icons = {
   "book-open-check": BookOpenCheckIcon,
   "book-open-text": BookOpenTextIcon,
   "book-search": BookSearchIcon,
+  "book-shop": BookShopIcon,
   "bookmark": BookmarkIcon,
   "books": BooksIcon,
   "bookshelf": BookshelfIcon,
@@ -2915,34 +5351,78 @@ export const icons = {
   "boolean-subtract": BooleanSubtractIcon,
   "boolean-union": BooleanUnionIcon,
   "boombox": BoomboxIcon,
+  "boost-listing": BoostListingIcon,
+  "boot": BootIcon,
+  "booties": BootiesIcon,
   "bot": BotIcon,
+  "bottle-brush": BottleBrushIcon,
+  "bottle-check": BottleCheckIcon,
+  "bottle-crate": BottleCrateIcon,
+  "bottle-feeding": BottleFeedingIcon,
+  "bottle-measure": BottleMeasureIcon,
+  "bottle-nipple": BottleNippleIcon,
+  "bottle-plus": BottlePlusIcon,
+  "bottle-shake": BottleShakeIcon,
+  "bottle-sterilizer": BottleSterilizerIcon,
+  "bottle-warmer": BottleWarmerIcon,
+  "bouncer-seat": BouncerSeatIcon,
+  "bouncy-castle": BouncyCastleIcon,
+  "boutique": BoutiqueIcon,
+  "bow-tie": BowTieIcon,
   "bowling": BowlingIcon,
+  "box-tag": BoxTagIcon,
+  "boxers": BoxersIcon,
   "boxes": BoxesIcon,
   "boxing": BoxingIcon,
+  "bra": BraIcon,
+  "bracelet": BraceletIcon,
   "braces": BracesIcon,
   "brackets": BracketsIcon,
+  "braid": BraidIcon,
   "brain": BrainIcon,
   "branch": BranchIcon,
   "bread": BreadIcon,
   "breadcrumb": BreadcrumbIcon,
   "breakpoint": BreakpointIcon,
+  "breast-milk": BreastMilkIcon,
+  "breast-pump": BreastPumpIcon,
+  "breastfeeding": BreastfeedingIcon,
+  "breathing-exercise": BreathingExerciseIcon,
   "brick-wall": BrickWallIcon,
+  "bride": BrideIcon,
   "bridge": BridgeIcon,
+  "briefs": BriefsIcon,
   "bring-to-front": BringToFrontIcon,
   "broadcast": BroadcastIcon,
   "broccoli": BroccoliIcon,
   "broom": BroomIcon,
   "browser-code": BrowserCodeIcon,
   "brush": BrushIcon,
+  "brush-cup": BrushCupIcon,
   "bubble-chart": BubbleChartIcon,
+  "bubble-wand": BubbleWandIcon,
+  "bubble-wrap": BubbleWrapIcon,
   "bucket": BucketIcon,
+  "bucket-hat": BucketHatIcon,
   "bug": BugIcon,
   "bug-play": BugPlayIcon,
+  "bulk-listing": BulkListingIcon,
+  "bulk-order": BulkOrderIcon,
   "bulldozer": BulldozerIcon,
+  "bump-heart": BumpHeartIcon,
+  "bump-photo": BumpPhotoIcon,
+  "bump-progress": BumpProgressIcon,
+  "bump-selfie": BumpSelfieIcon,
   "burger": BurgerIcon,
   "bus": BusIcon,
   "bus-stop": BusStopIcon,
+  "businesswoman": BusinesswomanIcon,
   "butterfly": ButterflyIcon,
+  "button-shirt": ButtonShirtIcon,
+  "buy-again": BuyAgainIcon,
+  "buy-now": BuyNowIcon,
+  "buyer-protection": BuyerProtectionIcon,
+  "cabinet-lock": CabinetLockIcon,
   "cable": CableIcon,
   "cable-car": CableCarIcon,
   "cactus": CactusIcon,
@@ -2953,31 +5433,71 @@ export const icons = {
   "camera": CameraIcon,
   "camera-flip": CameraFlipIcon,
   "camera-off": CameraOffIcon,
+  "camisole": CamisoleIcon,
   "camper-van": CamperVanIcon,
   "candle": CandleIcon,
   "candlestick": CandlestickIcon,
   "candy": CandyIcon,
+  "candy-jar": CandyJarIcon,
   "cane": CaneIcon,
+  "cape": CapeIcon,
   "captions": CaptionsIcon,
   "car": CarIcon,
   "car-key": CarKeyIcon,
   "car-seat": CarSeatIcon,
   "carabiner": CarabinerIcon,
   "caravan": CaravanIcon,
+  "card-online": CardOnlineIcon,
+  "cardigan": CardiganIcon,
+  "care-do-not-wash": CareDoNotWashIcon,
+  "care-drip-dry": CareDripDryIcon,
+  "care-dry-clean": CareDryCleanIcon,
+  "care-dry-flat": CareDryFlatIcon,
+  "care-dry-shade": CareDryShadeIcon,
+  "care-hand-wash": CareHandWashIcon,
+  "care-iron-high": CareIronHighIcon,
+  "care-iron-low": CareIronLowIcon,
+  "care-label": CareLabelIcon,
+  "care-line-dry": CareLineDryIcon,
+  "care-no-bleach": CareNoBleachIcon,
+  "care-no-dry-clean": CareNoDryCleanIcon,
+  "care-no-iron": CareNoIronIcon,
+  "care-no-tumble-dry": CareNoTumbleDryIcon,
+  "care-non-chlorine-bleach": CareNonChlorineBleachIcon,
+  "care-tumble-dry": CareTumbleDryIcon,
+  "care-tumble-dry-low": CareTumbleDryLowIcon,
+  "care-wash": CareWashIcon,
+  "care-wash-cold": CareWashColdIcon,
+  "care-wash-gentle": CareWashGentleIcon,
+  "care-wash-hot": CareWashHotIcon,
+  "care-wash-warm": CareWashWarmIcon,
+  "cargo-pants": CargoPantsIcon,
+  "cargo-shorts": CargoShortsIcon,
   "carpenter-square": CarpenterSquareIcon,
   "carrot": CarrotIcon,
   "cart-check": CartCheckIcon,
+  "cart-clock": CartClockIcon,
+  "cart-full": CartFullIcon,
+  "cart-heart": CartHeartIcon,
   "cart-minus": CartMinusIcon,
   "cart-plus": CartPlusIcon,
+  "cart-return": CartReturnIcon,
   "cart-x": CartXIcon,
+  "carton": CartonIcon,
   "case-upper": CaseUpperIcon,
+  "cash-drawer": CashDrawerIcon,
+  "cash-on-delivery": CashOnDeliveryIcon,
   "cash-register": CashRegisterIcon,
   "cash-stack": CashStackIcon,
   "cashback": CashbackIcon,
+  "cashier": CashierIcon,
   "cassette": CassetteIcon,
   "cast": CastIcon,
   "castle": CastleIcon,
   "cat": CatIcon,
+  "cat-eye-glasses": CatEyeGlassesIcon,
+  "catalog": CatalogIcon,
+  "categories": CategoriesIcon,
   "caution-tape": CautionTapeIcon,
   "cctv": CctvIcon,
   "ceiling-light": CeilingLightIcon,
@@ -2985,13 +5505,22 @@ export const icons = {
   "certificate": CertificateIcon,
   "chair": ChairIcon,
   "chalkboard": ChalkboardIcon,
+  "changing-mat": ChangingMatIcon,
+  "changing-table": ChangingTableIcon,
+  "charm-bracelet": CharmBraceletIcon,
   "chart-column": ChartColumnIcon,
   "check": CheckIcon,
   "check-check": CheckCheckIcon,
   "check-circle": CheckCircleIcon,
   "check-square": CheckSquareIcon,
+  "checkout": CheckoutIcon,
+  "checkout-page": CheckoutPageIcon,
+  "checkup-date": CheckupDateIcon,
+  "checkup-reminder": CheckupReminderIcon,
   "cheese": CheeseIcon,
   "chef-hat": ChefHatIcon,
+  "chef-jacket": ChefJacketIcon,
+  "cheongsam": CheongsamIcon,
   "cheque": ChequeIcon,
   "cherry": CherryIcon,
   "cherry-blossom": CherryBlossomIcon,
@@ -3008,8 +5537,10 @@ export const icons = {
   "chevrons-right": ChevronsRightIcon,
   "chevrons-up": ChevronsUpIcon,
   "chevrons-up-down": ChevronsUpDownIcon,
+  "child-safety": ChildSafetyIcon,
   "chili": ChiliIcon,
   "chisel": ChiselIcon,
+  "chocolate-craving": ChocolateCravingIcon,
   "circle": CircleIcon,
   "circle-arrow-down": CircleArrowDownIcon,
   "circle-arrow-left": CircleArrowLeftIcon,
@@ -3024,10 +5555,13 @@ export const icons = {
   "circle-percent": CirclePercentIcon,
   "circuit-board": CircuitBoardIcon,
   "citrus": CitrusIcon,
+  "claim-voucher": ClaimVoucherIcon,
   "clamp": ClampIcon,
   "clapperboard": ClapperboardIcon,
   "clarinet": ClarinetIcon,
   "classroom": ClassroomIcon,
+  "claw-machine": ClawMachineIcon,
+  "clay-mask": ClayMaskIcon,
   "clef-bass": ClefBassIcon,
   "clef-treble": ClefTrebleIcon,
   "clipboard": ClipboardIcon,
@@ -3041,6 +5575,14 @@ export const icons = {
   "clock-check": ClockCheckIcon,
   "clock-pause": ClockPauseIcon,
   "clock-x": ClockXIcon,
+  "clog": ClogIcon,
+  "clothes-button": ClothesButtonIcon,
+  "clothes-donation": ClothesDonationIcon,
+  "clothes-peg": ClothesPegIcon,
+  "clothes-rack": ClothesRackIcon,
+  "clothes-stain": ClothesStainIcon,
+  "clothes-swap": ClothesSwapIcon,
+  "clothesline": ClotheslineIcon,
   "cloud": CloudIcon,
   "cloud-alert": CloudAlertIcon,
   "cloud-code": CloudCodeIcon,
@@ -3065,43 +5607,74 @@ export const icons = {
   "clouds": CloudsIcon,
   "clover": CloverIcon,
   "cluster": ClusterIcon,
+  "clutch": ClutchIcon,
+  "coat": CoatIcon,
+  "coat-rack": CoatRackIcon,
+  "cocktail-dress": CocktailDressIcon,
   "code": CodeIcon,
   "code-review": CodeReviewIcon,
   "code-search": CodeSearchIcon,
   "code-xml": CodeXmlIcon,
   "coffee": CoffeeIcon,
   "coin": CoinIcon,
+  "coin-purse": CoinPurseIcon,
   "coins": CoinsIcon,
   "coins-swap": CoinsSwapIcon,
   "color-wheel": ColorWheelIcon,
+  "comb": CombIcon,
   "combination-lock": CombinationLockIcon,
   "combo-chart": ComboChartIcon,
   "command": CommandIcon,
+  "compare-products": CompareProductsIcon,
   "compass": CompassIcon,
+  "complaint": ComplaintIcon,
   "component": ComponentIcon,
+  "compression-socks": CompressionSocksIcon,
   "concierge-bell": ConciergeBellIcon,
+  "conical-hat": ConicalHatIcon,
   "contact": ContactIcon,
   "contactless": ContactlessIcon,
   "container": ContainerIcon,
+  "contraction-timer": ContractionTimerIcon,
   "contrast": ContrastIcon,
   "control-tower": ControlTowerIcon,
+  "convenience-store": ConvenienceStoreIcon,
   "conveyor-belt": ConveyorBeltIcon,
   "cookie": CookieIcon,
   "cooking-pot": CookingPotIcon,
   "copy": CopyIcon,
   "copy-check": CopyCheckIcon,
   "copy-plus": CopyPlusIcon,
+  "cord-blood-bank": CordBloodBankIcon,
+  "cord-cut": CordCutIcon,
   "corn": CornIcon,
   "corner-down-left": CornerDownLeftIcon,
   "corner-down-right": CornerDownRightIcon,
   "corner-radius": CornerRadiusIcon,
   "corner-up-left": CornerUpLeftIcon,
   "corner-up-right": CornerUpRightIcon,
+  "cosmetic-bag": CosmeticBagIcon,
+  "cosmetics": CosmeticsIcon,
+  "cotton-buds": CottonBudsIcon,
+  "cotton-pads": CottonPadsIcon,
   "couple": CoupleIcon,
+  "coupon-cut": CouponCutIcon,
+  "courier": CourierIcon,
+  "courier-call": CourierCallIcon,
+  "courier-location": CourierLocationIcon,
+  "courier-motorbike": CourierMotorbikeIcon,
+  "courier-rating": CourierRatingIcon,
+  "courier-van": CourierVanIcon,
+  "coveralls": CoverallsIcon,
+  "cowboy-boot": CowboyBootIcon,
+  "cowboy-hat": CowboyHatIcon,
   "cpu": CpuIcon,
   "cradle": CradleIcon,
   "crane": CraneIcon,
   "crane-hook": CraneHookIcon,
+  "crate": CrateIcon,
+  "craving-bubble": CravingBubbleIcon,
+  "crawling-baby": CrawlingBabyIcon,
   "crayon": CrayonIcon,
   "credit-card": CreditCardIcon,
   "credit-card-check": CreditCardCheckIcon,
@@ -3111,34 +5684,70 @@ export const icons = {
   "cricket": CricketIcon,
   "croissant": CroissantIcon,
   "crop": CropIcon,
+  "crop-top": CropTopIcon,
+  "cross-border": CrossBorderIcon,
   "crosshair": CrosshairIcon,
   "crowbar": CrowbarIcon,
   "crowd": CrowdIcon,
   "crown": CrownIcon,
   "crutch": CrutchIcon,
   "crypto-token": CryptoTokenIcon,
+  "culottes": CulottesIcon,
   "cupcake": CupcakeIcon,
   "currency": CurrencyIcon,
   "curtains": CurtainsIcon,
+  "customs-form": CustomsFormIcon,
+  "cycle-tracker": CycleTrackerIcon,
   "cymbal": CymbalIcon,
+  "dad-to-be": DadToBeIcon,
+  "daily-check-in": DailyCheckInIcon,
+  "daily-routine": DailyRoutineIcon,
   "daisy": DaisyIcon,
   "database": DatabaseIcon,
   "database-lock": DatabaseLockIcon,
   "database-search": DatabaseSearchIcon,
   "database-zap": DatabaseZapIcon,
+  "daycare": DaycareIcon,
+  "deal-alert": DealAlertIcon,
   "delete": DeleteIcon,
+  "deli-scale": DeliScaleIcon,
+  "delivered": DeliveredIcon,
+  "delivery-delayed": DeliveryDelayedIcon,
+  "delivery-eta": DeliveryEtaIcon,
+  "delivery-failed": DeliveryFailedIcon,
+  "delivery-photo": DeliveryPhotoIcon,
+  "delivery-signature": DeliverySignatureIcon,
+  "denim-jacket": DenimJacketIcon,
+  "denim-shorts": DenimShortsIcon,
+  "deodorant": DeodorantIcon,
+  "department-store": DepartmentStoreIcon,
   "dependency-tree": DependencyTreeIcon,
+  "deposit-bag": DepositBagIcon,
   "desk-lamp": DeskLampIcon,
+  "dha-capsule": DhaCapsuleIcon,
   "diamond": DiamondIcon,
+  "diamond-ring": DiamondRingIcon,
   "diaper": DiaperIcon,
   "diaper-bag": DiaperBagIcon,
+  "diaper-cake": DiaperCakeIcon,
+  "diaper-change": DiaperChangeIcon,
+  "diaper-dirty": DiaperDirtyIcon,
+  "diaper-pack": DiaperPackIcon,
+  "diaper-pail": DiaperPailIcon,
+  "diaper-wet": DiaperWetIcon,
   "dice": DiceIcon,
   "diff": DiffIcon,
   "diploma": DiplomaIcon,
+  "dirndl": DirndlIcon,
   "disc": DiscIcon,
+  "discount": DiscountIcon,
   "dishwasher": DishwasherIcon,
+  "display-case": DisplayCaseIcon,
+  "display-stand": DisplayStandIcon,
+  "dispute": DisputeIcon,
   "distribute-horizontal": DistributeHorizontalIcon,
   "distribute-vertical": DistributeVerticalIcon,
+  "divided-plate": DividedPlateIcon,
   "dna": DnaIcon,
   "doctor": DoctorIcon,
   "dog": DogIcon,
@@ -3147,49 +5756,118 @@ export const icons = {
   "donut": DonutIcon,
   "donut-chart": DonutChartIcon,
   "door": DoorIcon,
+  "door-hanger": DoorHangerIcon,
+  "door-jumper": DoorJumperIcon,
   "doorbell": DoorbellIcon,
+  "double-stroller": DoubleStrollerIcon,
   "download": DownloadIcon,
+  "dress": DressIcon,
+  "dress-form": DressFormIcon,
+  "dress-heart": DressHeartIcon,
   "dresser": DresserIcon,
+  "dressing-table": DressingTableIcon,
   "drill": DrillIcon,
+  "drinks-fridge": DrinksFridgeIcon,
   "drone": DroneIcon,
   "drop-cap": DropCapIcon,
+  "drop-earrings": DropEarringsIcon,
+  "drop-off-point": DropOffPointIcon,
   "drop-shadow": DropShadowIcon,
   "droplet": DropletIcon,
   "droplets": DropletsIcon,
+  "dropship": DropshipIcon,
   "drum": DrumIcon,
   "drumstick": DrumstickIcon,
   "drumsticks": DrumsticksIcon,
+  "due-date": DueDateIcon,
+  "due-date-calculator": DueDateCalculatorIcon,
   "dumbbell": DumbbellIcon,
   "dump-truck": DumpTruckIcon,
+  "e-invoice": EInvoiceIcon,
   "e-learning": ELearningIcon,
   "e-reader": EReaderIcon,
+  "e-wallet": EWalletIcon,
+  "ear-thermometer": EarThermometerIcon,
   "earbuds": EarbudsIcon,
+  "earmuffs": EarmuffsIcon,
+  "earn-coins": EarnCoinsIcon,
   "easel": EaselIcon,
   "eclipse": EclipseIcon,
+  "eco-bag": EcoBagIcon,
+  "eco-clothing": EcoClothingIcon,
+  "eco-packaging": EcoPackagingIcon,
   "edit": EditIcon,
+  "edit-listing": EditListingIcon,
   "egg": EggIcon,
+  "egg-cell": EggCellIcon,
+  "egg-freezing": EggFreezingIcon,
   "egg-fried": EggFriedIcon,
+  "egg-sperm": EggSpermIcon,
   "eject": EjectIcon,
+  "elevator": ElevatorIcon,
+  "embroidery-hoop": EmbroideryHoopIcon,
+  "embryo": EmbryoIcon,
+  "embryo-transfer": EmbryoTransferIcon,
+  "epidural": EpiduralIcon,
   "equalizer": EqualizerIcon,
   "eraser": EraserIcon,
+  "escalator": EscalatorIcon,
+  "essential-oil": EssentialOilIcon,
   "ethernet-port": EthernetPortIcon,
   "euro": EuroIcon,
   "exam": ExamIcon,
   "excavator": ExcavatorIcon,
   "exchange": ExchangeIcon,
+  "exchange-item": ExchangeItemIcon,
+  "expectant-parking": ExpectantParkingIcon,
+  "expiry-date": ExpiryDateIcon,
   "external-link": ExternalLinkIcon,
   "eye": EyeIcon,
   "eye-drops": EyeDropsIcon,
   "eye-off": EyeOffIcon,
+  "eyebrow-pencil": EyebrowPencilIcon,
+  "eyelash-curler": EyelashCurlerIcon,
+  "eyelashes": EyelashesIcon,
+  "eyeliner": EyelinerIcon,
+  "eyeshadow-palette": EyeshadowPaletteIcon,
+  "fabric-roll": FabricRollIcon,
+  "fabric-swatch": FabricSwatchIcon,
+  "face-cream": FaceCreamIcon,
   "face-mask": FaceMaskIcon,
+  "face-mist": FaceMistIcon,
+  "face-roller": FaceRollerIcon,
+  "face-wash": FaceWashIcon,
+  "facial": FacialIcon,
+  "false-lashes": FalseLashesIcon,
   "family": FamilyIcon,
   "fan": FanIcon,
+  "fashion-sketch": FashionSketchIcon,
   "fast-forward": FastForwardIcon,
   "faucet": FaucetIcon,
   "feather": FeatherIcon,
+  "fedora": FedoraIcon,
+  "feeding-log": FeedingLogIcon,
+  "feeding-time": FeedingTimeIcon,
+  "female-heart": FemaleHeartIcon,
+  "female-symbol": FemaleSymbolIcon,
   "fencing": FencingIcon,
   "ferris-wheel": FerrisWheelIcon,
   "ferry": FerryIcon,
+  "fertile-window": FertileWindowIcon,
+  "fertility-injection": FertilityInjectionIcon,
+  "fertilization": FertilizationIcon,
+  "fetal-doppler": FetalDopplerIcon,
+  "fetal-growth": FetalGrowthIcon,
+  "fetal-heartbeat": FetalHeartbeatIcon,
+  "fetal-measurement": FetalMeasurementIcon,
+  "fetal-monitor": FetalMonitorIcon,
+  "fetal-weight": FetalWeightIcon,
+  "fetus": FetusIcon,
+  "fetus-in-womb": FetusInWombIcon,
+  "fetus-trimester-1": FetusTrimester1Icon,
+  "fetus-trimester-2": FetusTrimester2Icon,
+  "fetus-trimester-3": FetusTrimester3Icon,
+  "fever-patch": FeverPatchIcon,
   "file": FileIcon,
   "file-archive": FileArchiveIcon,
   "file-audio": FileAudioIcon,
@@ -3230,19 +5908,35 @@ export const icons = {
   "fireplace": FireplaceIcon,
   "firewall": FirewallIcon,
   "first-aid-kit": FirstAidKitIcon,
+  "first-birthday": FirstBirthdayIcon,
+  "first-haircut": FirstHaircutIcon,
+  "first-steps": FirstStepsIcon,
+  "first-tooth": FirstToothIcon,
+  "first-word": FirstWordIcon,
   "fish": FishIcon,
   "fishing-rod": FishingRodIcon,
+  "fitting-room": FittingRoomIcon,
   "flag": FlagIcon,
   "flame": FlameIcon,
+  "flannel-shirt": FlannelShirtIcon,
   "flash-sale": FlashSaleIcon,
+  "flash-sale-timer": FlashSaleTimerIcon,
   "flashcards": FlashcardsIcon,
   "flask": FlaskIcon,
+  "flip-flops": FlipFlopsIcon,
   "flip-horizontal": FlipHorizontalIcon,
   "flip-vertical": FlipVerticalIcon,
   "flood": FloodIcon,
+  "flow-heavy": FlowHeavyIcon,
+  "flow-light": FlowLightIcon,
+  "flow-medium": FlowMediumIcon,
   "flower": FlowerIcon,
+  "flower-crown": FlowerCrownIcon,
+  "flower-shop": FlowerShopIcon,
   "flute": FluteIcon,
   "focus": FocusIcon,
+  "folate-greens": FolateGreensIcon,
+  "folded-clothes": FoldedClothesIcon,
   "folder": FolderIcon,
   "folder-check": FolderCheckIcon,
   "folder-clock": FolderClockIcon,
@@ -3257,33 +5951,69 @@ export const icons = {
   "folder-up": FolderUpIcon,
   "folder-x": FolderXIcon,
   "folders": FoldersIcon,
+  "folic-acid": FolicAcidIcon,
   "font-size": FontSizeIcon,
   "font-size-decrease": FontSizeDecreaseIcon,
   "font-size-increase": FontSizeIncreaseIcon,
+  "food-cart": FoodCartIcon,
+  "food-craving": FoodCravingIcon,
+  "foot-soak": FootSoakIcon,
   "football": FootballIcon,
+  "football-boot": FootballBootIcon,
   "football-helmet": FootballHelmetIcon,
+  "footed-sleeper": FootedSleeperIcon,
   "footprints": FootprintsIcon,
+  "for-you": ForYouIcon,
+  "forehead-thermometer": ForeheadThermometerIcon,
   "forklift": ForkliftIcon,
+  "formula-scoop": FormulaScoopIcon,
   "forward": ForwardIcon,
+  "foundation": FoundationIcon,
+  "fragile": FragileIcon,
   "frame": FrameIcon,
+  "free-sample": FreeSampleIcon,
+  "freezer-chest": FreezerChestIcon,
   "french-fries": FrenchFriesIcon,
+  "frequent-urination": FrequentUrinationIcon,
+  "fresh-clothes": FreshClothesIcon,
   "fridge": FridgeIcon,
   "frown": FrownIcon,
+  "fruit-bowl": FruitBowlIcon,
   "frying-pan": FryingPanIcon,
   "fuel": FuelIcon,
+  "fulfillment-center": FulfillmentCenterIcon,
   "function-square": FunctionSquareIcon,
   "funnel-chart": FunnelChartIcon,
+  "gacha-machine": GachaMachineIcon,
   "gallery": GalleryIcon,
   "gamepad": GamepadIcon,
   "gantt-chart": GanttChartIcon,
   "garage": GarageIcon,
+  "garment-bag": GarmentBagIcon,
+  "garment-steamer": GarmentSteamerIcon,
   "gauge": GaugeIcon,
   "gem": GemIcon,
+  "gender-equality": GenderEqualityIcon,
+  "gender-reveal": GenderRevealIcon,
+  "gender-symbols": GenderSymbolsIcon,
+  "genetic-screening": GeneticScreeningIcon,
   "geometry": GeometryIcon,
   "ghost": GhostIcon,
   "gift": GiftIcon,
+  "gift-bag": GiftBagIcon,
+  "gift-bow": GiftBowIcon,
   "gift-card": GiftCardIcon,
+  "gift-hamper": GiftHamperIcon,
+  "gift-heart": GiftHeartIcon,
+  "gift-open": GiftOpenIcon,
+  "gift-receipt": GiftReceiptIcon,
+  "gift-with-purchase": GiftWithPurchaseIcon,
+  "gift-wrap": GiftWrapIcon,
+  "gifts": GiftsIcon,
   "girder": GirderIcon,
+  "girl": GirlIcon,
+  "girl-figure": GirlFigureIcon,
+  "girl-power": GirlPowerIcon,
   "git-branch": GitBranchIcon,
   "git-branch-plus": GitBranchPlusIcon,
   "git-commit": GitCommitIcon,
@@ -3301,31 +6031,54 @@ export const icons = {
   "globe": GlobeIcon,
   "globe-lock": GlobeLockIcon,
   "globe-stand": GlobeStandIcon,
+  "glucose-test": GlucoseTestIcon,
   "glue-stick": GlueStickIcon,
   "goal": GoalIcon,
   "golf": GolfIcon,
   "gong": GongIcon,
   "gradient": GradientIcon,
   "graduation-cap": GraduationCapIcon,
+  "graduation-gown": GraduationGownIcon,
+  "grandmother": GrandmotherIcon,
+  "grandmother-face": GrandmotherFaceIcon,
   "grapes": GrapesIcon,
   "graphics-card": GraphicsCardIcon,
   "grass": GrassIcon,
+  "greengrocer": GreengrocerIcon,
   "grid": GridIcon,
+  "grocery-bag": GroceryBagIcon,
   "group": GroupIcon,
+  "group-buy": GroupBuyIcon,
+  "growing-family": GrowingFamilyIcon,
+  "growth-chart": GrowthChartIcon,
+  "guarantee": GuaranteeIcon,
   "guitar": GuitarIcon,
   "guitar-electric": GuitarElectricIcon,
   "guitar-pick": GuitarPickIcon,
+  "gynecology": GynecologyIcon,
   "hacksaw": HacksawIcon,
+  "hair-dryer": HairDryerIcon,
+  "hair-straightener": HairStraightenerIcon,
+  "hairbrush": HairbrushIcon,
   "hammer": HammerIcon,
   "hand-coins": HandCoinsIcon,
+  "hand-cream": HandCreamIcon,
+  "hand-fan": HandFanIcon,
+  "hand-mirror": HandMirrorIcon,
   "hand-sanitizer": HandSanitizerIcon,
+  "hand-tag": HandTagIcon,
   "hand-truck": HandTruckIcon,
+  "handbag": HandbagIcon,
   "handbell": HandbellIcon,
   "handcuffs": HandcuffsIcon,
   "handheld-console": HandheldConsoleIcon,
   "handprint": HandprintIcon,
   "handshake": HandshakeIcon,
+  "hang-tag": HangTagIcon,
   "hanger": HangerIcon,
+  "hanger-clips": HangerClipsIcon,
+  "hanger-plus": HangerPlusIcon,
+  "hanging-scale": HangingScaleIcon,
   "hard-drive": HardDriveIcon,
   "hard-hat": HardHatIcon,
   "harmonica": HarmonicaIcon,
@@ -3337,73 +6090,123 @@ export const icons = {
   "heading-2": Heading2Icon,
   "heading-3": Heading3Icon,
   "headphones": HeadphonesIcon,
+  "health-book": HealthBookIcon,
   "health-insurance": HealthInsuranceIcon,
+  "healthy-plate": HealthyPlateIcon,
   "hearing": HearingIcon,
   "heart": HeartIcon,
   "heart-crack": HeartCrackIcon,
+  "heart-earrings": HeartEarringsIcon,
   "heart-monitor": HeartMonitorIcon,
   "heart-off": HeartOffIcon,
   "heart-plus": HeartPlusIcon,
   "heart-pulse": HeartPulseIcon,
+  "heart-sunglasses": HeartSunglassesIcon,
+  "heartbeat-bear": HeartbeatBearIcon,
+  "heartburn": HeartburnIcon,
   "heat-wave": HeatWaveIcon,
   "heatmap": HeatmapIcon,
+  "heeled-boot": HeeledBootIcon,
+  "height-chart": HeightChartIcon,
   "helicopter": HelicopterIcon,
   "help-circle": HelpCircleIcon,
+  "helpful-review": HelpfulReviewIcon,
+  "henna": HennaIcon,
   "hexagon": HexagonIcon,
   "high-chair": HighChairIcon,
+  "high-heel": HighHeelIcon,
+  "high-top": HighTopIcon,
   "highlighter": HighlighterIcon,
+  "hiking-boot": HikingBootIcon,
   "history": HistoryIcon,
+  "hobby-horse": HobbyHorseIcon,
   "hockey": HockeyIcon,
   "home": HomeIcon,
+  "home-birth": HomeBirthIcon,
   "home-heart": HomeHeartIcon,
   "home-wifi": HomeWifiIcon,
   "honeycomb": HoneycombIcon,
+  "hoodie": HoodieIcon,
+  "hoop-earrings": HoopEarringsIcon,
+  "hormone": HormoneIcon,
   "horseshoe": HorseshoeIcon,
   "hospital": HospitalIcon,
+  "hospital-bag": HospitalBagIcon,
   "hospital-bed": HospitalBedIcon,
+  "hospital-route": HospitalRouteIcon,
   "hot-air-balloon": HotAirBalloonIcon,
+  "hot-deal": HotDealIcon,
   "hot-dog": HotDogIcon,
+  "hot-flash": HotFlashIcon,
+  "hot-item": HotItemIcon,
+  "hot-water-bottle": HotWaterBottleIcon,
   "hotel": HotelIcon,
   "hourglass": HourglassIcon,
   "house-frame": HouseFrameIcon,
   "house-lock": HouseLockIcon,
+  "humidifier": HumidifierIcon,
   "humidity": HumidityIcon,
   "hurricane": HurricaneIcon,
   "ice-cream": IceCreamIcon,
   "ice-skate": IceSkateIcon,
   "icicles": IciclesIcon,
+  "icsi": IcsiIcon,
   "id-badge": IdBadgeIcon,
   "id-card": IdCardIcon,
   "image": ImageIcon,
   "image-off": ImageOffIcon,
   "image-plus": ImagePlusIcon,
   "images": ImagesIcon,
+  "in-transit": InTransitIcon,
   "inbox": InboxIcon,
   "incognito": IncognitoIcon,
   "indent": IndentIcon,
   "infinity": InfinityIcon,
   "info": InfoIcon,
+  "info-desk": InfoDeskIcon,
   "info-square": InfoSquareIcon,
   "inhaler": InhalerIcon,
   "inkwell": InkwellIcon,
   "inspect": InspectIcon,
+  "installment": InstallmentIcon,
+  "instant-delivery": InstantDeliveryIcon,
   "insurance": InsuranceIcon,
+  "international-shipping": InternationalShippingIcon,
+  "inventory": InventoryIcon,
   "investment": InvestmentIcon,
   "invoice": InvoiceIcon,
   "iron": IronIcon,
+  "iron-supplement": IronSupplementIcon,
+  "ironing-board": IroningBoardIcon,
   "island": IslandIcon,
   "italic": ItalicIcon,
+  "its-a-boy": ItsABoyIcon,
+  "its-a-girl": ItsAGirlIcon,
+  "iud": IudIcon,
   "iv-drip": IvDripIcon,
+  "ivf-petri": IvfPetriIcon,
   "jack-in-the-box": JackInTheBoxIcon,
   "jackhammer": JackhammerIcon,
+  "jeans": JeansIcon,
   "jellyfish": JellyfishIcon,
+  "jerrycan": JerrycanIcon,
   "jersey": JerseyIcon,
+  "jewelry-box": JewelryBoxIcon,
+  "jewelry-pouch": JewelryPouchIcon,
+  "joggers": JoggersIcon,
+  "jogging-stroller": JoggingStrollerIcon,
   "joystick": JoystickIcon,
+  "juice-box": JuiceBoxIcon,
   "jump-rope": JumpRopeIcon,
+  "jumpsuit": JumpsuitIcon,
+  "kaftan": KaftanIcon,
   "kalimba": KalimbaIcon,
   "kanban": KanbanIcon,
   "karaoke": KaraokeIcon,
   "kayak": KayakIcon,
+  "kebaya": KebayaIcon,
+  "keep-dry": KeepDryIcon,
+  "keepsake-box": KeepsakeBoxIcon,
   "kettle": KettleIcon,
   "kettlebell": KettlebellIcon,
   "key": KeyIcon,
@@ -3416,7 +6219,19 @@ export const icons = {
   "keyboard-music": KeyboardMusicIcon,
   "keychain": KeychainIcon,
   "keyhole": KeyholeIcon,
+  "kick-counter": KickCounterIcon,
+  "kilt": KiltIcon,
+  "kimono": KimonoIcon,
+  "kiosk": KioskIcon,
+  "kite": KiteIcon,
+  "knee-socks": KneeSocksIcon,
+  "knitting": KnittingIcon,
   "kpi-card": KpiCardIcon,
+  "kurta": KurtaIcon,
+  "lab-coat": LabCoatIcon,
+  "label-printer": LabelPrinterIcon,
+  "labor": LaborIcon,
+  "labor-hotline": LaborHotlineIcon,
   "ladder": LadderIcon,
   "lambda": LambdaIcon,
   "lamp": LampIcon,
@@ -3424,6 +6239,7 @@ export const icons = {
   "laptop": LaptopIcon,
   "lasso": LassoIcon,
   "laugh": LaughIcon,
+  "laundry-bag": LaundryBagIcon,
   "laundry-basket": LaundryBasketIcon,
   "layer-mask": LayerMaskIcon,
   "layers": LayersIcon,
@@ -3433,36 +6249,57 @@ export const icons = {
   "layout-rows": LayoutRowsIcon,
   "leaf": LeafIcon,
   "leaf-maple": LeafMapleIcon,
+  "leather-jacket": LeatherJacketIcon,
   "lectern": LecternIcon,
+  "lederhosen": LederhosenIcon,
+  "ledger": LedgerIcon,
+  "leg-cramp": LegCrampIcon,
+  "leggings": LeggingsIcon,
+  "lemon-water": LemonWaterIcon,
   "letter-case": LetterCaseIcon,
   "letter-spacing": LetterSpacingIcon,
   "library": LibraryIcon,
   "lifebuoy": LifebuoyIcon,
   "light-switch": LightSwitchIcon,
   "lightbulb": LightbulbIcon,
+  "limited-time": LimitedTimeIcon,
   "line-break": LineBreakIcon,
   "line-chart": LineChartIcon,
   "line-height": LineHeightIcon,
+  "lingerie-set": LingerieSetIcon,
   "link": LinkIcon,
+  "lint-roller": LintRollerIcon,
+  "lip-balm": LipBalmIcon,
+  "lip-gloss": LipGlossIcon,
+  "lip-liner": LipLinerIcon,
+  "lips": LipsIcon,
+  "lipstick": LipstickIcon,
   "list": ListIcon,
   "list-checks": ListChecksIcon,
   "list-filter": ListFilterIcon,
   "list-nested": ListNestedIcon,
   "list-ordered": ListOrderedIcon,
+  "listing-approved": ListingApprovedIcon,
   "live": LiveIcon,
+  "live-shopping": LiveShoppingIcon,
   "loader": LoaderIcon,
   "loader-dots": LoaderDotsIcon,
   "loader-spokes": LoaderSpokesIcon,
+  "loafer": LoaferIcon,
   "locate": LocateIcon,
   "lock": LockIcon,
   "lock-check": LockCheckIcon,
   "lock-keyhole": LockKeyholeIcon,
   "lock-keyhole-open": LockKeyholeOpenIcon,
+  "locket": LocketIcon,
   "locomotive": LocomotiveIcon,
   "log": LogIcon,
   "log-in": LogInIcon,
   "log-out": LogOutIcon,
   "lollipop": LollipopIcon,
+  "long-pants": LongPantsIcon,
+  "long-skirt": LongSkirtIcon,
+  "long-sleeve-tee": LongSleeveTeeIcon,
   "lotus": LotusIcon,
   "loyalty-card": LoyaltyCardIcon,
   "luggage": LuggageIcon,
@@ -3481,22 +6318,49 @@ export const icons = {
   "mail-x": MailXIcon,
   "mailbox": MailboxIcon,
   "mails": MailsIcon,
+  "make-offer": MakeOfferIcon,
+  "makeup-brush": MakeupBrushIcon,
+  "makeup-organizer": MakeupOrganizerIcon,
+  "mall": MallIcon,
+  "mall-badge": MallBadgeIcon,
+  "manicure": ManicureIcon,
   "map": MapIcon,
   "map-pin": MapPinIcon,
   "maracas": MaracasIcon,
+  "market-basket": MarketBasketIcon,
+  "market-stall": MarketStallIcon,
+  "marketplace": MarketplaceIcon,
+  "markup": MarkupIcon,
   "martial-arts": MartialArtsIcon,
   "martini": MartiniIcon,
+  "mascara": MascaraIcon,
+  "massage-bed": MassageBedIcon,
+  "maternity-badge": MaternityBadgeIcon,
+  "maternity-card": MaternityCardIcon,
+  "maternity-dress": MaternityDressIcon,
+  "maternity-hospital": MaternityHospitalIcon,
+  "maternity-leave": MaternityLeaveIcon,
+  "maternity-pants": MaternityPantsIcon,
+  "maternity-shirt": MaternityShirtIcon,
   "math": MathIcon,
+  "maxi-dress": MaxiDressIcon,
   "maximize": MaximizeIcon,
+  "meat-thermometer": MeatThermometerIcon,
   "medal": MedalIcon,
   "medical-cross": MedicalCrossIcon,
   "medical-record": MedicalRecordIcon,
+  "medicine-dropper": MedicineDropperIcon,
+  "medicine-time": MedicineTimeIcon,
   "meeting": MeetingIcon,
   "megaphone": MegaphoneIcon,
   "meh": MehIcon,
+  "members-only": MembersOnlyIcon,
   "memory-stick": MemoryStickIcon,
+  "menopause": MenopauseIcon,
+  "menstrual-cup": MenstrualCupIcon,
   "mental-health": MentalHealthIcon,
   "menu": MenuIcon,
+  "mermaid-dress": MermaidDressIcon,
   "message-alert": MessageAlertIcon,
   "message-check": MessageCheckIcon,
   "message-circle": MessageCircleIcon,
@@ -3519,19 +6383,28 @@ export const icons = {
   "mic-vocal": MicVocalIcon,
   "microscope": MicroscopeIcon,
   "microwave": MicrowaveIcon,
+  "midnight-snack": MidnightSnackIcon,
   "milestone": MilestoneIcon,
   "milk": MilkIcon,
+  "milk-cooler": MilkCoolerIcon,
+  "milk-storage-bag": MilkStorageBagIcon,
+  "mini-skirt": MiniSkirtIcon,
   "minimize": MinimizeIcon,
   "minus": MinusIcon,
   "minus-circle": MinusCircleIcon,
   "minus-square": MinusSquareIcon,
   "mirror": MirrorIcon,
+  "mittens": MittensIcon,
+  "mobile-shop": MobileShopIcon,
+  "mocktail": MocktailIcon,
   "money-bag": MoneyBagIcon,
+  "money-counter": MoneyCounterIcon,
   "monitor": MonitorIcon,
   "monitor-code": MonitorCodeIcon,
   "monitor-off": MonitorOffIcon,
   "monitor-play": MonitorPlayIcon,
   "monitor-smartphone": MonitorSmartphoneIcon,
+  "mood-swings": MoodSwingsIcon,
   "moon": MoonIcon,
   "moon-full": MoonFullIcon,
   "moon-half": MoonHalfIcon,
@@ -3539,7 +6412,11 @@ export const icons = {
   "moonrise": MoonriseIcon,
   "more-horizontal": MoreHorizontalIcon,
   "more-vertical": MoreVerticalIcon,
+  "morning-sickness": MorningSicknessIcon,
   "mortar-pestle": MortarPestleIcon,
+  "mosquito-net": MosquitoNetIcon,
+  "mother-child": MotherChildIcon,
+  "mother-stroller": MotherStrollerIcon,
   "motion-sensor": MotionSensorIcon,
   "motorcycle": MotorcycleIcon,
   "mountain": MountainIcon,
@@ -3549,33 +6426,90 @@ export const icons = {
   "mouse-pointer-click": MousePointerClickIcon,
   "move-horizontal": MoveHorizontalIcon,
   "move-vertical": MoveVerticalIcon,
+  "multipack": MultipackIcon,
   "mushroom": MushroomIcon,
   "music": MusicIcon,
+  "music-box": MusicBoxIcon,
   "music-note": MusicNoteIcon,
   "music-note-plus": MusicNotePlusIcon,
   "music-off": MusicOffIcon,
   "music-stand": MusicStandIcon,
+  "mystery-box": MysteryBoxIcon,
   "nail": NailIcon,
+  "nail-clipper": NailClipperIcon,
+  "nail-file": NailFileIcon,
+  "nail-lamp": NailLampIcon,
+  "nail-polish": NailPolishIcon,
+  "nap-time": NapTimeIcon,
   "navigation": NavigationIcon,
+  "necklace": NecklaceIcon,
+  "necktie": NecktieIcon,
+  "needle-thread": NeedleThreadIcon,
   "nest": NestIcon,
+  "nesting-cleaning": NestingCleaningIcon,
+  "nesting-doll": NestingDollIcon,
+  "new-arrival": NewArrivalIcon,
+  "new-store": NewStoreIcon,
+  "newborn": NewbornIcon,
+  "newborn-screening": NewbornScreeningIcon,
   "newspaper": NewspaperIcon,
+  "next-day-delivery": NextDayDeliveryIcon,
+  "night-feed": NightFeedIcon,
   "night-light": NightLightIcon,
+  "nightgown": NightgownIcon,
+  "no-alcohol": NoAlcoholIcon,
+  "no-caffeine": NoCaffeineIcon,
+  "no-energy-drink": NoEnergyDrinkIcon,
+  "no-heavy-lifting": NoHeavyLiftingIcon,
+  "no-high-heels": NoHighHeelsIcon,
+  "no-high-mercury-fish": NoHighMercuryFishIcon,
+  "no-hot-tub": NoHotTubIcon,
+  "no-raw-egg": NoRawEggIcon,
+  "no-raw-meat": NoRawMeatIcon,
+  "no-smoking": NoSmokingIcon,
+  "no-soft-cheese": NoSoftCheeseIcon,
   "noodles": NoodlesIcon,
+  "nosebleed": NosebleedIcon,
   "notebook": NotebookIcon,
   "notebook-pen": NotebookPenIcon,
   "notepad-text": NotepadTextIcon,
   "nurse": NurseIcon,
+  "nursery-paint": NurseryPaintIcon,
+  "nursery-setup": NurserySetupIcon,
   "nut": NutIcon,
+  "obstetrician": ObstetricianIcon,
   "octagon": OctagonIcon,
   "octagon-pause": OctagonPauseIcon,
   "octagon-x": OctagonXIcon,
+  "off-shoulder-top": OffShoulderTopIcon,
+  "official-store": OfficialStoreIcon,
   "onesie": OnesieIcon,
+  "online-store": OnlineStoreIcon,
+  "order-cancelled": OrderCancelledIcon,
+  "order-completed": OrderCompletedIcon,
+  "order-details": OrderDetailsIcon,
+  "order-history": OrderHistoryIcon,
+  "order-list": OrderListIcon,
+  "order-note": OrderNoteIcon,
+  "order-packed": OrderPackedIcon,
+  "order-pad": OrderPadIcon,
+  "order-paid": OrderPaidIcon,
+  "order-pending": OrderPendingIcon,
+  "order-tracking": OrderTrackingIcon,
+  "order-update": OrderUpdateIcon,
   "org-chart": OrgChartIcon,
   "otp": OtpIcon,
+  "out-for-delivery": OutForDeliveryIcon,
+  "out-of-stock": OutOfStockIcon,
   "outbox": OutboxIcon,
   "outdent": OutdentIcon,
+  "outfit": OutfitIcon,
   "oven": OvenIcon,
+  "overalls": OverallsIcon,
+  "ovulation-calendar": OvulationCalendarIcon,
+  "ovulation-test": OvulationTestIcon,
   "owl": OwlIcon,
+  "oxford-shoe": OxfordShoeIcon,
   "pacifier": PacifierIcon,
   "package": PackageIcon,
   "package-check": PackageCheckIcon,
@@ -3585,42 +6519,89 @@ export const icons = {
   "package-return": PackageReturnIcon,
   "package-search": PackageSearchIcon,
   "package-x": PackageXIcon,
+  "packing": PackingIcon,
+  "packing-station": PackingStationIcon,
   "paint-bucket": PaintBucketIcon,
   "paint-can": PaintCanIcon,
   "paint-roller": PaintRollerIcon,
   "paintbrush": PaintbrushIcon,
+  "pajamas": PajamasIcon,
   "palette": PaletteIcon,
+  "pallet": PalletIcon,
+  "pallet-jack": PalletJackIcon,
   "palm-tree": PalmTreeIcon,
   "panel-bottom": PanelBottomIcon,
   "panel-left-close": PanelLeftCloseIcon,
   "panel-left-open": PanelLeftOpenIcon,
   "panel-right": PanelRightIcon,
   "panel-top": PanelTopIcon,
+  "panties": PantiesIcon,
+  "pants-on-hanger": PantsOnHangerIcon,
   "paperclip": PaperclipIcon,
+  "parasol": ParasolIcon,
+  "parcel-damaged": ParcelDamagedIcon,
+  "parcel-locker": ParcelLockerIcon,
+  "parcel-missing": ParcelMissingIcon,
+  "parcel-received": ParcelReceivedIcon,
+  "parcel-sent": ParcelSentIcon,
+  "parcel-size": ParcelSizeIcon,
+  "parcel-weight": ParcelWeightIcon,
   "parentheses": ParenthesesIcon,
+  "parka": ParkaIcon,
   "parking": ParkingIcon,
+  "parking-cart": ParkingCartIcon,
+  "parking-ticket": ParkingTicketIcon,
+  "partner-ear-belly": PartnerEarBellyIcon,
+  "party-hat": PartyHatIcon,
   "party-popper": PartyPopperIcon,
   "passkey": PasskeyIcon,
   "passport": PassportIcon,
   "password": PasswordIcon,
+  "pasteurized-milk": PasteurizedMilkIcon,
   "pause": PauseIcon,
   "pause-circle": PauseCircleIcon,
   "paw-print": PawPrintIcon,
+  "pay-at-store": PayAtStoreIcon,
+  "pay-cash": PayCashIcon,
+  "pay-later": PayLaterIcon,
+  "payment-due": PaymentDueIcon,
+  "payment-failed": PaymentFailedIcon,
+  "payment-link": PaymentLinkIcon,
+  "payment-methods": PaymentMethodsIcon,
+  "payment-pending": PaymentPendingIcon,
+  "payment-proof": PaymentProofIcon,
+  "payment-reminder": PaymentReminderIcon,
+  "payment-success": PaymentSuccessIcon,
   "pc-case": PcCaseIcon,
   "pear": PearIcon,
+  "pearl-earrings": PearlEarringsIcon,
+  "pearl-necklace": PearlNecklaceIcon,
+  "peci": PeciIcon,
   "pen-nib": PenNibIcon,
   "pen-tool": PenToolIcon,
   "pencil-case": PencilCaseIcon,
   "pencil-line": PencilLineIcon,
   "pencil-off": PencilOffIcon,
   "pencil-ruler": PencilRulerIcon,
+  "pencil-skirt": PencilSkirtIcon,
   "pentagon": PentagonIcon,
   "percent": PercentIcon,
+  "perfume": PerfumeIcon,
+  "perfume-atomizer": PerfumeAtomizerIcon,
+  "perfume-heart": PerfumeHeartIcon,
+  "perfume-round": PerfumeRoundIcon,
+  "period-calendar": PeriodCalendarIcon,
+  "period-cramps": PeriodCrampsIcon,
+  "period-kit": PeriodKitIcon,
+  "period-late": PeriodLateIcon,
+  "period-reminder": PeriodReminderIcon,
+  "period-tracker": PeriodTrackerIcon,
   "person-cane": PersonCaneIcon,
   "person-cheering": PersonCheeringIcon,
   "person-running": PersonRunningIcon,
   "person-standing": PersonStandingIcon,
   "person-walking": PersonWalkingIcon,
+  "pet-shop": PetShopIcon,
   "petri-dish": PetriDishIcon,
   "pharmacy": PharmacyIcon,
   "phone": PhoneIcon,
@@ -3630,9 +6611,13 @@ export const icons = {
   "phone-missed": PhoneMissedIcon,
   "phone-off": PhoneOffIcon,
   "phone-outgoing": PhoneOutgoingIcon,
+  "photo-review": PhotoReviewIcon,
+  "phototherapy": PhototherapyIcon,
   "pi": PiIcon,
   "piano": PianoIcon,
   "pickaxe": PickaxeIcon,
+  "pickup-in-store": PickupInStoreIcon,
+  "pickup-point": PickupPointIcon,
   "picture-in-picture": PictureInPictureIcon,
   "pie-chart": PieChartIcon,
   "piggy-bank": PiggyBankIcon,
@@ -3644,17 +6629,23 @@ export const icons = {
   "pin": PinIcon,
   "pin-off": PinOffIcon,
   "pinecone": PineconeIcon,
+  "pinned-product": PinnedProductIcon,
   "pinwheel": PinwheelIcon,
   "pipe": PipeIcon,
   "pipette": PipetteIcon,
   "pizza": PizzaIcon,
+  "placenta": PlacentaIcon,
   "plane": PlaneIcon,
   "plane-landing": PlaneLandingIcon,
   "plane-takeoff": PlaneTakeoffIcon,
+  "platform-trolley": PlatformTrolleyIcon,
   "play": PlayIcon,
   "play-circle": PlayCircleIcon,
   "play-mat": PlayMatIcon,
+  "play-tent": PlayTentIcon,
   "playlist": PlaylistIcon,
+  "playpen": PlaypenIcon,
+  "pleated-skirt": PleatedSkirtIcon,
   "pliers": PliersIcon,
   "plug": PlugIcon,
   "plug-zap": PlugZapIcon,
@@ -3663,31 +6654,113 @@ export const icons = {
   "plus-circle": PlusCircleIcon,
   "plus-square": PlusSquareIcon,
   "plush-bunny": PlushBunnyIcon,
+  "plush-elephant": PlushElephantIcon,
+  "plush-lamb": PlushLambIcon,
+  "plush-puppy": PlushPuppyIcon,
+  "pms": PmsIcon,
   "podium": PodiumIcon,
   "polaroid": PolaroidIcon,
   "police-badge": PoliceBadgeIcon,
+  "polo-shirt": PoloShirtIcon,
+  "poncho": PonchoIcon,
   "popcorn": PopcornIcon,
   "popsicle": PopsicleIcon,
+  "popup-tent": PopupTentIcon,
   "portfolio": PortfolioIcon,
   "pos-terminal": PosTerminalIcon,
+  "postpartum-recovery": PostpartumRecoveryIcon,
   "potted-plant": PottedPlantIcon,
   "potty": PottyIcon,
+  "potty-time": PottyTimeIcon,
   "pound": PoundIcon,
+  "pound-a-peg": PoundAPegIcon,
+  "powder-compact": PowderCompactIcon,
   "power": PowerIcon,
   "power-socket": PowerSocketIcon,
+  "pre-order": PreOrderIcon,
+  "pregnancy-announcement": PregnancyAnnouncementIcon,
+  "pregnancy-anxiety": PregnancyAnxietyIcon,
+  "pregnancy-app": PregnancyAppIcon,
+  "pregnancy-brain": PregnancyBrainIcon,
+  "pregnancy-dental": PregnancyDentalIcon,
+  "pregnancy-dizziness": PregnancyDizzinessIcon,
+  "pregnancy-emotional": PregnancyEmotionalIcon,
+  "pregnancy-fatigue": PregnancyFatigueIcon,
+  "pregnancy-glow": PregnancyGlowIcon,
+  "pregnancy-insomnia": PregnancyInsomniaIcon,
+  "pregnancy-journal": PregnancyJournalIcon,
+  "pregnancy-loss": PregnancyLossIcon,
+  "pregnancy-pillow": PregnancyPillowIcon,
+  "pregnancy-safe": PregnancySafeIcon,
+  "pregnancy-sleep": PregnancySleepIcon,
   "pregnancy-test": PregnancyTestIcon,
+  "pregnancy-warning": PregnancyWarningIcon,
+  "pregnancy-week": PregnancyWeekIcon,
   "pregnant": PregnantIcon,
+  "pregnant-add": PregnantAddIcon,
+  "pregnant-avatar": PregnantAvatarIcon,
+  "pregnant-couple": PregnantCoupleIcon,
+  "pregnant-high-risk": PregnantHighRiskIcon,
+  "pregnant-hijab": PregnantHijabIcon,
+  "pregnant-holding-belly": PregnantHoldingBellyIcon,
+  "pregnant-priority": PregnantPriorityIcon,
+  "pregnant-sitting": PregnantSittingIcon,
+  "pregnant-walking": PregnantWalkingIcon,
+  "pregnant-woman": PregnantWomanIcon,
+  "preloved": PrelovedIcon,
+  "premium-store": PremiumStoreIcon,
+  "prenatal-bp": PrenatalBpIcon,
+  "prenatal-care": PrenatalCareIcon,
+  "prenatal-checkup": PrenatalCheckupIcon,
+  "prenatal-class": PrenatalClassIcon,
+  "prenatal-stretch": PrenatalStretchIcon,
+  "prenatal-telehealth": PrenatalTelehealthIcon,
+  "prenatal-vaccine": PrenatalVaccineIcon,
+  "prenatal-vitamin": PrenatalVitaminIcon,
+  "prenatal-yoga": PrenatalYogaIcon,
   "prescription": PrescriptionIcon,
   "presentation": PresentationIcon,
+  "price-checker": PriceCheckerIcon,
+  "price-compare": PriceCompareIcon,
+  "price-drop-alert": PriceDropAlertIcon,
+  "price-list": PriceListIcon,
+  "price-lock": PriceLockIcon,
+  "price-match": PriceMatchIcon,
+  "price-range": PriceRangeIcon,
   "printer": PrinterIcon,
+  "produce-crate": ProduceCrateIcon,
+  "product-barcode": ProductBarcodeIcon,
+  "product-card": ProductCardIcon,
+  "product-chat": ProductChatIcon,
+  "product-collection": ProductCollectionIcon,
+  "product-grid": ProductGridIcon,
+  "product-qna": ProductQnaIcon,
+  "product-ranking": ProductRankingIcon,
+  "product-search": ProductSearchIcon,
+  "product-shelf": ProductShelfIcon,
+  "product-stack": ProductStackIcon,
+  "product-video": ProductVideoIcon,
   "progress-bar": ProgressBarIcon,
   "progress-half": ProgressHalfIcon,
   "progress-quarter": ProgressQuarterIcon,
   "progress-three-quarters": ProgressThreeQuartersIcon,
+  "promo-campaign": PromoCampaignIcon,
+  "promo-code": PromoCodeIcon,
+  "promo-flag": PromoFlagIcon,
+  "promo-flyer": PromoFlyerIcon,
   "protractor": ProtractorIcon,
+  "puffer-jacket": PufferJacketIcon,
+  "puffer-vest": PufferVestIcon,
+  "pull-along-duck": PullAlongDuckIcon,
   "punching-bag": PunchingBagIcon,
   "puzzle": PuzzleIcon,
   "qr-code": QrCodeIcon,
+  "qr-payment": QrPaymentIcon,
+  "qr-stand": QrStandIcon,
+  "queue": QueueIcon,
+  "queue-barrier": QueueBarrierIcon,
+  "queue-ticket": QueueTicketIcon,
+  "quick-view": QuickViewIcon,
   "quiz": QuizIcon,
   "quote": QuoteIcon,
   "rabbit": RabbitIcon,
@@ -3698,14 +6771,33 @@ export const icons = {
   "radiator": RadiatorIcon,
   "radio": RadioIcon,
   "radio-tower": RadioTowerIcon,
+  "raffle-box": RaffleBoxIcon,
+  "rain-boot": RainBootIcon,
   "rainbow": RainbowIcon,
+  "rainbow-baby": RainbowBabyIcon,
+  "raincoat": RaincoatIcon,
+  "raised-fist": RaisedFistIcon,
+  "rate-order": RateOrderIcon,
+  "rating-breakdown": RatingBreakdownIcon,
   "rattle": RattleIcon,
+  "razor": RazorIcon,
+  "read-to-bump": ReadToBumpIcon,
+  "ready-to-ship": ReadyToShipIcon,
   "receipt": ReceiptIcon,
+  "receipt-check": ReceiptCheckIcon,
+  "receipt-dollar": ReceiptDollarIcon,
   "receipt-percent": ReceiptPercentIcon,
+  "receipt-printer": ReceiptPrinterIcon,
   "receipt-refund": ReceiptRefundIcon,
+  "receipt-roll": ReceiptRollIcon,
+  "receipt-x": ReceiptXIcon,
+  "recently-viewed": RecentlyViewedIcon,
   "record": RecordIcon,
+  "red-envelope": RedEnvelopeIcon,
   "redo": RedoIcon,
+  "refer-friend": ReferFriendIcon,
   "refresh": RefreshIcon,
+  "refund": RefundIcon,
   "regex": RegexIcon,
   "remote-control": RemoteControlIcon,
   "remove-formatting": RemoveFormattingIcon,
@@ -3716,17 +6808,37 @@ export const icons = {
   "reply-all": ReplyAllIcon,
   "repo": RepoIcon,
   "report-card": ReportCardIcon,
+  "report-product": ReportProductIcon,
+  "request-pickup": RequestPickupIcon,
+  "reseller": ResellerIcon,
+  "response-time": ResponseTimeIcon,
+  "restock": RestockIcon,
+  "restroom-women": RestroomWomenIcon,
+  "return-period": ReturnPeriodIcon,
+  "return-request": ReturnRequestIcon,
   "review": ReviewIcon,
+  "review-reply": ReviewReplyIcon,
+  "reward-chart": RewardChartIcon,
+  "reward-chest": RewardChestIcon,
+  "reward-coin": RewardCoinIcon,
   "rewind": RewindIcon,
+  "rh-factor": RhFactorIcon,
   "ribbon": RibbonIcon,
+  "ribbon-cutting": RibbonCuttingIcon,
+  "ring-box": RingBoxIcon,
+  "ring-heart": RingHeartIcon,
   "ring-stacker": RingStackerIcon,
   "road": RoadIcon,
   "road-barrier": RoadBarrierIcon,
   "rock": RockIcon,
   "rocket": RocketIcon,
+  "rocking-chair": RockingChairIcon,
   "rocking-horse": RockingHorseIcon,
+  "romper": RomperIcon,
+  "room-temperature": RoomTemperatureIcon,
   "rose": RoseIcon,
   "rotate-square": RotateSquareIcon,
+  "round-brush": RoundBrushIcon,
   "route": RouteIcon,
   "router": RouterIcon,
   "rss": RssIcon,
@@ -3735,36 +6847,61 @@ export const icons = {
   "rug": RugIcon,
   "rugby": RugbyIcon,
   "ruler": RulerIcon,
+  "running-shoe": RunningShoeIcon,
   "rupee": RupeeIcon,
   "rupiah": RupiahIcon,
+  "sack": SackIcon,
+  "safe-fish": SafeFishIcon,
+  "safe-space": SafeSpaceIcon,
   "safety-goggles": SafetyGogglesIcon,
   "safety-pin": SafetyPinIcon,
   "safety-vest": SafetyVestIcon,
   "sailboat": SailboatIcon,
+  "sailor-top": SailorTopIcon,
   "salad": SaladIcon,
   "salary": SalaryIcon,
+  "sale-day": SaleDayIcon,
+  "sale-sign": SaleSignIcon,
+  "sales-growth": SalesGrowthIcon,
+  "salon-chair": SalonChairIcon,
+  "saltine-cracker": SaltineCrackerIcon,
+  "same-day-delivery": SameDayDeliveryIcon,
+  "sand-bucket": SandBucketIcon,
+  "sandal": SandalIcon,
   "sandwich": SandwichIcon,
+  "sanitary-pad": SanitaryPadIcon,
+  "sari": SariIcon,
+  "sarung": SarungIcon,
   "satellite-dish": SatelliteDishIcon,
   "save": SaveIcon,
+  "save-for-later": SaveForLaterIcon,
+  "saved-items": SavedItemsIcon,
   "saw": SawIcon,
   "saw-blade": SawBladeIcon,
   "saxophone": SaxophoneIcon,
   "scaffolding": ScaffoldingIcon,
   "scale": ScaleIcon,
+  "scale-weights": ScaleWeightsIcon,
   "scaling": ScalingIcon,
   "scalpel": ScalpelIcon,
   "scan": ScanIcon,
+  "scan-appointment": ScanAppointmentIcon,
   "scan-barcode": ScanBarcodeIcon,
   "scan-code": ScanCodeIcon,
   "scan-eye": ScanEyeIcon,
   "scan-face": ScanFaceIcon,
   "scan-fingerprint": ScanFingerprintIcon,
+  "scan-product": ScanProductIcon,
+  "scan-tag": ScanTagIcon,
   "scanner": ScannerIcon,
+  "scarf": ScarfIcon,
   "scatter-chart": ScatterChartIcon,
+  "scheduled-delivery": ScheduledDeliveryIcon,
   "school": SchoolIcon,
   "school-bell": SchoolBellIcon,
   "school-bus": SchoolBusIcon,
   "school-desk": SchoolDeskIcon,
+  "school-uniform": SchoolUniformIcon,
   "scissors": ScissorsIcon,
   "scooter": ScooterIcon,
   "scoreboard": ScoreboardIcon,
@@ -3775,23 +6912,46 @@ export const icons = {
   "scroll": ScrollIcon,
   "scroll-text": ScrollTextIcon,
   "sd-card": SdCardIcon,
+  "sea-freight": SeaFreightIcon,
   "search": SearchIcon,
   "search-check": SearchCheckIcon,
+  "search-history": SearchHistoryIcon,
+  "search-image": SearchImageIcon,
   "search-x": SearchXIcon,
   "seat": SeatIcon,
+  "secondhand-tag": SecondhandTagIcon,
+  "secure-payment": SecurePaymentIcon,
+  "security-gate": SecurityGateIcon,
   "security-guard": SecurityGuardIcon,
   "security-key": SecurityKeyIcon,
   "seed": SeedIcon,
+  "seesaw": SeesawIcon,
   "selection": SelectionIcon,
+  "self-care": SelfCareIcon,
+  "self-service-kiosk": SelfServiceKioskIcon,
+  "seller-center": SellerCenterIcon,
+  "seller-level": SellerLevelIcon,
+  "seller-profile": SellerProfileIcon,
+  "seller-score": SellerScoreIcon,
+  "seller-verification": SellerVerificationIcon,
   "send": SendIcon,
+  "send-gift": SendGiftIcon,
   "send-to-back": SendToBackIcon,
+  "sensitive-smell": SensitiveSmellIcon,
+  "serum-dropper": SerumDropperIcon,
   "server": ServerIcon,
   "server-cog": ServerCogIcon,
   "settings": SettingsIcon,
   "settings-code": SettingsCodeIcon,
+  "sewing-machine": SewingMachineIcon,
+  "shampoo": ShampooIcon,
+  "shape-sorter": ShapeSorterIcon,
   "shapes": ShapesIcon,
   "share": ShareIcon,
+  "share-product": ShareProductIcon,
   "share-up": ShareUpIcon,
+  "sheet-mask": SheetMaskIcon,
+  "shelf-label": ShelfLabelIcon,
   "shell": ShellIcon,
   "shield": ShieldIcon,
   "shield-alert": ShieldAlertIcon,
@@ -3805,15 +6965,48 @@ export const icons = {
   "shield-user": ShieldUserIcon,
   "shield-x": ShieldXIcon,
   "ship": ShipIcon,
+  "shipping-address": ShippingAddressIcon,
+  "shipping-fee": ShippingFeeIcon,
+  "shipping-insurance": ShippingInsuranceIcon,
+  "shipping-label": ShippingLabelIcon,
+  "shirt-collar": ShirtCollarIcon,
+  "shirt-dress": ShirtDressIcon,
+  "shirt-on-hanger": ShirtOnHangerIcon,
+  "shoe-box": ShoeBoxIcon,
+  "shoe-rack": ShoeRackIcon,
+  "shoe-repair": ShoeRepairIcon,
+  "shoe-shine": ShoeShineIcon,
+  "shoe-size": ShoeSizeIcon,
+  "shoelace": ShoelaceIcon,
+  "shop-assistant": ShopAssistantIcon,
+  "shop-door": ShopDoorIcon,
+  "shop-door-bell": ShopDoorBellIcon,
+  "shop-now": ShopNowIcon,
+  "shop-window": ShopWindowIcon,
+  "shoppable-post": ShoppablePostIcon,
+  "shopper": ShopperIcon,
+  "shopper-cart": ShopperCartIcon,
+  "shopping-app": ShoppingAppIcon,
+  "shopping-assistant": ShoppingAssistantIcon,
   "shopping-bag": ShoppingBagIcon,
+  "shopping-bags": ShoppingBagsIcon,
   "shopping-basket": ShoppingBasketIcon,
   "shopping-cart": ShoppingCartIcon,
+  "shopping-day": ShoppingDayIcon,
+  "shopping-list": ShoppingListIcon,
+  "shorts": ShortsIcon,
+  "shoulder-bag": ShoulderBagIcon,
   "shovel": ShovelIcon,
   "shower": ShowerIcon,
+  "shower-invite": ShowerInviteIcon,
   "shrub": ShrubIcon,
   "shuffle": ShuffleIcon,
   "sidebar": SidebarIcon,
+  "sidewalk-sign": SidewalkSignIcon,
   "sigma": SigmaIcon,
+  "sign-closed": SignClosedIcon,
+  "sign-hours": SignHoursIcon,
+  "sign-open": SignOpenIcon,
   "signal": SignalIcon,
   "signal-low": SignalLowIcon,
   "signal-medium": SignalMediumIcon,
@@ -3823,16 +7016,47 @@ export const icons = {
   "sink": SinkIcon,
   "sippy-cup": SippyCupIcon,
   "siren": SirenIcon,
+  "sisterhood": SisterhoodIcon,
   "sitemap": SitemapIcon,
+  "size-avocado": SizeAvocadoIcon,
+  "size-banana": SizeBananaIcon,
+  "size-blueberry": SizeBlueberryIcon,
+  "size-coconut": SizeCoconutIcon,
+  "size-eggplant": SizeEggplantIcon,
+  "size-guide": SizeGuideIcon,
+  "size-l": SizeLIcon,
+  "size-lemon": SizeLemonIcon,
+  "size-lime": SizeLimeIcon,
+  "size-m": SizeMIcon,
+  "size-mango": SizeMangoIcon,
+  "size-melon": SizeMelonIcon,
+  "size-pineapple": SizePineappleIcon,
+  "size-poppy-seed": SizePoppySeedIcon,
+  "size-raspberry": SizeRaspberryIcon,
+  "size-s": SizeSIcon,
+  "size-watermelon": SizeWatermelonIcon,
+  "size-xl": SizeXlIcon,
+  "size-xs": SizeXsIcon,
   "skateboard": SkateboardIcon,
   "ski": SkiIcon,
+  "skin-to-skin": SkinToSkinIcon,
+  "skincare-set": SkincareSetIcon,
   "skip-back": SkipBackIcon,
   "skip-forward": SkipForwardIcon,
+  "skirt": SkirtIcon,
   "skull": SkullIcon,
   "sled": SledIcon,
   "sledgehammer": SledgehammerIcon,
+  "sleep-goal": SleepGoalIcon,
+  "sleep-log": SleepLogIcon,
+  "sleep-mask": SleepMaskIcon,
+  "sleep-monitor": SleepMonitorIcon,
+  "sleep-sack": SleepSackIcon,
+  "sleeping-sign": SleepingSignIcon,
   "slice": SliceIcon,
+  "slide-sandal": SlideSandalIcon,
   "sliders": SlidersIcon,
+  "slippers": SlippersIcon,
   "smart-lock": SmartLockIcon,
   "smart-speaker": SmartSpeakerIcon,
   "smartphone": SmartphoneIcon,
@@ -3842,27 +7066,39 @@ export const icons = {
   "smile": SmileIcon,
   "smile-plus": SmilePlusIcon,
   "smoke-detector": SmokeDetectorIcon,
+  "snack-cup": SnackCupIcon,
   "snail": SnailIcon,
   "sneaker": SneakerIcon,
   "snowboard": SnowboardIcon,
   "snowflake": SnowflakeIcon,
   "snowman": SnowmanIcon,
   "socket-wrench": SocketWrenchIcon,
+  "socks": SocksIcon,
   "soda": SodaIcon,
   "sofa": SofaIcon,
+  "soft-book": SoftBookIcon,
   "sort-asc": SortAscIcon,
   "sort-desc": SortDescIcon,
+  "sort-price": SortPriceIcon,
   "soup": SoupIcon,
+  "spa-stones": SpaStonesIcon,
+  "spa-towels": SpaTowelsIcon,
   "space": SpaceIcon,
   "sparkle": SparkleIcon,
   "sparkles": SparklesIcon,
   "speaker": SpeakerIcon,
   "spell-check": SpellCheckIcon,
+  "sperm-analysis": SpermAnalysisIcon,
+  "sperm-cell": SpermCellIcon,
   "spider": SpiderIcon,
+  "spin-wheel": SpinWheelIcon,
   "spinning-top": SpinningTopIcon,
   "spirit-level": SpiritLevelIcon,
   "spline": SplineIcon,
   "spline-chart": SplineChartIcon,
+  "split-shipment": SplitShipmentIcon,
+  "sponsored-ad": SponsoredAdIcon,
+  "spoon-feeding": SpoonFeedingIcon,
   "spray-bottle": SprayBottleIcon,
   "spray-can": SprayCanIcon,
   "sprout": SproutIcon,
@@ -3874,41 +7110,83 @@ export const icons = {
   "square-play": SquarePlayIcon,
   "square-root": SquareRootIcon,
   "square-terminal": SquareTerminalIcon,
+  "stacking-cups": StackingCupsIcon,
   "stadium": StadiumIcon,
   "stairs": StairsIcon,
   "stamp": StampIcon,
+  "stamp-card": StampCardIcon,
   "star": StarIcon,
   "star-half": StarHalfIcon,
+  "star-projector": StarProjectorIcon,
+  "star-rating": StarRatingIcon,
+  "star-seller": StarSellerIcon,
   "stethoscope": StethoscopeIcon,
   "sticker": StickerIcon,
   "sticky-note": StickyNoteIcon,
+  "stock-alert": StockAlertIcon,
+  "stock-clerk": StockClerkIcon,
+  "stock-full": StockFullIcon,
+  "stock-in": StockInIcon,
+  "stock-low": StockLowIcon,
+  "stock-out": StockOutIcon,
+  "stock-transfer": StockTransferIcon,
   "stop": StopIcon,
   "stop-circle": StopCircleIcon,
+  "storage-rack": StorageRackIcon,
   "store": StoreIcon,
+  "store-chat": StoreChatIcon,
+  "store-directory": StoreDirectoryIcon,
+  "store-favorite": StoreFavoriteIcon,
+  "store-followers": StoreFollowersIcon,
+  "store-hours": StoreHoursIcon,
+  "store-rating": StoreRatingIcon,
+  "store-sale": StoreSaleIcon,
+  "store-search": StoreSearchIcon,
+  "store-shutter": StoreShutterIcon,
+  "store-vacation": StoreVacationIcon,
+  "store-wifi": StoreWifiIcon,
+  "storefront": StorefrontIcon,
+  "strappy-heel": StrappyHeelIcon,
+  "straw-cup": StrawCupIcon,
   "strawberry": StrawberryIcon,
+  "stretch-marks": StretchMarksIcon,
   "strikethrough": StrikethroughIcon,
+  "striped-tee": StripedTeeIcon,
   "stroke-width": StrokeWidthIcon,
   "stroller": StrollerIcon,
   "student": StudentIcon,
   "student-card": StudentCardIcon,
   "subscript": SubscriptIcon,
   "subtitles": SubtitlesIcon,
+  "suit": SuitIcon,
   "suitcase-rolling": SuitcaseRollingIcon,
   "sun": SunIcon,
   "sun-dim": SunDimIcon,
+  "sun-hat": SunHatIcon,
   "sun-moon": SunMoonIcon,
+  "sundress": SundressIcon,
   "sunflower": SunflowerIcon,
   "sunglasses": SunglassesIcon,
   "sunrise": SunriseIcon,
+  "sunscreen": SunscreenIcon,
   "sunset": SunsetIcon,
+  "supermarket": SupermarketIcon,
   "superscript": SuperscriptIcon,
   "support-agent": SupportAgentIcon,
   "surfboard": SurfboardIcon,
   "sushi": SushiIcon,
+  "suspenders": SuspendersIcon,
   "swaddle": SwaddleIcon,
   "swatch-book": SwatchBookIcon,
+  "sweater": SweaterIcon,
+  "sweater-vest": SweaterVestIcon,
+  "sweatshirt": SweatshirtIcon,
+  "swim-trunks": SwimTrunksIcon,
   "swimming": SwimmingIcon,
+  "swimsuit": SwimsuitIcon,
+  "swollen-feet": SwollenFeetIcon,
   "syringe": SyringeIcon,
+  "t-shirt": TShirtIcon,
   "table": TableIcon,
   "table-of-contents": TableOfContentsIcon,
   "table-tennis": TableTennisIcon,
@@ -3917,9 +7195,20 @@ export const icons = {
   "tablets": TabletsIcon,
   "taco": TacoIcon,
   "tag": TagIcon,
+  "tag-arrow-down": TagArrowDownIcon,
+  "tag-arrow-up": TagArrowUpIcon,
+  "tag-check": TagCheckIcon,
+  "tag-dollar": TagDollarIcon,
+  "tag-heart": TagHeartIcon,
   "tag-percent": TagPercentIcon,
+  "tag-plus": TagPlusIcon,
+  "tag-star": TagStarIcon,
   "tags": TagsIcon,
+  "tailor-tape": TailorTapeIcon,
   "tambourine": TambourineIcon,
+  "tampon": TamponIcon,
+  "tank-top": TankTopIcon,
+  "tap-to-pay": TapToPayIcon,
   "tape-measure": TapeMeasureIcon,
   "target": TargetIcon,
   "taxi": TaxiIcon,
@@ -3932,6 +7221,10 @@ export const icons = {
   "tennis-racket": TennisRacketIcon,
   "tent": TentIcon,
   "terminal": TerminalIcon,
+  "test-digital": TestDigitalIcon,
+  "test-negative": TestNegativeIcon,
+  "test-positive": TestPositiveIcon,
+  "test-results": TestResultsIcon,
   "test-tube": TestTubeIcon,
   "text-box": TextBoxIcon,
   "text-color": TextColorIcon,
@@ -3949,25 +7242,51 @@ export const icons = {
   "thermometer-snowflake": ThermometerSnowflakeIcon,
   "thermometer-sun": ThermometerSunIcon,
   "thermostat": ThermostatIcon,
+  "thimble": ThimbleIcon,
+  "this-side-up": ThisSideUpIcon,
+  "thobe": ThobeIcon,
+  "thread-spool": ThreadSpoolIcon,
   "thumbs-down": ThumbsDownIcon,
   "thumbs-up": ThumbsUpIcon,
+  "tiara": TiaraIcon,
   "ticket": TicketIcon,
   "ticket-music": TicketMusicIcon,
   "ticket-percent": TicketPercentIcon,
+  "tights": TightsIcon,
   "timer": TimerIcon,
   "timer-off": TimerOffIcon,
   "timetable": TimetableIcon,
+  "tip-jar": TipJarIcon,
   "toaster": ToasterIcon,
+  "toddler": ToddlerIcon,
+  "toddler-bed": ToddlerBedIcon,
   "toggle-left": ToggleLeftIcon,
   "toggle-right": ToggleRightIcon,
   "toilet": ToiletIcon,
+  "toner": TonerIcon,
   "toolbox": ToolboxIcon,
   "tooth": ToothIcon,
+  "top-hat": TopHatIcon,
+  "top-up": TopUpIcon,
   "tornado": TornadoIcon,
   "touchpad": TouchpadIcon,
   "towel-rack": TowelRackIcon,
   "toy-ball": ToyBallIcon,
   "toy-blocks": ToyBlocksIcon,
+  "toy-brick": ToyBrickIcon,
+  "toy-car": ToyCarIcon,
+  "toy-chest": ToyChestIcon,
+  "toy-dino": ToyDinoIcon,
+  "toy-giraffe": ToyGiraffeIcon,
+  "toy-phone": ToyPhoneIcon,
+  "toy-robot": ToyRobotIcon,
+  "toy-slide": ToySlideIcon,
+  "toy-train": ToyTrainIcon,
+  "toy-wagon": ToyWagonIcon,
+  "track-pants": TrackPantsIcon,
+  "tracking-map": TrackingMapIcon,
+  "tracking-number": TrackingNumberIcon,
+  "tracking-timeline": TrackingTimelineIcon,
   "traffic-cone": TrafficConeIcon,
   "traffic-light": TrafficLightIcon,
   "train": TrainIcon,
@@ -3979,32 +7298,67 @@ export const icons = {
   "tree-pine": TreePineIcon,
   "treemap": TreemapIcon,
   "trees": TreesIcon,
+  "trench-coat": TrenchCoatIcon,
+  "trending": TrendingIcon,
   "trending-down": TrendingDownIcon,
+  "trending-search": TrendingSearchIcon,
   "trending-up": TrendingUpIcon,
   "triangle": TriangleIcon,
+  "tricycle": TricycleIcon,
+  "trifold-mirror": TrifoldMirrorIcon,
+  "triplets-womb": TripletsWombIcon,
+  "trolley-bay": TrolleyBayIcon,
   "trophy": TrophyIcon,
+  "trousers": TrousersIcon,
   "trowel": TrowelIcon,
   "truck": TruckIcon,
   "truck-check": TruckCheckIcon,
   "truck-fast": TruckFastIcon,
+  "truck-return": TruckReturnIcon,
   "trumpet": TrumpetIcon,
+  "tshirt-check": TshirtCheckIcon,
+  "tshirt-heart": TshirtHeartIcon,
+  "tshirt-plus": TshirtPlusIcon,
+  "tshirt-sparkle": TshirtSparkleIcon,
+  "tshirt-x": TshirtXIcon,
   "tsunami": TsunamiIcon,
   "tulip": TulipIcon,
+  "tummy-time": TummyTimeIcon,
   "tuning-fork": TuningForkIcon,
   "turntable": TurntableIcon,
   "turtle": TurtleIcon,
+  "turtleneck": TurtleneckIcon,
+  "tutu": TutuIcon,
+  "tuxedo": TuxedoIcon,
   "tv": TvIcon,
+  "tweezers": TweezersIcon,
+  "twins": TwinsIcon,
+  "twins-womb": TwinsWombIcon,
   "two-factor": TwoFactorIcon,
+  "two-women": TwoWomenIcon,
   "type": TypeIcon,
   "ultrasound": UltrasoundIcon,
+  "ultrasound-frame": UltrasoundFrameIcon,
+  "ultrasound-gel": UltrasoundGelIcon,
+  "ultrasound-heart": UltrasoundHeartIcon,
+  "ultrasound-printout": UltrasoundPrintoutIcon,
+  "ultrasound-screen": UltrasoundScreenIcon,
+  "ultrasound-video": UltrasoundVideoIcon,
+  "umbilical-cord": UmbilicalCordIcon,
   "umbrella": UmbrellaIcon,
   "umbrella-rain": UmbrellaRainIcon,
+  "umbrella-stall": UmbrellaStallIcon,
+  "umbrella-stroller": UmbrellaStrollerIcon,
+  "unboxing": UnboxingIcon,
   "underline": UnderlineIcon,
   "undo": UndoIcon,
   "ungroup": UngroupIcon,
+  "uniform-shirt": UniformShirtIcon,
   "unlink": UnlinkIcon,
   "unlock": UnlockIcon,
   "upload": UploadIcon,
+  "urine-dipstick": UrineDipstickIcon,
+  "urine-sample": UrineSampleIcon,
   "usb": UsbIcon,
   "usb-drive": UsbDriveIcon,
   "user": UserIcon,
@@ -4040,20 +7394,32 @@ export const icons = {
   "user-x": UserXIcon,
   "users": UsersIcon,
   "utensils": UtensilsIcon,
+  "uterus": UterusIcon,
   "utility-knife": UtilityKnifeIcon,
+  "v-neck-tee": VNeckTeeIcon,
+  "vaccine-schedule": VaccineScheduleIcon,
   "vacuum": VacuumIcon,
+  "vanity-mirror": VanityMirrorIcon,
   "variable": VariableIcon,
+  "varsity-jacket": VarsityJacketIcon,
   "vault": VaultIcon,
   "vector-square": VectorSquareIcon,
+  "vending-machine": VendingMachineIcon,
   "venetian-mask": VenetianMaskIcon,
   "versions": VersionsIcon,
   "vial": VialIcon,
   "video": VideoIcon,
   "video-off": VideoOffIcon,
   "video-plus": VideoPlusIcon,
+  "video-review": VideoReviewIcon,
+  "view-360": View360Icon,
   "vinyl": VinylIcon,
   "violin": ViolinIcon,
+  "vip-member": VipMemberIcon,
+  "virtual-account": VirtualAccountIcon,
+  "virtual-try-on": VirtualTryOnIcon,
   "virus": VirusIcon,
+  "voice-search": VoiceSearchIcon,
   "voicemail": VoicemailIcon,
   "volcano": VolcanoIcon,
   "volleyball": VolleyballIcon,
@@ -4064,22 +7430,38 @@ export const icons = {
   "volume-off": VolumeOffIcon,
   "volume-plus": VolumePlusIcon,
   "volume-x": VolumeXIcon,
+  "voucher": VoucherIcon,
+  "voucher-expiring": VoucherExpiringIcon,
+  "vouchers": VouchersIcon,
   "vr-headset": VrHeadsetIcon,
+  "waist-size": WaistSizeIcon,
+  "waistcoat": WaistcoatIcon,
   "walkie-talkie": WalkieTalkieIcon,
   "wallet": WalletIcon,
   "wallet-cards": WalletCardsIcon,
   "wand": WandIcon,
   "wardrobe": WardrobeIcon,
   "warehouse": WarehouseIcon,
+  "warranty": WarrantyIcon,
+  "wash-baby-clothes": WashBabyClothesIcon,
+  "wash-produce": WashProduceIcon,
   "washing-machine": WashingMachineIcon,
   "watch": WatchIcon,
+  "water-birth": WaterBirthIcon,
+  "water-breaking": WaterBreakingIcon,
+  "water-intake": WaterIntakeIcon,
   "waterfall-chart": WaterfallChartIcon,
   "watermelon": WatermelonIcon,
   "waves": WavesIcon,
   "waving-hand": WavingHandIcon,
+  "waybill": WaybillIcon,
   "weather-vane": WeatherVaneIcon,
+  "web-shop": WebShopIcon,
   "webcam": WebcamIcon,
   "webhook": WebhookIcon,
+  "wedding-rings": WeddingRingsIcon,
+  "wedge-heel": WedgeHeelIcon,
+  "weight-gain": WeightGainIcon,
   "weight-plate": WeightPlateIcon,
   "weight-scale": WeightScaleIcon,
   "whale": WhaleIcon,
@@ -4087,31 +7469,105 @@ export const icons = {
   "wheelbarrow": WheelbarrowIcon,
   "wheelchair": WheelchairIcon,
   "whistle": WhistleIcon,
+  "white-noise": WhiteNoiseIcon,
+  "wide-leg-pants": WideLegPantsIcon,
   "widget": WidgetIcon,
   "wifi": WifiIcon,
   "wifi-lock": WifiLockIcon,
   "wifi-off": WifiOffIcon,
   "wind": WindIcon,
+  "windbreaker": WindbreakerIcon,
   "window": WindowIcon,
   "windsock": WindsockIcon,
   "wine": WineIcon,
+  "winter-boot": WinterBootIcon,
   "wireframe": WireframeIcon,
+  "wishlist": WishlistIcon,
+  "woman": WomanIcon,
+  "woman-artist": WomanArtistIcon,
+  "woman-celebrating": WomanCelebratingIcon,
+  "woman-champion": WomanChampionIcon,
+  "woman-chat": WomanChatIcon,
+  "woman-check": WomanCheckIcon,
+  "woman-chef": WomanChefIcon,
+  "woman-circle": WomanCircleIcon,
+  "woman-coder": WomanCoderIcon,
+  "woman-cog": WomanCogIcon,
+  "woman-curly-hair": WomanCurlyHairIcon,
+  "woman-cycling": WomanCyclingIcon,
+  "woman-dancing": WomanDancingIcon,
+  "woman-doctor": WomanDoctorIcon,
+  "woman-driver": WomanDriverIcon,
+  "woman-engineer": WomanEngineerIcon,
+  "woman-face": WomanFaceIcon,
+  "woman-farmer": WomanFarmerIcon,
+  "woman-figure": WomanFigureIcon,
+  "woman-gardener": WomanGardenerIcon,
+  "woman-glasses": WomanGlassesIcon,
+  "woman-graduate": WomanGraduateIcon,
+  "woman-headache": WomanHeadacheIcon,
+  "woman-heart": WomanHeartIcon,
+  "woman-hijab": WomanHijabIcon,
+  "woman-hiking": WomanHikingIcon,
+  "woman-idea": WomanIdeaIcon,
+  "woman-laptop": WomanLaptopIcon,
+  "woman-leader": WomanLeaderIcon,
+  "woman-long-hair": WomanLongHairIcon,
+  "woman-mechanic": WomanMechanicIcon,
+  "woman-meditating": WomanMeditatingIcon,
+  "woman-minus": WomanMinusIcon,
+  "woman-musician": WomanMusicianIcon,
+  "woman-phone": WomanPhoneIcon,
+  "woman-photographer": WomanPhotographerIcon,
+  "woman-plus": WomanPlusIcon,
+  "woman-police": WomanPoliceIcon,
+  "woman-ponytail": WomanPonytailIcon,
+  "woman-profile": WomanProfileIcon,
+  "woman-reading": WomanReadingIcon,
+  "woman-running": WomanRunningIcon,
+  "woman-scientist": WomanScientistIcon,
+  "woman-search": WomanSearchIcon,
+  "woman-shopping": WomanShoppingIcon,
+  "woman-speaker": WomanSpeakerIcon,
+  "woman-star": WomanStarIcon,
+  "woman-teacher": WomanTeacherIcon,
+  "woman-tennis": WomanTennisIcon,
+  "woman-thinking": WomanThinkingIcon,
+  "woman-traveler": WomanTravelerIcon,
+  "woman-vote": WomanVoteIcon,
+  "woman-walking": WomanWalkingIcon,
+  "woman-weightlifting": WomanWeightliftingIcon,
+  "woman-wheelchair": WomanWheelchairIcon,
+  "woman-writing": WomanWritingIcon,
+  "woman-x": WomanXIcon,
+  "woman-yoga": WomanYogaIcon,
+  "women-group": WomenGroupIcon,
+  "women-safety": WomenSafetyIcon,
+  "women-wellness": WomenWellnessIcon,
+  "womens-clinic": WomensClinicIcon,
+  "womens-day": WomensDayIcon,
   "won": WonIcon,
   "work-gloves": WorkGlovesIcon,
   "workflow": WorkflowIcon,
+  "wrap-dress": WrapDressIcon,
   "wrap-text": WrapTextIcon,
   "wrench": WrenchIcon,
+  "write-review": WriteReviewIcon,
   "x": XIcon,
   "x-circle": XCircleIcon,
   "x-ray": XRayIcon,
   "x-square": XSquareIcon,
   "xylophone": XylophoneIcon,
+  "yarn-ball": YarnBallIcon,
   "yen": YenIcon,
   "yoga-mat": YogaMatIcon,
+  "yogurt-cup": YogurtCupIcon,
   "zap": ZapIcon,
   "zap-off": ZapOffIcon,
+  "zip-hoodie": ZipHoodieIcon,
   "zoom-in": ZoomInIcon,
   "zoom-out": ZoomOutIcon,
+  "zygote": ZygoteIcon,
 } as const;
 
 export type IconName = keyof typeof icons;

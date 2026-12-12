@@ -1,7 +1,8 @@
 {
   "actions": 51,
-  "baby": 50,
-  "commerce": 50,
+  "baby": 210,
+  "clothing": 210,
+  "commerce": 208,
   "communication": 51,
   "construction": 51,
   "dashboard": 50,
@@ -15,15 +16,18 @@
   "general": 51,
   "health": 51,
   "household": 52,
+  "marketplace": 211,
   "media": 50,
   "music": 51,
   "nature": 50,
   "navigation": 52,
   "people": 50,
+  "pregnancy": 209,
   "security": 52,
   "sports": 50,
   "status": 50,
   "text": 51,
   "travel": 51,
-  "weather": 50
+  "weather": 50,
+  "women": 204
 }

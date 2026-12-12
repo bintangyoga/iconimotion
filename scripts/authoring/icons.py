@@ -346,6 +346,28 @@ exec(open(os.path.join(os.path.dirname(__file__), 'icons_round5.py')).read())
 for _r6 in sorted(os.listdir(os.path.join(os.path.dirname(__file__), 'round6'))):
     if _r6.endswith('.py'):
         exec(open(os.path.join(os.path.dirname(__file__), 'round6', _r6)).read())
+# Round 7: the big categories (commerce, marketplace, clothing, women, baby,
+# pregnancy) taken to 200+ icons each, one file per category and part.
+# R7_ONLY=<file name> loads just that file (handy while drawing).
+_r7_dir = os.path.join(os.path.dirname(__file__), 'round7')
+_r7_before = set(I)
+_r7_owner = {}
+_r7_icon = icon
+
+
+def icon(name, accent, *nodes, cat):  # noqa: F811
+    if name in _r7_before:
+        raise SystemExit(f"round7: '{name}' already exists in the set; pick another name")
+    if name in _r7_owner:
+        raise SystemExit(f"round7: '{name}' is defined twice ({_r7_owner[name]} and {_r7_file})")
+    _r7_owner[name] = _r7_file
+    _r7_icon(name, accent, *nodes, cat=cat)
+
+
+for _r7_file in sorted(os.listdir(_r7_dir)) if os.path.isdir(_r7_dir) else []:
+    if _r7_file.endswith('.py') and os.environ.get('R7_ONLY', _r7_file) == _r7_file:
+        exec(open(os.path.join(_r7_dir, _r7_file)).read())
+icon = _r7_icon
 
 
 def pascal(n):
@@ -371,7 +393,7 @@ RECAT = {
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geom import classify  # noqa: E402
 
-only = set(sys.argv[2:])
+only = set(sys.argv[2:]) or (set(_r7_owner) if os.environ.get('R7_ONLY') else set())
 for name, (accent, nodes, cat) in I.items():
     if only and name not in only:
         continue

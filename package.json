@@ -1,6 +1,6 @@
 {
   "name": "iconimotion",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Animated SVG icon library for React: outline, duotone and filled icons that draw in and play a hover accent with pure CSS, no animation runtime. Themeable with props, a provider or CSS variables.",
   "license": "MIT",
   "type": "module",
@@ -47,6 +47,16 @@
       "require": {
         "types": "./dist/baby.d.cts",
         "default": "./dist/baby.cjs"
+      }
+    },
+    "./clothing": {
+      "import": {
+        "types": "./dist/clothing.d.ts",
+        "default": "./dist/clothing.js"
+      },
+      "require": {
+        "types": "./dist/clothing.d.cts",
+        "default": "./dist/clothing.cjs"
       }
     },
     "./commerce": {
@@ -189,6 +199,16 @@
         "default": "./dist/household.cjs"
       }
     },
+    "./marketplace": {
+      "import": {
+        "types": "./dist/marketplace.d.ts",
+        "default": "./dist/marketplace.js"
+      },
+      "require": {
+        "types": "./dist/marketplace.d.cts",
+        "default": "./dist/marketplace.cjs"
+      }
+    },
     "./media": {
       "import": {
         "types": "./dist/media.d.ts",
@@ -237,6 +257,16 @@
       "require": {
         "types": "./dist/people.d.cts",
         "default": "./dist/people.cjs"
+      }
+    },
+    "./pregnancy": {
+      "import": {
+        "types": "./dist/pregnancy.d.ts",
+        "default": "./dist/pregnancy.js"
+      },
+      "require": {
+        "types": "./dist/pregnancy.d.cts",
+        "default": "./dist/pregnancy.cjs"
       }
     },
     "./security": {
@@ -297,6 +327,16 @@
       "require": {
         "types": "./dist/weather.d.cts",
         "default": "./dist/weather.cjs"
+      }
+    },
+    "./women": {
+      "import": {
+        "types": "./dist/women.d.ts",
+        "default": "./dist/women.js"
+      },
+      "require": {
+        "types": "./dist/women.d.cts",
+        "default": "./dist/women.cjs"
       }
     },
     "./styles.css": "./dist/styles.css",
@@ -382,6 +422,9 @@
       "baby": [
         "./dist/baby.d.ts"
       ],
+      "clothing": [
+        "./dist/clothing.d.ts"
+      ],
       "commerce": [
         "./dist/commerce.d.ts"
       ],
@@ -424,6 +467,9 @@
       "household": [
         "./dist/household.d.ts"
       ],
+      "marketplace": [
+        "./dist/marketplace.d.ts"
+      ],
       "media": [
         "./dist/media.d.ts"
       ],
@@ -438,6 +484,9 @@
       ],
       "people": [
         "./dist/people.d.ts"
+      ],
+      "pregnancy": [
+        "./dist/pregnancy.d.ts"
       ],
       "security": [
         "./dist/security.d.ts"
@@ -456,6 +505,9 @@
       ],
       "weather": [
         "./dist/weather.d.ts"
+      ],
+      "women": [
+        "./dist/women.d.ts"
       ]
     }
   }

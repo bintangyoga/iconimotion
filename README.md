@@ -4,10 +4,10 @@
 
 iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
-- 1,369 icons in 27 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
+- 2,521 icons in 31 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)
 - Colour, size, stroke width, line cap / join, fill, timing and easing are all configurable
-- Pure CSS and SVG animation, no animation runtime. About 125 kB gzipped for all 1,369 icons; one icon costs about 4.5 kB
+- Pure CSS and SVG animation, no animation runtime. About 270 kB gzipped for all 2,521 icons; one icon costs about 4.5 kB
 - Respects `prefers-reduced-motion`, works with server rendering, React 18 and 19
 
 ## Install
@@ -39,7 +39,7 @@ import { IconiMotionProvider } from "iconimotion/core";
 - `iconimotion/core` has the provider, `createIcon` and the styles, without any icons.
 - `iconimotion` still exports everything, so existing imports keep working.
 
-All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 9 kB gzipped from `iconimotion/sports`, about 115 kB from `iconimotion`).
+All entry points share one runtime, so a provider imported from `iconimotion` or `iconimotion/core` themes icons imported from any category. Production bundlers already tree-shake the main entry down to the icons you use; category paths help most in dev servers, CommonJS and bundlers without tree-shaking (one sports icon without tree-shaking: about 9 kB gzipped from `iconimotion/sports`, about 250 kB from `iconimotion`).
 
 Icons inside a `button`, `a`, `label`, `summary`, `[role=button]` or any element with `data-im-group` play their accent when that parent is hovered or focused, so you get the motion without extra wiring.
 
@@ -49,6 +49,12 @@ Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders
 
 | Category (import path `iconimotion/<category>`) | Count | Examples |
 |---|---|---|
+| marketplace | 211 | online-store, add-listing, voucher, flash-sale-timer, live-shopping, star-seller, order-tracking, waybill, courier-motorbike, cash-on-delivery, pay-later, refund, return-request, buyer-protection |
+| clothing | 210 | t-shirt, button-shirt, dress, long-pants, jeans, skirt, hoodie, blazer, kebaya, batik-shirt, sarung, running-shoe, peci, sewing-machine, care-wash, size-m |
+| baby | 210 | baby-bottle, pacifier, stroller, crib, breastfeeding, breast-pump, bath-time, diaper-change, baby-vaccine, growth-chart, nap-time, first-steps, toy-train, playpen |
+| pregnancy | 209 | test-positive, ultrasound-screen, fetus-in-womb, due-date, kick-counter, pregnant-woman, pregnant-hijab, morning-sickness, no-alcohol, size-avocado, prenatal-vitamin, hospital-bag, labor, postpartum-recovery |
+| commerce | 208 | storefront, shopping-cart, shopping-bag, basket-check, tag-percent, receipt-check, cash-drawer, cashier, deli-scale, stock-low, pallet, gift-wrap, vending-machine, warehouse |
+| women | 204 | woman, woman-hijab, female-symbol, sanitary-pad, menstrual-cup, period-tracker, lipstick, eyeshadow-palette, hair-dryer, necklace, diamond-ring, handbag, high-heel, perfume |
 | devices | 52 | monitor, smartphone, laptop, wifi, bluetooth, battery, printer, keyboard, cpu, router, earbuds, usb-drive, drone |
 | files | 52 | file, file-plus, folder-open, cloud-upload, cloud-download, save, file-spreadsheet, file-lock, folder-search, sticky-note |
 | household | 52 | sofa, lamp, fan, bathtub, shower, washing-machine, fridge, oven, faucet, door, window, potted-plant, armchair, toilet, microwave, kettle |
@@ -63,8 +69,6 @@ Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders
 | music | 51 | guitar, piano, drum, trumpet, mic-vocal, vinyl, cassette, metronome, audio-waveform, radio, music-note, playlist, violin, saxophone, turntable, clef-treble |
 | text | 51 | bold, italic, underline, type, align-left, align-center, heading-1, strikethrough, list-ordered, pilcrow |
 | travel | 51 | plane, car, bus, train, map, compass, luggage, bed, fuel, plane-takeoff, passport, hotel, sailboat |
-| baby | 50 | baby-bottle, pacifier, stroller, crib, rattle, baby, onesie, teddy-bear, toy-blocks, footprints, bib, rubber-duck, diaper, high-chair, baby-monitor, car-seat |
-| commerce | 50 | shopping-cart, package, package-check, truck, store, ticket, qr-code, barcode, warehouse, gift-card, cash-register, truck-fast |
 | dashboard | 50 | bar-chart, line-chart, pie-chart, donut-chart, candlestick, gauge, kanban, table, database, kpi-card, funnel-chart, radar-chart, heatmap |
 | design | 50 | palette, paintbrush, pipette, crop, eraser, contrast, blend, wand, sparkles, pen-tool, paint-bucket, artboard, boolean-union |
 | developer | 50 | git-branch, git-commit, git-merge, git-pull-request, git-fork, braces, variable, regex, function-square, binary, workflow, cloud-code, git-compare, webhook, container, bot |
