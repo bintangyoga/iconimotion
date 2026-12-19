@@ -5,3 +5,8 @@ playground-dist
 site/dist
 site/.ssr
 __pycache__/
+
+# Rahasia lokal: jangan pernah di-commit
+.env*
+!.env.example
+.dev.vars
