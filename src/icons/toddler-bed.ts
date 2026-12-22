@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const ToddlerBedIcon = /* @__PURE__ */ createIcon({
   name: "toddler-bed",
   category: "baby",
-  accent: "pulse",
+  accent: "lift",
   nodes: [
     { d: "M3.5 20.5V9a2 2 0 0 1 4 0v11.5", shape: "solid" },
     { d: "M20.5 12L20.5 20.5" },

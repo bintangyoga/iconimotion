@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CableIcon = /* @__PURE__ */ createIcon({
   name: "cable",
   category: "devices",
-  accent: "wiggle",
+  accent: "redraw",
   nodes: [
     { d: "M4.5 6H8a1.5 1.5 0 0 1 1.5 1.5V9.5a1.5 1.5 0 0 1 -1.5 1.5H4.5a1.5 1.5 0 0 1 -1.5 -1.5V7.5a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
     { d: "M4.75 3L4.75 6" },

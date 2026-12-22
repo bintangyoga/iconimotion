@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SquareDashedIcon = /* @__PURE__ */ createIcon({
   name: "square-dashed",
   category: "status",
-  accent: "spin",
+  accent: "redraw",
   nodes: [
     { d: "M3.5 7.5L3.5 5.5Q3.5 3.5 5.5 3.5L7.5 3.5" },
     { d: "M16.5 3.5L18.5 3.5Q20.5 3.5 20.5 5.5L20.5 7.5" },

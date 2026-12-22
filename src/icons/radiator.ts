@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const RadiatorIcon = /* @__PURE__ */ createIcon({
   name: "radiator",
   category: "household",
-  accent: "lift",
+  accent: "rise",
   nodes: [
     { d: "M5.5 9.5H18.5a2 2 0 0 1 2 2V17.5a2 2 0 0 1 -2 2H5.5a2 2 0 0 1 -2 -2V11.5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M7.75 9.5L7.75 19.5", shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CloudSunIcon = /* @__PURE__ */ createIcon({
   name: "cloud-sun",
   category: "weather",
-  accent: "cog",
+  accent: "nudge-up",
   nodes: [
     { d: "M8.73 12.49A3.5 3.5 0 1 1 12 9.01", accent: true },
     { d: "M3 9L1.5 9", accent: true },

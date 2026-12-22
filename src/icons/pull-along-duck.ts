@@ -11,7 +11,7 @@ export const PullAlongDuckIcon = /* @__PURE__ */ createIcon({
     { d: "M8.29 7.19L7.74 7.39Q7.35 7.54 7.74 7.69L8.92 8.16Q9.31 8.31 9.29 7.89L9.26 7.26Q9.24 6.84 8.85 6.99Z", shape: "solid" },
     { d: "M11 17.25a1.75 1.75 0 1 1 0 3.5a1.75 1.75 0 1 1 0 -3.5", shape: "solid" },
     { d: "M17.5 17.25a1.75 1.75 0 1 1 0 3.5a1.75 1.75 0 1 1 0 -3.5", shape: "solid" },
-    { d: "M7.25 13.5C5 14.5 4 17 3.5 19.5", accent: true },
-    { d: "M3.5 18.9a1.1 1.1 0 1 1 0 2.2a1.1 1.1 0 1 1 0 -2.2", accent: true, filled: true, shape: "solid" },
+    { d: "M7.25 13.5C5 14.5 4 17 3.5 19.5" },
+    { d: "M3.5 18.9a1.1 1.1 0 1 1 0 2.2a1.1 1.1 0 1 1 0 -2.2", filled: true, shape: "solid" },
   ],
 });

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BrushCupIcon = /* @__PURE__ */ createIcon({
   name: "brush-cup",
   category: "women",
-  accent: "swing",
+  accent: "sway",
   nodes: [
     { d: "M9 12.75H15a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H9a2.5 2.5 0 0 1 -2.5 -2.5V15.25a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M6.5 15.5L17.5 15.5", shape: "cut" },

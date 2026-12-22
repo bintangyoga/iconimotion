@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const VialIcon = /* @__PURE__ */ createIcon({
   name: "vial",
   category: "health",
-  accent: "tilt",
+  accent: "rise",
   nodes: [
     { d: "M10 3H14a1 1 0 0 1 1 1V5.5a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1Z", shape: "inset" },
     { d: "M9.5 8H14.5a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H9.5a2.5 2.5 0 0 1 -2.5 -2.5V10.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },

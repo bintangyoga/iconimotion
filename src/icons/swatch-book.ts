@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SwatchBookIcon = /* @__PURE__ */ createIcon({
   name: "swatch-book",
   category: "design",
-  accent: "lift",
+  accent: "tilt",
   nodes: [
     { d: "M11 16.5a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z", shape: "solid" },
     { d: "M7 16.5h.01", shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CompressionSocksIcon = /* @__PURE__ */ createIcon({
   name: "compression-socks",
   category: "pregnancy",
-  accent: "pulse",
+  accent: "press",
   nodes: [
     { d: "M8.5 3h5v10.5l4.25 2.6a2.4 2.4 0 0 1-1.25 4.4H11a2.5 2.5 0 0 1-2.5-2.5Z", shape: "solid" },
     { d: "M8.5 6.5L13.5 6.5", shape: "cut" },

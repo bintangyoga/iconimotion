@@ -4,6 +4,7 @@ export const BedIcon = /* @__PURE__ */ createIcon({
   name: "bed",
   category: "travel",
   accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M3.5 5L3.5 19.5" },
     { d: "M3.5 15.5h17v4" },

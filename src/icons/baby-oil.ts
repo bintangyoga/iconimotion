@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BabyOilIcon = /* @__PURE__ */ createIcon({
   name: "baby-oil",
   category: "baby",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M11 9H13a4.5 4.5 0 0 1 4.5 4.5V16a4.5 4.5 0 0 1 -4.5 4.5H11a4.5 4.5 0 0 1 -4.5 -4.5V13.5a4.5 4.5 0 0 1 4.5 -4.5Z", shape: "solid" },
     { d: "M10.75 6.5H13.25a0.75 0.75 0 0 1 0.75 0.75V8.25a0.75 0.75 0 0 1 -0.75 0.75H10.75a0.75 0.75 0 0 1 -0.75 -0.75V7.25a0.75 0.75 0 0 1 0.75 -0.75Z", shape: "solid" },

@@ -4,6 +4,7 @@ export const PeriodLateIcon = /* @__PURE__ */ createIcon({
   name: "period-late",
   category: "women",
   accent: "hand",
+  pivot: [17, 17],
   nodes: [
     { d: "M12 20.5L8.27 20.5Q6.5 20.5 5.25 19.25L5.25 19.25Q4 18 4 16.23L4 10.45Q4 8.5 5.25 7L5.25 7Q6.5 5.5 8.45 5.5L15.55 5.5Q17.5 5.5 18.75 7L19.04 7.35Q20 8.5 20 10L20 11.5" },
     { d: "M4 10L12 10" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BubbleWandIcon = /* @__PURE__ */ createIcon({
   name: "bubble-wand",
   category: "baby",
-  accent: "lift",
+  accent: "rise",
   nodes: [
     { d: "M4 20.5L9.5 15" },
     { d: "M11.75 9.5a3.25 3.25 0 1 1 0 6.5a3.25 3.25 0 1 1 0 -6.5", shape: "solid" },

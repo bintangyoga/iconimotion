@@ -9,9 +9,9 @@ export const DenimShortsIcon = /* @__PURE__ */ createIcon({
     { d: "M6.5 6.75L17.5 6.75", shape: "cut" },
     { d: "M9.5 6.75c0 1.75-1 2.75-2.9 3", shape: "cut" },
     { d: "M14.5 6.75c0 1.75 1 2.75 2.9 3", shape: "cut" },
-    { d: "M6.25 17L6.25 18.75", accent: true },
-    { d: "M8.75 17L8.75 18.75", accent: true },
-    { d: "M15.25 17L15.25 18.75", accent: true },
-    { d: "M17.75 17L17.75 18.75", accent: true },
+    { d: "M6.25 17L6.25 18.75" },
+    { d: "M8.75 17L8.75 18.75" },
+    { d: "M15.25 17L15.25 18.75" },
+    { d: "M17.75 17L17.75 18.75" },
   ],
 });

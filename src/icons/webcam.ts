@@ -4,6 +4,7 @@ export const WebcamIcon = /* @__PURE__ */ createIcon({
   name: "webcam",
   category: "devices",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M12 3a6.5 6.5 0 1 1 0 13a6.5 6.5 0 1 1 0 -13", shape: "solid" },
     { d: "M12 16L12 20.5" },

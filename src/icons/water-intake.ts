@@ -4,6 +4,7 @@ export const WaterIntakeIcon = /* @__PURE__ */ createIcon({
   name: "water-intake",
   category: "pregnancy",
   accent: "wiggle",
+  amplitude: 2.2,
   nodes: [
     { d: "M11 2.5H13a1 1 0 0 1 1 1V3.75a1 1 0 0 1 -1 1H11a1 1 0 0 1 -1 -1V3.5a1 1 0 0 1 1 -1Z", shape: "solid" },
     { d: "M9.5 4.75h5v1.1c1.7.6 2.5 1.7 2.5 3.4V19a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19V9.25c0-1.7.8-2.8 2.5-3.4Z", shape: "solid" },

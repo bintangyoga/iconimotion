@@ -10,6 +10,6 @@ export const BusStopIcon = /* @__PURE__ */ createIcon({
     { d: "M6 17.5L6 20" },
     { d: "M10 17.5L10 20" },
     { d: "M17.5 10.5L17.5 21" },
-    { d: "M17.5 3.25a3.25 3.25 0 1 1 0 6.5a3.25 3.25 0 1 1 0 -6.5", accent: true, shape: "solid" },
+    { d: "M17.5 3.25a3.25 3.25 0 1 1 0 6.5a3.25 3.25 0 1 1 0 -6.5", shape: "solid" },
   ],
 });

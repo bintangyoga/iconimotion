@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PlushElephantIcon = /* @__PURE__ */ createIcon({
   name: "plush-elephant",
   category: "baby",
-  accent: "wiggle",
+  accent: "swing",
   nodes: [
     { d: "M12.5 6.5H15.5a5 5 0 0 1 5 5V12a5 5 0 0 1 -5 5H12.5a5 5 0 0 1 -5 -5V11.5a5 5 0 0 1 5 -5Z", shape: "solid" },
     { d: "M12.25 8a2.25 2.75 0 1 1 0 5.5a2.25 2.75 0 1 1 0 -5.5", shape: "cut" },

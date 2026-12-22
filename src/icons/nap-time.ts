@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const NapTimeIcon = /* @__PURE__ */ createIcon({
   name: "nap-time",
   category: "baby",
-  accent: "hand",
+  accent: "rise",
   nodes: [
     { d: "M10 6.5a7 7 0 1 1 0 14a7 7 0 1 1 0 -14", shape: "solid" },
     { d: "M10 9.5L10 12.9Q10 13.5 10.51 13.82L12.75 15.25", shape: "cut" },

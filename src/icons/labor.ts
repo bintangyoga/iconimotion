@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const LaborIcon = /* @__PURE__ */ createIcon({
   name: "labor",
   category: "pregnancy",
-  accent: "wiggle",
+  accent: "pulse",
   nodes: [
     { d: "M8.5 2.5A2.25 2.25 0 1 1 8.5 7A2.25 2.25 0 1 1 8.5 2.5", shape: "solid" },
     { d: "M6 3A1 1 0 1 1 6 5A1 1 0 1 1 6 3", shape: "solid" },

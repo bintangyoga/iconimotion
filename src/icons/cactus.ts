@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CactusIcon = /* @__PURE__ */ createIcon({
   name: "cactus",
   category: "nature",
-  accent: "wiggle",
+  accent: "sway",
   nodes: [
     { d: "M9.5 20.5V5.5a2.5 2.5 0 0 1 5 0v15", shape: "solid" },
     { d: "M9.5 14H7a2.5 2.5 0 0 1-2.5-2.5V9a1.25 1.25 0 0 1 2.5 0v2.5h2.5" },

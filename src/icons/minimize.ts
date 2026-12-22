@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const MinimizeIcon = /* @__PURE__ */ createIcon({
   name: "minimize",
   category: "dashboard",
-  accent: "pulse",
+  accent: "press",
   nodes: [
     { d: "M9 4L9 7Q9 9 7 9L4 9" },
     { d: "M15 4L15 7Q15 9 17 9L20 9" },

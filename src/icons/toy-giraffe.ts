@@ -12,7 +12,7 @@ export const ToyGiraffeIcon = /* @__PURE__ */ createIcon({
     { d: "M11.25 14.25h.01", shape: "cut" },
     { d: "M14.25 9.25h.01", shape: "cut" },
     { d: "M5 12.5L3.25 15" },
-    { d: "M6.75 17L6.75 20.5", accent: true },
-    { d: "M12.75 17L12.75 20.5", accent: true },
+    { d: "M6.75 17L6.75 20.5" },
+    { d: "M12.75 17L12.75 20.5" },
   ],
 });

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const DeliScaleIcon = /* @__PURE__ */ createIcon({
   name: "deli-scale",
   category: "commerce",
-  accent: "bounce",
+  accent: "nudge-down",
   nodes: [
     { d: "M4 10.5H13.5a1 1 0 0 1 1 1V11.5a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1V11.5a1 1 0 0 1 1 -1Z", accent: true, shape: "solid" },
     { d: "M8.75 12.5L8.75 14.5" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BreastPumpIcon = /* @__PURE__ */ createIcon({
   name: "breast-pump",
   category: "baby",
-  accent: "tilt",
+  accent: "sway",
   nodes: [
     { d: "M13 12H16a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H13a2.5 2.5 0 0 1 -2.5 -2.5V14.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M12.75 15.5L14.5 15.5", shape: "cut" },

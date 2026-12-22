@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GitCompareIcon = /* @__PURE__ */ createIcon({
   name: "git-compare",
   category: "developer",
-  accent: "pulse",
+  accent: "redraw",
   nodes: [
     { d: "M6 3.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0 -4.5", shape: "solid" },
     { d: "M18 15.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0 -4.5", shape: "solid" },

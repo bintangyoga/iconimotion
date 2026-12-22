@@ -3,7 +3,10 @@ import type { AccentName } from "./core/accents";
 
 /** When an icon animates. Combine several with an array, e.g. `["mount", "hover"]`. */
 export type Trigger =
-  /** Accent plays while the icon, or an interactive parent (button, link, `[data-im-group]`), is hovered. */
+  /**
+   * Accent plays when the pointer enters the icon or an interactive parent (button, link,
+   * `[data-im-group]`), and on tap on touch screens. It always finishes, also when the pointer leaves.
+   */
   | "hover"
   /** Accent plays when the icon, or an interactive parent, gets keyboard focus. */
   | "focus"
@@ -71,13 +74,13 @@ export interface IconOptions {
   accent?: AccentName;
   /** Entrance duration. CSS: `--im-duration`. Default 450ms. */
   duration?: Time;
-  /** Accent duration. CSS: `--im-accent-duration`. Default: same as `duration`. */
+  /** Accent duration. CSS: `--im-accent-duration`. Default: tuned per accent, from 460ms (`blink`) to 1300ms (`sway`). */
   accentDuration?: Time;
   /** Delay before the entrance. CSS: `--im-delay`. Default 0. */
   delay?: Time;
   /** Delay between strokes while drawing. CSS: `--im-stagger`. Default 70ms. */
   stagger?: Time;
-  /** Easing preset or any CSS easing. CSS: `--im-easing`. Default `elegant`. */
+  /** Entrance easing: a preset or any CSS easing. CSS: `--im-easing`. Default `elegant`. Accents have their own curves. */
   easing?: EasingPreset | (string & {});
   /** Default `user`. */
   reducedMotion?: ReducedMotion;
@@ -103,8 +106,11 @@ export type IconComponent = React.ForwardRefExoticComponent<
 export interface IconNode {
   /** SVG path data. Use paths only (no circle / rect) so every stroke can be drawn in. */
   d: string;
-  /** This stroke moves with the accent. If no node sets it, the whole icon moves. Keep accent nodes next to each other. */
-  accent?: boolean;
+  /**
+   * This stroke moves with the accent. If no node sets it, the whole icon moves. Keep accent nodes next to
+   * each other. Different numbers make neighbours move as separate pieces, e.g. `1` and `2` for two bags.
+   */
+  accent?: boolean | number;
   /** This shape takes the `fill` option. */
   fillable?: boolean;
   /** This shape is always filled with the icon colour, in every variant. */
@@ -126,5 +132,9 @@ export interface IconDefinition {
   category?: string;
   /** The micro-motion this icon plays on hover / focus / active. */
   accent: AccentName;
+  /** Point the accent turns or scales around, `[x, y]` on the 24 × 24 grid. Default: set by the accent, from the moving strokes. */
+  pivot?: [number, number];
+  /** Multiplies the accent's travel, angle or scale. Raise it for small parts. Default 1. Full turns ignore it. */
+  amplitude?: number;
   nodes: IconNode[];
 }

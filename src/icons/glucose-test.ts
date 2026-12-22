@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GlucoseTestIcon = /* @__PURE__ */ createIcon({
   name: "glucose-test",
   category: "pregnancy",
-  accent: "nudge-down",
+  accent: "fall",
   nodes: [
     { d: "M7 8.5H12a3 3 0 0 1 3 3V18.5a3 3 0 0 1 -3 3H7a3 3 0 0 1 -3 -3V11.5a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M7.75 11H11.25a1.25 1.25 0 0 1 1.25 1.25V13.75a1.25 1.25 0 0 1 -1.25 1.25H7.75a1.25 1.25 0 0 1 -1.25 -1.25V12.25a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "cut" },

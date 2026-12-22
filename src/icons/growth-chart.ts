@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GrowthChartIcon = /* @__PURE__ */ createIcon({
   name: "growth-chart",
   category: "baby",
-  accent: "pop",
+  accent: "redraw",
   nodes: [
     { d: "M3.5 3.5L3.5 18.5Q3.5 20.5 5.5 20.5L20.5 20.5" },
     { d: "M7 13c4-1 8-3.5 12.5-8.5" },

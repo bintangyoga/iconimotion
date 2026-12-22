@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const BombIcon = /* @__PURE__ */ createIcon({
   name: "bomb",
   category: "general",
-  accent: "wiggle",
+  accent: "pulse",
+  amplitude: 2.5,
   nodes: [
     { d: "M10 8a6.5 6.5 0 1 1 0 13a6.5 6.5 0 1 1 0 -13", shape: "solid" },
     { d: "M14.6 9.9L16 8.5" },

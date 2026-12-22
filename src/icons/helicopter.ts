@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const HelicopterIcon = /* @__PURE__ */ createIcon({
   name: "helicopter",
   category: "travel",
-  accent: "lift",
+  accent: "flip-x",
   nodes: [
     { d: "M8 9.5H11.5a3.5 3.5 0 0 1 3.5 3.5V13a3.5 3.5 0 0 1 -3.5 3.5H8a3.5 3.5 0 0 1 -3.5 -3.5V13a3.5 3.5 0 0 1 3.5 -3.5Z", shape: "solid" },
     { d: "M15 12.5L20.5 11" },

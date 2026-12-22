@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BrushIcon = /* @__PURE__ */ createIcon({
   name: "brush",
   category: "design",
-  accent: "tilt",
+  accent: "swing",
   nodes: [
     { d: "M12 2.5H12a1.5 1.5 0 0 1 1.5 1.5V8a1.5 1.5 0 0 1 -1.5 1.5H12a1.5 1.5 0 0 1 -1.5 -1.5V4a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
     { d: "M8 9.5H16a1 1 0 0 1 1 1V12a1 1 0 0 1 -1 1H8a1 1 0 0 1 -1 -1V10.5a1 1 0 0 1 1 -1Z", shape: "solid" },

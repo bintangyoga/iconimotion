@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const HealthyPlateIcon = /* @__PURE__ */ createIcon({
   name: "healthy-plate",
   category: "pregnancy",
-  accent: "turn",
+  accent: "wiggle",
+  amplitude: 4,
   nodes: [
     { d: "M13 4.5a7.5 7.5 0 1 1 0 15a7.5 7.5 0 1 1 0 -15", shape: "solid" },
     { d: "M13 7.25a4.75 4.75 0 1 1 0 9.5a4.75 4.75 0 1 1 0 -9.5", shape: "cut" },

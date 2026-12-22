@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const RadioIcon = /* @__PURE__ */ createIcon({
   name: "radio",
   category: "music",
-  accent: "swing",
+  accent: "tilt",
+  pivot: [7, 8.5],
   nodes: [
     { d: "M5.5 8.5H18.5a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H5.5a2.5 2.5 0 0 1 -2.5 -2.5V11a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M8.5 11.75a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0 -5.5", shape: "cut" },

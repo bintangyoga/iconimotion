@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CompareProductsIcon = /* @__PURE__ */ createIcon({
   name: "compare-products",
   category: "marketplace",
-  accent: "nudge-right",
+  accent: "pulse",
   nodes: [
     { d: "M4.5 3H8.5a2 2 0 0 1 2 2V11.5a2 2 0 0 1 -2 2H4.5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M5 10.5L8 10.5", shape: "cut" },

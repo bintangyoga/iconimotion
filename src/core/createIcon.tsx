@@ -1,6 +1,7 @@
 import * as React from "react";
 import type { IconComponent, IconDefinition, IconNode, IconProps, Time, Trigger } from "../types";
 import { defined, useIconDefaults } from "./context";
+import { play, watch } from "./play";
 import { DEFAULTS, EASINGS, injectStyles } from "./styles";
 
 const DEFAULT_TRIGGER: Trigger[] = ["hover", "focus"];
@@ -12,17 +13,28 @@ const toEasing = (v: string) => (v in EASINGS ? EASINGS[v as keyof typeof EASING
 const useIsomorphicInsertionEffect =
   typeof window === "undefined" ? () => {} : (React.useInsertionEffect ?? React.useLayoutEffect);
 
-/** Groups consecutive accent nodes, so a multi-stroke accent moves as one piece. */
-function segment(nodes: IconNode[]): { accent: boolean; nodes: { node: IconNode; index: number }[] }[] {
+type Segment = { accent: boolean | number; nodes: { node: IconNode; index: number }[] };
+
+/** Groups consecutive nodes with the same `accent`, so a multi-stroke accent moves as one piece. */
+function segment(nodes: IconNode[]): Segment[] {
   const anyAccent = nodes.some((n) => n.accent);
-  const out: { accent: boolean; nodes: { node: IconNode; index: number }[] }[] = [];
+  const out: Segment[] = [];
   nodes.forEach((node, index) => {
-    const accent = anyAccent ? Boolean(node.accent) : true;
+    const accent = anyAccent ? node.accent || false : true;
     const last = out[out.length - 1];
     if (last && last.accent === accent) last.nodes.push({ node, index });
     else out.push({ accent, nodes: [{ node, index }] });
   });
   return out;
+}
+
+/** The icon's own pivot and amplitude, as variables on its accent groups. */
+function motionStyle({ pivot, amplitude }: IconDefinition): React.CSSProperties | undefined {
+  if (!pivot && amplitude === undefined) return undefined;
+  return {
+    ...(pivot && { "--_imb": "view-box", "--_imo": `${pivot[0]}px ${pivot[1]}px` }),
+    ...(amplitude !== undefined && { "--_ima": amplitude }),
+  } as React.CSSProperties;
 }
 
 const kebabToPascal = (name: string) =>
@@ -43,6 +55,7 @@ export function createIcon(definition: IconDefinition): IconComponent {
   const segments = segment(definition.nodes);
   const lastIndex = definition.nodes.length - 1;
   const hasCuts = definition.nodes.some(cutsOut);
+  const ownMotion = motionStyle(definition);
 
   const Icon = React.forwardRef<SVGSVGElement, IconProps>(function Icon(props, forwardedRef) {
     const inherited = useIconDefaults();
@@ -82,6 +95,21 @@ export function createIcon(definition: IconDefinition): IconComponent {
       if (shouldInject !== false) injectStyles(nonce);
     }, [shouldInject, nonce]);
 
+    const localRef = React.useRef<SVGSVGElement | null>(null);
+
+    React.useEffect(() => {
+      if (localRef.current) watch(localRef.current.ownerDocument);
+    }, []);
+
+    // Also plays on `active`, so a short-lived state still finishes the motion.
+    React.useEffect(() => {
+      if (active && localRef.current) play(localRef.current);
+    }, [active]);
+
+    const accentName = accent ?? definition.accent;
+    // Pivot and amplitude are tuned for the icon's own accent, not for an override.
+    const groupStyle = accentName === definition.accent ? ownMotion : undefined;
+
     const filled = variant === "filled";
     const duotone = variant === "duotone";
     const maskId = `im${React.useId().replace(/[^\w-]/g, "")}`;
@@ -94,7 +122,6 @@ export function createIcon(definition: IconDefinition): IconComponent {
     const wantsInView = has("inView") && entranceStyle !== "none";
     const playOnce = once !== false;
 
-    const localRef = React.useRef<SVGSVGElement | null>(null);
     const setRef = React.useCallback(
       (el: SVGSVGElement | null) => {
         localRef.current = el;
@@ -167,7 +194,8 @@ export function createIcon(definition: IconDefinition): IconComponent {
       const j = inAccent ? accentIndex++ : undefined;
       const nodeStyle = { "--im-i": index, ...(j === undefined ? null : { "--im-j": j }) } as React.CSSProperties;
       if (filled && isBody(node)) {
-        return <path key={index} d={node.d} className="im-s" vectorEffect={vectorEffect} />;
+        const order = j && accentName === "redraw" ? ({ "--im-j": j } as React.CSSProperties) : undefined;
+        return <path key={index} d={node.d} className="im-s" vectorEffect={vectorEffect} style={order} />;
       }
       if (filled && cutsOut(node)) {
         // Drawn in the mask; kept here unpainted so the accent group keeps the same box.
@@ -217,7 +245,7 @@ export function createIcon(definition: IconDefinition): IconComponent {
 
     const body = segments.map((seg, i) =>
       seg.accent ? (
-        <g key={i} className="im-a">
+        <g key={i} className="im-a" style={groupStyle}>
           {seg.nodes.map((n) => renderNode(n, true))}
         </g>
       ) : (
@@ -245,7 +273,7 @@ export function createIcon(definition: IconDefinition): IconComponent {
         style={{ ...vars, ...style } as React.CSSProperties}
         data-im-icon={definition.name}
         data-im-variant={variant && variant !== "outline" ? variant : undefined}
-        data-im-accent={accent ?? definition.accent}
+        data-im-accent={accentName}
         data-im-entrance={entranceStyle}
         data-im-enter={entering ? "" : undefined}
         data-im-wait={waiting ? "" : undefined}
@@ -263,7 +291,7 @@ export function createIcon(definition: IconDefinition): IconComponent {
               <rect x="-4" y="-4" width="32" height="32" fill="#fff" stroke="none" />
               {segments.map((seg, i) =>
                 seg.accent ? (
-                  <g key={i} className="im-a">
+                  <g key={i} className="im-a" style={groupStyle}>
                     {seg.nodes.map((n) => renderMaskNode(n, true))}
                   </g>
                 ) : (

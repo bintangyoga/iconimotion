@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BottleNippleIcon = /* @__PURE__ */ createIcon({
   name: "bottle-nipple",
   category: "baby",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M8 15.5C8 13.5 9.25 12.25 10.5 11.5L10.5 9A1.5 1.5 0 0 1 13.5 9L13.5 11.5C14.75 12.25 16 13.5 16 15.5Z", shape: "solid" },
     { d: "M6.75 15.5H17.25a1.75 1.75 0 0 1 1.75 1.75V18.75a1.75 1.75 0 0 1 -1.75 1.75H6.75a1.75 1.75 0 0 1 -1.75 -1.75V17.25a1.75 1.75 0 0 1 1.75 -1.75Z", shape: "solid" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const NailLampIcon = /* @__PURE__ */ createIcon({
   name: "nail-lamp",
   category: "women",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M3 20.5V14a9 9 0 0 1 18 0v6.5h-3.5v-4a5.5 5.5 0 0 0-11 0v4Z", shape: "solid" },
     { d: "M10.25 8L13.75 8", shape: "cut" },

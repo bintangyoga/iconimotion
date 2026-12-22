@@ -10,6 +10,6 @@ export const RaincoatIcon = /* @__PURE__ */ createIcon({
     { d: "M12 11.5h.01", shape: "cut" },
     { d: "M12 15h.01", shape: "cut" },
     { d: "M12 18.5h.01", shape: "cut" },
-    { d: "M15 13c.9 1.2 1.4 2 1.4 2.6a1.4 1.4 0 0 1-2.8 0c0-.6.5-1.4 1.4-2.6Z", accent: true, shape: "cut" },
+    { d: "M15 13c.9 1.2 1.4 2 1.4 2.6a1.4 1.4 0 0 1-2.8 0c0-.6.5-1.4 1.4-2.6Z", shape: "cut" },
   ],
 });

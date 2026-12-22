@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const WomanTennisIcon = /* @__PURE__ */ createIcon({
   name: "woman-tennis",
   category: "women",
-  accent: "swing",
+  accent: "tilt",
+  pivot: [13.75, 10.25],
   nodes: [
     { d: "M9 2.75a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "solid" },
     { d: "M7.2 3.9c-1.2-.4-2.5 0-3.2 1" },

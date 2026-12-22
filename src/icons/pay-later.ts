@@ -4,6 +4,7 @@ export const PayLaterIcon = /* @__PURE__ */ createIcon({
   name: "pay-later",
   category: "marketplace",
   accent: "hand",
+  pivot: [17.25, 17.25],
   nodes: [
     { d: "M10.5 14.5H5A2.5 2.5 0 0 1 2.5 12V7A2.5 2.5 0 0 1 5 4.5h9A2.5 2.5 0 0 1 16.5 7v4" },
     { d: "M2.5 8.25L16.5 8.25" },

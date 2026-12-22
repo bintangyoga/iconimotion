@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const ServerCogIcon = /* @__PURE__ */ createIcon({
   name: "server-cog",
   category: "developer",
-  accent: "cog",
+  accent: "turn",
+  pivot: [16.9, 16.9],
   nodes: [
     { d: "M6 3.5H18a2.5 2.5 0 0 1 2.5 2.5V7.5a2.5 2.5 0 0 1 -2.5 2.5H6a2.5 2.5 0 0 1 -2.5 -2.5V6a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M7.5 6.75h.01", shape: "cut" },

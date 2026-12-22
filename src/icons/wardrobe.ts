@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const WardrobeIcon = /* @__PURE__ */ createIcon({
   name: "wardrobe",
   category: "household",
-  accent: "wiggle",
+  accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M6.5 3H17.5a2 2 0 0 1 2 2V17.5a2 2 0 0 1 -2 2H6.5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M12 3L12 19.5", shape: "cut" },

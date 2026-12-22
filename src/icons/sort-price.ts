@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SortPriceIcon = /* @__PURE__ */ createIcon({
   name: "sort-price",
   category: "marketplace",
-  accent: "nudge-up",
+  accent: "pulse",
   nodes: [
     { d: "M6 4L6 20", accent: true },
     { d: "M3.5 6.5L4.94 5.06Q6 4 7.06 5.06L8.5 6.5", accent: true },

@@ -4,6 +4,7 @@ export const ExcavatorIcon = /* @__PURE__ */ createIcon({
   name: "excavator",
   category: "construction",
   accent: "tilt",
+  pivot: [12.5, 11],
   nodes: [
     { d: "M4.75 16H12.75a2.25 2.25 0 0 1 2.25 2.25V18.25a2.25 2.25 0 0 1 -2.25 2.25H4.75a2.25 2.25 0 0 1 -2.25 -2.25V18.25a2.25 2.25 0 0 1 2.25 -2.25Z", shape: "solid" },
     { d: "M5 18.25h.01", shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SirenIcon = /* @__PURE__ */ createIcon({
   name: "siren",
   category: "security",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M7 18v-5.5a5 5 0 0 1 10 0V18", shape: "solid" },
     { d: "M12 13L12 18", shape: "cut" },

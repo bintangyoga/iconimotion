@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BaseballIcon = /* @__PURE__ */ createIcon({
   name: "baseball",
   category: "sports",
-  accent: "tilt",
+  accent: "bounce",
   nodes: [
     { d: "M19.2 3.4a1.8 1.8 0 0 1 1.4 1.4c.2.9-.3 1.7-1 2.4l-7.8 7.8-2.4-2.4 7.8-7.8c.6-.6 1.2-1.4 2-1.4Z", shape: "solid" },
     { d: "M9.8 13.8L5 18.6" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TonerIcon = /* @__PURE__ */ createIcon({
   name: "toner",
   category: "women",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M11.46 8.83L10.31 10.47A2 2 125 0 1 7.53 10.96L3.43 8.09A2 2 125 0 1 2.94 5.3L4.09 3.67A2 2 125 0 1 6.87 3.17L10.97 6.04A2 2 125 0 1 11.46 8.83Z", shape: "solid" },
     { d: "M13.57 10.61L12.71 11.84A0.75 0.75 125 0 1 11.67 12.02L10.64 11.31A0.75 0.75 125 0 1 10.46 10.26L11.32 9.03A0.75 0.75 125 0 1 12.36 8.85L13.39 9.57A0.75 0.75 125 0 1 13.57 10.61Z", shape: "solid" },

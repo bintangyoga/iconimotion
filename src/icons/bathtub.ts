@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BathtubIcon = /* @__PURE__ */ createIcon({
   name: "bathtub",
   category: "household",
-  accent: "bounce",
+  accent: "rise",
   nodes: [
     { d: "M3 12h18v2.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z", shape: "solid" },
     { d: "M5.5 12V6a2.5 2.5 0 0 1 5 0v.5" },

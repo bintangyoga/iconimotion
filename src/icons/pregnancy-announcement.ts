@@ -4,6 +4,7 @@ export const PregnancyAnnouncementIcon = /* @__PURE__ */ createIcon({
   name: "pregnancy-announcement",
   category: "pregnancy",
   accent: "wiggle",
+  amplitude: 2.5,
   nodes: [
     { d: "M3.53 11.86L3.53 15.14A1.23 1.23 0 0 0 4.76 16.37L6.4 16.37L14.19 20.06L14.19 6.94L6.4 10.63L4.76 10.63A1.23 1.23 0 0 0 3.53 11.86Z", shape: "solid" },
     { d: "M6.81 16.37L7.63 19.65L9.68 19.65L9.02 16.86" },

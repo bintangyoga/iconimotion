@@ -2,12 +2,12 @@
 
 [![npm](https://img.shields.io/npm/v/iconimotion)](https://www.npmjs.com/package/iconimotion) [![license](https://img.shields.io/npm/l/iconimotion)](LICENSE) · [Browse all icons and try them live](https://iconimotion.bintangyoga.dev) · [Compare with Lucide and Heroicons](https://iconimotion.bintangyoga.dev/alternatives)
 
-iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
+iconimotion is a free, MIT-licensed animated icon library for React 18 and 19, in outline, duotone and filled. The motion is quiet on purpose: strokes draw in with a long, soft ease-out, and each icon has one small accent (an arrow nudges, a bell swings, a heart beats) that plays on hover, tap, focus or when you say so. Every visual detail is themeable from props, a provider or plain CSS variables.
 
 - 2,521 icons in 31 categories on one 24 × 24 grid with softly rounded corners, plus `createIcon` for your own
 - Three variants for every icon: `outline` (default), `duotone` (outline over a soft tint) and `filled` (solid shapes with cut-out details)
 - Colour, size, stroke width, line cap / join, fill, timing and easing are all configurable
-- Pure CSS and SVG animation, no animation runtime. About 270 kB gzipped for all 2,521 icons; one icon costs about 4.5 kB
+- Pure CSS and SVG animation, no animation runtime. About 270 kB gzipped for all 2,521 icons; one icon costs about 5.7 kB
 - Respects `prefers-reduced-motion`, works with server rendering, React 18 and 19
 
 ## Install
@@ -98,15 +98,15 @@ Need an icon by name (from data or a CMS)? `<IconiMotion name="bell" />` renders
 | `absoluteStrokeWidth` | `false` | Same on-screen thickness at any size |
 | `strokeLinecap` / `strokeLinejoin` | `round` | |
 | `fill` | `none` | For fillable shapes: heart, star, sparkle |
-| `trigger` | `["hover", "focus"]` | `hover`, `focus`, `mount`, `inView`, `loop`, `none`, or an array |
+| `trigger` | `["hover", "focus"]` | `hover` (and tap on touch screens), `focus`, `mount`, `inView`, `loop`, `none`, or an array |
 | `active` | | Plays the accent while `true` (e.g. "liked", "copied") |
 | `entrance` | `draw` | `draw`, `fade` or `none`, for `mount` / `inView`. Filled icons fade in where outline draws |
-| `accent` | per icon | Override: `nudge-right`, `swing`, `wiggle`, `beat`, `pop`, `turn`, `cog`, `spin`, `bounce`, `needle`, `flip`, `redraw`, `none`, ... (see `ACCENT_NAMES`) |
+| `accent` | per icon | Override: `nudge-right`, `swing`, `wiggle`, `beat`, `pop`, `turn`, `cog`, `spin`, `bounce`, `needle`, `flip`, `sway`, `shake`, `press`, `open`, `fall`, `rise`, `glow`, `redraw`, `none`, ... (see `ACCENT_NAMES`) |
 | `duration` | `450` | Entrance, ms or CSS time |
-| `accentDuration` | `duration` | |
+| `accentDuration` | per accent | From 460 ms (`blink`) to 1300 ms (`sway`), tuned so each motion stays smooth |
 | `delay` | `0` | Before the entrance |
 | `stagger` | `70` | Between strokes while drawing |
-| `easing` | `elegant` | `elegant`, `smooth`, `snappy`, `linear` or any CSS easing |
+| `easing` | `elegant` | Entrance: `elegant`, `smooth`, `snappy`, `linear` or any CSS easing. Accents have their own curves |
 | `reducedMotion` | `user` | `user`, `always`, `never` |
 | `once` | `true` | For `inView`: play only the first time |
 | `title` | | Accessible name. Without it the icon is `aria-hidden` |
@@ -124,6 +124,10 @@ Every other SVG prop (`className`, `style`, `onClick`, `ref`, ...) passes throug
 ```
 
 All three keep the same accents. In `filled`, details such as a card's stripe or a chart's bars are cut out with an SVG mask that moves with the accent, so they stay see-through on any background. Letters, arrows and thin lines stay as strokes in every variant.
+
+### How accents play
+
+An accent starts when the pointer enters the icon or an interactive parent (`a`, `button`, `label`, `[data-im-group]`, ...), and always plays to its end, also when the pointer has already left. On touch screens it plays on tap. A few listeners on the document take care of this; before JavaScript has loaded, plain `:hover` and `:focus-visible` still work.
 
 ### Provider
 
@@ -152,7 +156,7 @@ Theme without JavaScript, per page, per section or per state. Props set the same
   --im-secondary: currentColor;   /* duotone tint */
   --im-secondary-opacity: 0.2;
   --im-duration: 450ms;
-  --im-accent-duration: 450ms;
+  --im-accent-duration: 700ms;    /* unset: tuned per accent */
   --im-delay: 0ms;
   --im-stagger: 70ms;
   --im-easing: cubic-bezier(0.16, 1, 0.3, 1);
@@ -179,7 +183,12 @@ export const RocketIcon = createIcon({
 });
 ```
 
-Draw on a 24 × 24 grid with `<path>` strokes only, so every stroke can be drawn in. Mark the strokes that should move with `accent: true` (keep them next to each other); with none marked, the whole icon moves.
+Draw on a 24 × 24 grid with `<path>` strokes only, so every stroke can be drawn in. Mark the strokes that should move with `accent: true` (keep them next to each other); with none marked, the whole icon moves. Give neighbours different numbers (`accent: 1`, `accent: 2`) to move them as separate pieces.
+
+Two optional fields tune the motion to the drawing:
+
+- `pivot: [x, y]` is the point on the grid the accent turns or scales around, such as the centre of a small clock in a corner. By default it comes from the box around the moving strokes.
+- `amplitude` multiplies the travel, angle or scale. Raise it when the moving part is small.
 
 To support `duotone` and `filled`, give nodes a `shape`:
 

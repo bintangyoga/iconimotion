@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const HandCreamIcon = /* @__PURE__ */ createIcon({
   name: "hand-cream",
   category: "women",
-  accent: "wiggle",
+  accent: "beat",
+  amplitude: 2.6,
   nodes: [
     { d: "M3 12L3 15.75Q3 17 4.23 16.8L14.27 15.2Q15.5 15 15.5 13.75L15.5 10.25Q15.5 9 14.27 8.8L4.23 7.2Q3 7 3 8.25Z", shape: "solid" },
     { d: "M5.5 7.5L5.5 16.5", shape: "cut" },

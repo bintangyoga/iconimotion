@@ -4,6 +4,7 @@ export const SisterhoodIcon = /* @__PURE__ */ createIcon({
   name: "sisterhood",
   category: "women",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M6.5 6.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0 -4.5", shape: "solid" },
     { d: "M6.5 4.4a1.6 1.1 0 1 1 0 2.2a1.6 1.1 0 1 1 0 -2.2", filled: true, shape: "solid" },

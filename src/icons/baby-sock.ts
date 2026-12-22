@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const BabySockIcon = /* @__PURE__ */ createIcon({
   name: "baby-sock",
   category: "baby",
-  accent: "wiggle",
+  accent: "beat",
+  amplitude: 2.6,
   nodes: [
     { d: "M7.5 3.5h7v8.5l4.2 3a3 3 0 0 1-1.8 5.5H10.5a3 3 0 0 1-3-3Z", shape: "solid" },
     { d: "M7.5 7.5L14.5 7.5", shape: "cut" },

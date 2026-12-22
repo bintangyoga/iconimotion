@@ -4,6 +4,7 @@ export const HospitalBedIcon = /* @__PURE__ */ createIcon({
   name: "hospital-bed",
   category: "health",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M3.5 5.5L3.5 19.5" },
     { d: "M20.5 11L20.5 19.5" },

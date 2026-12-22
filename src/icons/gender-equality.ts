@@ -4,6 +4,7 @@ export const GenderEqualityIcon = /* @__PURE__ */ createIcon({
   name: "gender-equality",
   category: "women",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M12 3.5a5.25 5.25 0 1 1 0 10.5a5.25 5.25 0 1 1 0 -10.5", shape: "solid" },
     { d: "M12 14L12 21" },

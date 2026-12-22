@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const MaternityLeaveIcon = /* @__PURE__ */ createIcon({
   name: "maternity-leave",
   category: "pregnancy",
-  accent: "swing",
+  accent: "nudge-right",
   nodes: [
     { d: "M4.27 4.89L11.23 4.89A1.74 1.74 0 0 1 12.97 6.63L12.97 10.69A1.74 1.74 0 0 1 11.23 12.43L4.27 12.43A1.74 1.74 0 0 1 2.53 10.69L2.53 6.63A1.74 1.74 0 0 1 4.27 4.89Z", shape: "solid" },
     { d: "M6.01 4.89L6.01 3.85Q6.01 3.15 6.71 3.15L8.79 3.15Q9.49 3.15 9.49 3.85L9.49 4.89" },

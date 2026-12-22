@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const NewbornScreeningIcon = /* @__PURE__ */ createIcon({
   name: "newborn-screening",
   category: "baby",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M8.5 8.5c2.75 0 4.25 2 4.25 4.75 0 .6-.05 1.15-.15 1.6" },
     { d: "M8.5 8.5C6.25 8.5 5.25 10.5 5.25 12.75c0 2.75.95 4.25 1.25 6A2.75 2.75 0 0 0 9.9 21" },

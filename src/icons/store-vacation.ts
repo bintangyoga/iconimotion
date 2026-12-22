@@ -4,6 +4,7 @@ export const StoreVacationIcon = /* @__PURE__ */ createIcon({
   name: "store-vacation",
   category: "marketplace",
   accent: "wiggle",
+  amplitude: 2.6,
   nodes: [
     { d: "M3.5 9L4.68 5.45Q5 4.5 6 4.5L18 4.5Q19 4.5 19.32 5.45L20.5 9" },
     { d: "M3.5 9a2.83 2.83 0 0 0 5.67 0a2.83 2.83 0 0 0 5.67 0a2.83 2.83 0 0 0 5.67 0", shape: "solid" },

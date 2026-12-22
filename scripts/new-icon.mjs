@@ -28,6 +28,7 @@ export const ${pascal}Icon = /* @__PURE__ */ createIcon({
   name: "${name}",
   category: "${category}",
   accent: "${accent}",
+  // pivot: [12, 7] -> turn or scale around this point; amplitude: 1.5 -> a bigger motion
   nodes: [
     // One entry per stroke, in drawing order. Paste the \`d\` of each <path>.
     // accent: true  -> only these strokes move on hover (keep them adjacent)

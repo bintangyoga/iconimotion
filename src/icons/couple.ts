@@ -4,6 +4,7 @@ export const CoupleIcon = /* @__PURE__ */ createIcon({
   name: "couple",
   category: "people",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M6.5 5.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0 -4.5", shape: "solid" },
     { d: "M2.5 20A4 4 0 0 1 10.5 20" },

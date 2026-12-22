@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const MeatThermometerIcon = /* @__PURE__ */ createIcon({
   name: "meat-thermometer",
   category: "pregnancy",
-  accent: "needle",
+  accent: "nudge-down",
   nodes: [
     { d: "M19.19 9.68A4.81 3.7 105 1 1 12.03 7.77A4.81 3.7 105 1 1 19.19 9.68", shape: "solid" },
     { d: "M14.56 12.62L13.76 15.65" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GlobeStandIcon = /* @__PURE__ */ createIcon({
   name: "globe-stand",
   category: "education",
-  accent: "wiggle",
+  accent: "flip-x",
   nodes: [
     { d: "M15 3.07A8 8 0 0 1 11 18" },
     { d: "M11 18L11 20.5" },

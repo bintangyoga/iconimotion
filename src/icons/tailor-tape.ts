@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TailorTapeIcon = /* @__PURE__ */ createIcon({
   name: "tailor-tape",
   category: "clothing",
-  accent: "spin",
+  accent: "redraw",
   nodes: [
     { d: "M8 3.5a5 5 0 1 1 0 10a5 5 0 1 1 0 -10", shape: "solid" },
     { d: "M8 6.75a1.75 1.75 0 1 1 0 3.5a1.75 1.75 0 1 1 0 -3.5", accent: true, shape: "cut" },

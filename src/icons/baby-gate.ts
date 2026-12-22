@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BabyGateIcon = /* @__PURE__ */ createIcon({
   name: "baby-gate",
   category: "baby",
-  accent: "swing",
+  accent: "open",
   nodes: [
     { d: "M3.5 3.5L3.5 20.5" },
     { d: "M20.5 3.5L20.5 20.5" },

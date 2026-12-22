@@ -4,6 +4,8 @@ export const DepositBagIcon = /* @__PURE__ */ createIcon({
   name: "deposit-bag",
   category: "commerce",
   accent: "wiggle",
+  pivot: [17.1, 10.5],
+  amplitude: 3,
   nodes: [
     { d: "M12 7L17.5 7Q19.5 7 19.72 8.99L20.78 18.51Q21 20.5 19 20.5L5 20.5Q3 20.5 3.22 18.51L4.28 8.99Q4.5 7 6.5 7Z", shape: "solid" },
     { d: "M4.25 10.5L19.75 10.5", shape: "cut" },

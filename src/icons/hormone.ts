@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const HormoneIcon = /* @__PURE__ */ createIcon({
   name: "hormone",
   category: "women",
-  accent: "spin",
+  accent: "flake",
+  pivot: [12, 8.75],
   nodes: [
     { d: "M12 3.5a5.25 5.25 0 1 1 0 10.5a5.25 5.25 0 1 1 0 -10.5", shape: "solid" },
     { d: "M12 14L12 21" },

@@ -3,7 +3,9 @@ import { createIcon } from "../core/createIcon";
 export const FirstBirthdayIcon = /* @__PURE__ */ createIcon({
   name: "first-birthday",
   category: "baby",
-  accent: "wiggle",
+  accent: "sway",
+  pivot: [12, 5.5],
+  amplitude: 2.5,
   nodes: [
     { d: "M7 12H17a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H7a2.5 2.5 0 0 1 -2.5 -2.5V14.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M4.5 15.5c1.25 1 2.5 1 3.75 0s2.5-1 3.75 0 2.5 1 3.75 0 2.5-1 3.75 0", shape: "cut" },

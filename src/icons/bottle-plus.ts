@@ -4,6 +4,7 @@ export const BottlePlusIcon = /* @__PURE__ */ createIcon({
   name: "bottle-plus",
   category: "baby",
   accent: "pop",
+  amplitude: 2.2,
   nodes: [
     { d: "M6.69 6.38L6.69 5.06A1.31 1.31 0 0 1 9.31 5.06L9.31 6.38" },
     { d: "M5.38 6.38L10.62 6.38A0.75 0.75 0 0 1 11.38 7.12L11.38 7.5A0.75 0.75 0 0 1 10.62 8.25L5.38 8.25A0.75 0.75 0 0 1 4.62 7.5L4.62 7.12A0.75 0.75 0 0 1 5.38 6.38Z", shape: "inset" },

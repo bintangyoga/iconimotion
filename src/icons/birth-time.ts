@@ -4,6 +4,7 @@ export const BirthTimeIcon = /* @__PURE__ */ createIcon({
   name: "birth-time",
   category: "pregnancy",
   accent: "hand",
+  pivot: [12, 12],
   nodes: [
     { d: "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0 -18", shape: "solid" },
     { d: "M12 6.5L12 11.4Q12 12 12.52 12.3L15.5 14", accent: true, shape: "cut" },

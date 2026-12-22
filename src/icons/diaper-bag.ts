@@ -4,6 +4,7 @@ export const DiaperBagIcon = /* @__PURE__ */ createIcon({
   name: "diaper-bag",
   category: "baby",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M9 8V6.5a3 3 0 0 1 6 0V8" },
     { d: "M7 8H17a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H7a3 3 0 0 1 -3 -3V11a3 3 0 0 1 3 -3Z", shape: "solid" },

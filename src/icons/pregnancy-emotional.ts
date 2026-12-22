@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PregnancyEmotionalIcon = /* @__PURE__ */ createIcon({
   name: "pregnancy-emotional",
   category: "pregnancy",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M11 6a7 7 0 1 1 0 14a7 7 0 1 1 0 -14", shape: "solid" },
     { d: "M7.33 12.07A1.25 1.25 0 0 1 9.67 12.07", shape: "cut" },

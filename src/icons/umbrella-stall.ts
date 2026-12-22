@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const UmbrellaStallIcon = /* @__PURE__ */ createIcon({
   name: "umbrella-stall",
   category: "commerce",
-  accent: "swing",
+  accent: "sway",
   nodes: [
     { d: "M3 9.5a9 6 0 0 1 18 0Z", accent: true, shape: "solid" },
     { d: "M12 3.5L12 2.5", accent: true },

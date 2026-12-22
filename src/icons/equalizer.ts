@@ -4,6 +4,7 @@ export const EqualizerIcon = /* @__PURE__ */ createIcon({
   name: "equalizer",
   category: "music",
   accent: "beat",
+  pivot: [12, 20],
   nodes: [
     { d: "M4.5 20L4.5 14", accent: true },
     { d: "M8.25 20L8.25 8", accent: true },

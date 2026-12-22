@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TennisRacketIcon = /* @__PURE__ */ createIcon({
   name: "tennis-racket",
   category: "sports",
-  accent: "wiggle",
+  accent: "bounce",
   nodes: [
     { d: "M4.98 4.98A5.25 6.75 -45 1 1 14.52 14.52A5.25 6.75 -45 1 1 4.98 4.98", shape: "solid" },
     { d: "M7.5 12L12 7.5", shape: "cut" },

@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const WomanCogIcon = /* @__PURE__ */ createIcon({
   name: "woman-cog",
   category: "women",
-  accent: "cog",
+  accent: "flake",
+  pivot: [17.5, 17.5],
   nodes: [
     { d: "M3.5 20A6.5 6.5 0 0 1 12.54 14.02" },
     { d: "M10 6.25a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0 -5.5", shape: "solid" },

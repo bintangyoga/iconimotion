@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const SunscreenIcon = /* @__PURE__ */ createIcon({
   name: "sunscreen",
   category: "women",
-  accent: "spin",
+  accent: "flake",
+  pivot: [17.25, 11],
   nodes: [
     { d: "M8.25 3.5L11.5 3.5Q12.5 3.5 12.41 4.5L11.59 14Q11.5 15 10.5 15L6 15Q5 15 4.91 14L4.09 4.5Q4 3.5 5 3.5Z", shape: "solid" },
     { d: "M4.5 6L12 6", shape: "cut" },

@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const GolfIcon = /* @__PURE__ */ createIcon({
   name: "golf",
   category: "sports",
-  accent: "wiggle",
+  accent: "sway",
+  pivot: [10, 6.5],
   nodes: [
     { d: "M10 3.5L10 18.5" },
     { d: "M13.5 5L16.08 6.11Q17 6.5 16.08 6.89L10.92 9.11Q10 9.5 10 8.5L10 4.5Q10 3.5 10.92 3.89Z", accent: true, fillable: true, shape: "solid" },
