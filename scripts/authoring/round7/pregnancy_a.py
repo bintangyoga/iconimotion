@@ -126,12 +126,14 @@ icon("placenta", "wiggle",
      P("M12.5 9.5c1.5-.5 2.5-1.75 2.75-3.25", role="cut"),
      P("M12.5 9.5c.5 1.5 1.75 2.25 3.25 2.25", role="cut"),
      A("M12.5 16.25c0 2.75-2.5 2.25-4 3.5S6.5 21.5 3.5 21"), cat="pregnancy")
-_pa_f = _pregnancy_a_fetus(.5, 7.25, 15.5)
-_pa_f = _pregnancy_a_fetus(.66, 8.25, 13.25)
+# The body starts along the head's edge, so the filled shape has no gap at the neck.
+_pa_body = "M10.81 10.98A4.25 4.25 0 0 0 16.25 10.5" + _pregnancy_a_fetus_body[len("M16.25 10.5"):]
+_pa_f = [place(move(d, -.75, 0), .8, 7.9, 14.6)
+         for d in (_pregnancy_a_fetus_head, _pa_body, move(_pregnancy_a_fetus_arm, .5, .5))]
 icon("umbilical-cord", "wiggle",
-     P(circle(18, 6, 3.25), role="solid"), P("M18 6c-.75-.6-1.6-.6-2.25 0M18 6c.3-.75.9-1.25 1.75-1.25", role="cut"),
+     P("M13.4 2.75H20.35A.9.9 0 0 1 21.24 3.8C20.75 6.4 19.1 7.75 16.9 7.75S13 6.4 12.51 3.8A.9.9 0 0 1 13.4 2.75Z", role="solid"),
      P(_pa_f[0], role="solid"), P(_pa_f[1], role="solid"), P(_pa_f[2], role="cut"),
-     A("M12.75 16.25c1.75.25 2.25-1.5 2.75-3s1.75-1.5 2.25-2.75c.2-.6.25-1 .25-1.5"), cat="pregnancy")
+     A("M16.9 7.75C16.9 10.25 20.75 10.5 20.75 14C20.75 18 16.5 18.5 12.5 16.75"), cat="pregnancy")
 icon("twins-womb", "wiggle", P(circle(12, 12, 9), role="line"),
      A(_pregnancy_a_pea(.36, 9.25, 9.25), role="solid"), A(_pregnancy_a_pea(.36, 14.75, 14.75, 180), role="solid"), cat="pregnancy")
 icon("baby-turning", "turn",

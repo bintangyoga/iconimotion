@@ -84,10 +84,11 @@ icon("oxford-shoe", "nudge-right",
      P("M3.5 12.5c2.5.75 4.75.75 7-.25l6.75 2.5A4 4 0 0 1 20.5 17.5V18H8.75L8 20.5H4.5a1 1 0 0 1-1-1Z", role="solid"),
      A(line(10, 14.25, 11.5, 13), role="cut"), A(line(12.25, 15, 13.75, 13.75), role="cut"),
      P("M16.75 15a2.5 2.5 0 0 0-.75 3", role="cut"), cat="clothing")
-icon("sandal", "nudge-right",
-     P(rect(2.75, 16.75, 18.5, 3.5, 1.75), role="solid"),
-     P("M4.5 16.75V9.5c2.5 0 4.25 1.5 5 3.75"), P("M7.75 16.75c.5-3.5 2.5-5.5 5-5.5"),
-     A("M14.5 16.75c.5-2.5 1.75-3.75 3.25-3.75s2.5 1.25 2.75 3.75"), cat="clothing")
+icon("sandal", "nudge-up",
+     P("M12 2.75C15 2.75 17.25 5 17.25 8.25C17.25 11 15.75 12.75 15.75 15.25V17.5A3.75 3.75 0 0 1 8.25 17.5V15.25"
+       "C8.25 12.75 6.75 11 6.75 8.25C6.75 5 9 2.75 12 2.75Z", role="solid"),
+     P(line(7.1, 6.5, 16.45, 12), role="cut"), P(line(16.9, 6.5, 7.55, 12), role="cut"),
+     P(line(8.25, 16.75, 15.75, 16.75), role="cut"), cat="clothing")
 icon("flip-flops", "bounce",
      P(place(_clothing_b_sole, .72, 7.75, 12.5), role="solid"),
      A(place(_clothing_b_sole, .72, 16.25, 11.5), role="solid"),

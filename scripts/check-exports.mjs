@@ -2,8 +2,9 @@
 // resolves in ESM and CJS, each category exports exactly its own icons, and
 // every entry shares one runtime (so a provider from "iconimotion" or
 // "iconimotion/core" reaches icons imported from "iconimotion/<category>").
+// Also makes sure no source maps end up in the package.
 // Run after `npm run build`.
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
@@ -15,6 +16,12 @@ const fail = (msg) => {
   console.error(`check-exports: ${msg}`);
   process.exit(1);
 };
+
+const dist = new URL("../dist/", import.meta.url);
+for (const file of readdirSync(dist)) {
+  if (file.endsWith(".map")) fail(`dist/${file} is a source map; the package ships without them`);
+  if (/[#@] sourceMappingURL=/.test(readFileSync(new URL(file, dist), "utf8"))) fail(`dist/${file} points to a source map`);
+}
 
 for (const mode of ["esm", "cjs"]) {
   const load = (spec) => (mode === "esm" ? import(spec) : Promise.resolve(require(spec)));
