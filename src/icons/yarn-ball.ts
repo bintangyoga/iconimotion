@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const YarnBallIcon = /* @__PURE__ */ createIcon({
   name: "yarn-ball",
   category: "clothing",
-  accent: "spin",
+  accent: "redraw",
   nodes: [
     { d: "M11 3a8 8 0 1 1 0 16a8 8 0 1 1 0 -16", shape: "solid" },
     { d: "M5 6.5c4.5 1 8.5 4.5 10.5 10.5", shape: "cut" },

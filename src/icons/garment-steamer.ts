@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GarmentSteamerIcon = /* @__PURE__ */ createIcon({
   name: "garment-steamer",
   category: "clothing",
-  accent: "nudge-up",
+  accent: "rise",
   nodes: [
     { d: "M6.25 8.5H17.75a1.75 1.75 0 0 1 1.75 1.75V10.25a1.75 1.75 0 0 1 -1.75 1.75H6.25a1.75 1.75 0 0 1 -1.75 -1.75V10.25a1.75 1.75 0 0 1 1.75 -1.75Z", shape: "solid" },
     { d: "M12 12L14.2 12Q15 12 14.75 12.76L14.25 14.24Q14 15 13.2 15L10.8 15Q10 15 9.75 14.24L9.25 12.76Q9 12 9.8 12Z", shape: "solid" },

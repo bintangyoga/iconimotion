@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const HospitalRouteIcon = /* @__PURE__ */ createIcon({
   name: "hospital-route",
   category: "pregnancy",
-  accent: "nudge-right",
+  accent: "bounce",
   nodes: [
     { d: "M4.16 19.35L3.85 19.35A0.62 0.62 0 0 1 3.23 18.73L3.23 16.56L4.28 13.65A1.24 1.24 0 0 1 5.46 12.84L11.54 12.84A1.24 1.24 0 0 1 12.72 13.65L13.77 16.56L13.77 18.73A0.62 0.62 0 0 1 13.15 19.35L12.84 19.35", shape: "solid" },
     { d: "M3.23 16.56L13.77 16.56", shape: "cut" },

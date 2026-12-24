@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const WomanYogaIcon = /* @__PURE__ */ createIcon({
   name: "woman-yoga",
   category: "women",
-  accent: "lift",
+  accent: "tilt",
   nodes: [
     { d: "M12 3.75a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "solid" },
     { d: "M12 2.5a1.3 0.65 0 1 1 0 1.3a1.3 0.65 0 1 1 0 -1.3", filled: true, shape: "solid" },

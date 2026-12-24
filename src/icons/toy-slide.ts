@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const ToySlideIcon = /* @__PURE__ */ createIcon({
   name: "toy-slide",
   category: "baby",
-  accent: "nudge-down-right",
+  accent: "redraw",
   nodes: [
     { d: "M4.5 6L4.5 20.5" },
     { d: "M8.5 6L8.5 20.5" },

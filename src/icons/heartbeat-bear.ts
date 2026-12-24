@@ -4,6 +4,7 @@ export const HeartbeatBearIcon = /* @__PURE__ */ createIcon({
   name: "heartbeat-bear",
   category: "pregnancy",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M12 3.5a4.5 4.5 0 1 1 0 9a4.5 4.5 0 1 1 0 -9", shape: "solid" },
     { d: "M7.44 6.49A1.9 1.9 0 1 1 9.39 3.97" },

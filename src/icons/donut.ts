@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const DonutIcon = /* @__PURE__ */ createIcon({
   name: "donut",
   category: "food",
-  accent: "turn",
+  accent: "spin",
+  pivot: [12, 12],
   nodes: [
     { d: "M12 3.5a8.5 8.5 0 1 1 0 17a8.5 8.5 0 1 1 0 -17", shape: "solid" },
     { d: "M12 9a3 3 0 1 1 0 6a3 3 0 1 1 0 -6", shape: "hole" },

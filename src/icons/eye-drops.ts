@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const EyeDropsIcon = /* @__PURE__ */ createIcon({
   name: "eye-drops",
   category: "health",
-  accent: "nudge-down",
+  accent: "fall",
   nodes: [
     { d: "M10 3H14a2.5 2.5 0 0 1 2.5 2.5V7.5a2.5 2.5 0 0 1 -2.5 2.5H10a2.5 2.5 0 0 1 -2.5 -2.5V5.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M10 10H14a1 1 0 0 1 1 1V11.5a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V11a1 1 0 0 1 1 -1Z", shape: "solid" },

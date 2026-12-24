@@ -4,6 +4,7 @@ export const BabyCameraIcon = /* @__PURE__ */ createIcon({
   name: "baby-camera",
   category: "baby",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M9.5 3.5H14.5a4.5 4.5 0 0 1 4.5 4.5V9a4.5 4.5 0 0 1 -4.5 4.5H9.5a4.5 4.5 0 0 1 -4.5 -4.5V8a4.5 4.5 0 0 1 4.5 -4.5Z", shape: "solid" },
     { d: "M12 6a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0 -5", accent: true, shape: "cut" },

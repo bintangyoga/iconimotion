@@ -127,16 +127,6 @@ function App() {
   );
   const [replay, setReplay] = React.useState(0);
   const [liked, setLiked] = React.useState(false);
-  // Touch screens have no hover, so a tap plays the accent through `active`.
-  const [tapped, setTapped] = React.useState<IconName | null>(null);
-  const tapTimer = React.useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
-  const tap = (name: IconName) => {
-    setSelected(name);
-    setTapped(null);
-    clearTimeout(tapTimer.current);
-    requestAnimationFrame(() => setTapped(name));
-    tapTimer.current = setTimeout(() => setTapped(null), s.duration + 100);
-  };
   const set = <K extends keyof State>(k: K, v: State[K]) => setS((prev) => ({ ...prev, [k]: v }));
   const toggleTrigger = (t: Trigger) =>
     set("trigger", s.trigger.includes(t) ? s.trigger.filter((x) => x !== t) : [...s.trigger, t]);
@@ -315,9 +305,9 @@ function App() {
                   type="button"
                   className="tile"
                   data-on={name === selected || undefined}
-                  onClick={() => tap(name)}
+                  onClick={() => setSelected(name)}
                 >
-                  <IconiMotion name={name} delay={Math.min(i, 24) * 18} active={tapped === name} />
+                  <IconiMotion name={name} delay={Math.min(i, 24) * 18} />
                   <span>{name}</span>
                 </button>
               ))}

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const ThreadSpoolIcon = /* @__PURE__ */ createIcon({
   name: "thread-spool",
   category: "clothing",
-  accent: "spin",
+  accent: "redraw",
   nodes: [
     { d: "M6.75 3H15.25a1.25 1.25 0 0 1 1.25 1.25V4.75a1.25 1.25 0 0 1 -1.25 1.25H6.75a1.25 1.25 0 0 1 -1.25 -1.25V4.25a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "solid" },
     { d: "M6.75 18H15.25a1.25 1.25 0 0 1 1.25 1.25V19.75a1.25 1.25 0 0 1 -1.25 1.25H6.75a1.25 1.25 0 0 1 -1.25 -1.25V19.25a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "solid" },

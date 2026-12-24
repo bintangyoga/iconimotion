@@ -4,6 +4,7 @@ export const OrderUpdateIcon = /* @__PURE__ */ createIcon({
   name: "order-update",
   category: "marketplace",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M15.5 9V19a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 19V5A2.5 2.5 0 0 1 7 2.5h6", shape: "solid" },
     { d: "M7.75 9H12.25a1 1 0 0 1 1 1V14a1 1 0 0 1 -1 1H7.75a1 1 0 0 1 -1 -1V10a1 1 0 0 1 1 -1Z", shape: "cut" },

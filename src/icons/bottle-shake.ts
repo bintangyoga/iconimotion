@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BottleShakeIcon = /* @__PURE__ */ createIcon({
   name: "bottle-shake",
   category: "baby",
-  accent: "wiggle",
+  accent: "shake",
   nodes: [
     { d: "M10.43 7.05L10.43 5.47A1.57 1.57 0 0 1 13.57 5.47L13.57 7.05", accent: true },
     { d: "M8.85 7.05L15.15 7.05A0.9 0.9 0 0 1 16.05 7.95L16.05 8.4A0.9 0.9 0 0 1 15.15 9.3L8.85 9.3A0.9 0.9 0 0 1 7.95 8.4L7.95 7.95A0.9 0.9 0 0 1 8.85 7.05Z", accent: true, shape: "inset" },

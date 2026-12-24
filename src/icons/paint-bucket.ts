@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PaintBucketIcon = /* @__PURE__ */ createIcon({
   name: "paint-bucket",
   category: "design",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M14 7L16.44 9.44Q17.5 10.5 16.44 11.56L11.56 16.44Q10.5 17.5 9.44 16.44L4.56 11.56Q3.5 10.5 4.56 9.44L9.44 4.56Q10.5 3.5 11.56 4.56Z", shape: "solid" },
     { d: "M5 10.5L16 10.5", shape: "cut" },

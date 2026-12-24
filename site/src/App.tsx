@@ -199,7 +199,7 @@ function Hero() {
         </div>
         <div>
           <dt>Per icon, gzipped</dt>
-          <dd>4.5 kB</dd>
+          <dd>5.7 kB</dd>
         </div>
         <div>
           <dt>Animation runtime</dt>
@@ -283,12 +283,12 @@ function Controls({ s, set }: { s: Settings; set: <K extends keyof Settings>(k: 
         </div>
       </div>
       <div className="ctl">
-        <span className="ctl-label">Easing</span>
-        <Segmented label="Easing" options={EASINGS} value={s.easing} onChange={(v) => set("easing", v)} />
+        <span className="ctl-label">Entrance easing</span>
+        <Segmented label="Entrance easing" options={EASINGS} value={s.easing} onChange={(v) => set("easing", v)} />
       </div>
       <label className="ctl">
         <span className="ctl-label">
-          Duration <b>{s.duration}ms</b>
+          Entrance time <b>{s.duration}ms</b>
         </span>
         <input type="range" min={150} max={1000} step={10} value={s.duration} onChange={(e) => set("duration", +e.target.value)} />
       </label>
@@ -455,7 +455,7 @@ function Browser({ picked, setPicked }: { picked: IconName | null; setPicked: (n
     <section className="browser band" id="icons" aria-labelledby="icons-title">
       <div className="browser-head">
         <h2 id="icons-title">Browse {iconNames.length} icons</h2>
-        <p>Hover or focus an icon to see its accent. Pick one for code you can paste.</p>
+        <p>Hover, tap or focus an icon to see its accent. Pick one for code you can paste.</p>
       </div>
 
       <div className="toolbar">

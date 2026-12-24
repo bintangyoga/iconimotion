@@ -4,6 +4,7 @@ export const MilkCoolerIcon = /* @__PURE__ */ createIcon({
   name: "milk-cooler",
   category: "baby",
   accent: "flake",
+  pivot: [12, 15],
   nodes: [
     { d: "M10.25 7V5.25a1.75 1.75 0 0 1 3.5 0V7" },
     { d: "M6.5 9.5H17.5a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H6.5a3 3 0 0 1 -3 -3V12.5a3 3 0 0 1 3 -3Z", shape: "solid" },

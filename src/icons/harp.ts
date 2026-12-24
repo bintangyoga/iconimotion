@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const HarpIcon = /* @__PURE__ */ createIcon({
   name: "harp",
   category: "music",
-  accent: "pulse",
+  accent: "shake",
   nodes: [
     { d: "M6 20.5L6 5" },
     { d: "M6 5C8.5 3.2 10.5 6.5 13 6.2S16.8 3.5 18.5 4.5" },

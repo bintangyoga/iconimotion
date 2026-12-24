@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const LightbulbIcon = /* @__PURE__ */ createIcon({
   name: "lightbulb",
   category: "general",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M9.5 18L14.5 18" },
     { d: "M10.5 21L13.5 21" },

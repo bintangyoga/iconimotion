@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const OutOfStockIcon = /* @__PURE__ */ createIcon({
   name: "out-of-stock",
   category: "commerce",
-  accent: "turn",
+  accent: "pulse",
   nodes: [
     { d: "M4.5 3H11.5a2 2 0 0 1 2 2V12a2 2 0 0 1 -2 2H4.5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M2.5 6.25L13.5 6.25", shape: "cut" },

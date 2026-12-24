@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const MilkStorageBagIcon = /* @__PURE__ */ createIcon({
   name: "milk-storage-bag",
   category: "baby",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M7.25 3.5H16.75a1.25 1.25 0 0 1 1.25 1.25V5.25a1.25 1.25 0 0 1 -1.25 1.25H7.25a1.25 1.25 0 0 1 -1.25 -1.25V4.75a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "solid" },
     { d: "M6 8.5h12v9.5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 6 18Z", shape: "solid" },

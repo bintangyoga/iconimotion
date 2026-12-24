@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const AudioMixerIcon = /* @__PURE__ */ createIcon({
   name: "audio-mixer",
   category: "music",
-  accent: "pulse",
+  accent: "nudge-up",
   nodes: [
     { d: "M6 4L6 7" },
     { d: "M6 10L6 20" },

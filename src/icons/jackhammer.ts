@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const JackhammerIcon = /* @__PURE__ */ createIcon({
   name: "jackhammer",
   category: "construction",
-  accent: "wiggle",
+  accent: "bounce",
   nodes: [
     { d: "M4.5 7L4.5 5.75Q4.5 4.5 5.75 4.5L18.25 4.5Q19.5 4.5 19.5 5.75L19.5 7", accent: true },
     { d: "M11.5 4.5H12.5a2.5 2.5 0 0 1 2.5 2.5V13a2.5 2.5 0 0 1 -2.5 2.5H11.5a2.5 2.5 0 0 1 -2.5 -2.5V7a2.5 2.5 0 0 1 2.5 -2.5Z", accent: true, shape: "solid" },

@@ -4,6 +4,7 @@ export const PostpartumRecoveryIcon = /* @__PURE__ */ createIcon({
   name: "postpartum-recovery",
   category: "pregnancy",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M2.5 8L2.5 20.5" },
     { d: "M2.5 17L21.5 17" },

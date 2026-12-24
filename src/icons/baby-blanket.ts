@@ -4,6 +4,7 @@ export const BabyBlanketIcon = /* @__PURE__ */ createIcon({
   name: "baby-blanket",
   category: "baby",
   accent: "beat",
+  amplitude: 2.2,
   nodes: [
     { d: "M7 4H17a3 3 0 0 1 3 3V17a3 3 0 0 1 -3 3H7a3 3 0 0 1 -3 -3V7a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M12.5 20L20 12.5", shape: "cut" },

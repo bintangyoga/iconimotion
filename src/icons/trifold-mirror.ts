@@ -4,6 +4,7 @@ export const TrifoldMirrorIcon = /* @__PURE__ */ createIcon({
   name: "trifold-mirror",
   category: "women",
   accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M11 3.5H13a2.5 2.5 0 0 1 2.5 2.5V14a2.5 2.5 0 0 1 -2.5 2.5H11a2.5 2.5 0 0 1 -2.5 -2.5V6a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M7 5L4.88 5.91Q3.5 6.5 3.5 8L3.5 14Q3.5 15.5 4.98 15.29L7 15" },

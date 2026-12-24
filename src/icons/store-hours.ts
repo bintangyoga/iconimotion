@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const StoreHoursIcon = /* @__PURE__ */ createIcon({
   name: "store-hours",
   category: "commerce",
-  accent: "spin",
+  accent: "hand",
+  pivot: [17.25, 17.25],
   nodes: [
     { d: "M3.62 6.75L3.98 5.46Q4.25 4.5 5.25 4.5L14.25 4.5Q15.25 4.5 15.52 5.46L16.23 8.04Q16.5 9 15.5 9L4 9Q3 9 3.27 8.04Z", shape: "solid" },
     { d: "M7 4.5L6.5 9", shape: "cut" },

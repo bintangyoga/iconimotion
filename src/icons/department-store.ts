@@ -3,7 +3,9 @@ import { createIcon } from "../core/createIcon";
 export const DepartmentStoreIcon = /* @__PURE__ */ createIcon({
   name: "department-store",
   category: "commerce",
-  accent: "wiggle",
+  accent: "sway",
+  pivot: [12, 3.75],
+  amplitude: 3,
   nodes: [
     { d: "M12 6L12 2.5" },
     { d: "M12 2.75L15.12 3.64Q15.5 3.75 15.12 3.86L12 4.75", accent: true },

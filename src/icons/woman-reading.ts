@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const WomanReadingIcon = /* @__PURE__ */ createIcon({
   name: "woman-reading",
   category: "women",
-  accent: "flip",
+  accent: "pulse",
   nodes: [
     { d: "M12 3.5a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0 -5.5", shape: "solid" },
     { d: "M12 2.6a1.6 0.9 0 1 1 0 1.8a1.6 0.9 0 1 1 0 -1.8", filled: true, shape: "solid" },

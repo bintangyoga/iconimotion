@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const MedicineDropperIcon = /* @__PURE__ */ createIcon({
   name: "medicine-dropper",
   category: "baby",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M17.45 4.22L17.45 4.22A2.5 2.5 35 0 1 18.06 7.7L17.49 8.52A2.5 2.5 35 0 1 14.01 9.13L14.01 9.13A2.5 2.5 35 0 1 13.39 5.65L13.97 4.83A2.5 2.5 35 0 1 17.45 4.22Z", shape: "solid" },
     { d: "M11.96 7.7L16.06 10.57A1 1 35 0 1 16.3 11.96L16.3 11.96A1 1 35 0 1 14.91 12.21L10.81 9.34A1 1 35 0 1 10.57 7.94L10.57 7.94A1 1 35 0 1 11.96 7.7Z", shape: "solid" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const KeyboardMusicIcon = /* @__PURE__ */ createIcon({
   name: "keyboard-music",
   category: "music",
-  accent: "nudge-down",
+  accent: "press",
   nodes: [
     { d: "M5 5.5H19a2.5 2.5 0 0 1 2.5 2.5V16a2.5 2.5 0 0 1 -2.5 2.5H5a2.5 2.5 0 0 1 -2.5 -2.5V8a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M2.5 10.5L21.5 10.5", shape: "cut" },

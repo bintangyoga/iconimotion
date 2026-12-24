@@ -4,6 +4,7 @@ export const MaternityHospitalIcon = /* @__PURE__ */ createIcon({
   name: "maternity-hospital",
   category: "pregnancy",
   accent: "pulse",
+  amplitude: 2.4,
   nodes: [
     { d: "M9.5 3H14.5a2 2 0 0 1 2 2V19.5a2 2 0 0 1 -2 2H9.5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z" },
     { d: "M7.5 10L4.5 10Q3 10 3 11.5L3 20Q3 21.5 4.5 21.5L7.5 21.5" },

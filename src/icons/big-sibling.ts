@@ -4,6 +4,7 @@ export const BigSiblingIcon = /* @__PURE__ */ createIcon({
   name: "big-sibling",
   category: "pregnancy",
   accent: "beat",
+  amplitude: 2.5,
   nodes: [
     { d: "M7.5 7.25a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0 -5.5", shape: "solid" },
     { d: "M2.75 20.5a4.75 4.75 0 0 1 9.5 0" },

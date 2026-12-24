@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const IroningBoardIcon = /* @__PURE__ */ createIcon({
   name: "ironing-board",
   category: "clothing",
-  accent: "pulse",
+  accent: "nudge-right",
   nodes: [
     { d: "M8.5 11h11.25a1.25 1.25 0 0 1 1.25 1.25v.25A1.5 1.5 0 0 1 19.5 14H8.5C5 14 2.5 13.25 2.5 12.5S5 11 8.5 11Z", shape: "solid" },
     { d: "M9 14L16 21" },

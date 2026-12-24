@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CeilingLightIcon = /* @__PURE__ */ createIcon({
   name: "ceiling-light",
   category: "household",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M12 3L12 7" },
     { d: "M5 14a7 7 0 0 1 14 0Z", shape: "solid" },

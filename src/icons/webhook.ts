@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const WebhookIcon = /* @__PURE__ */ createIcon({
   name: "webhook",
   category: "developer",
-  accent: "turn",
+  accent: "redraw",
   nodes: [
     { d: "M17.5 16.5h-5.2c-1 0-1.8.8-2.3 1.7A3.75 3.75 0 1 1 4 15.5" },
     { d: "M7.5 17l2.9-5.3c.5-.9.1-2-.4-2.8a3.75 3.75 0 1 1 6.4-3.7" },

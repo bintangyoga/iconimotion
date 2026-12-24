@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TrafficLightIcon = /* @__PURE__ */ createIcon({
   name: "traffic-light",
   category: "travel",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M11 3H13a3 3 0 0 1 3 3V18a3 3 0 0 1 -3 3H11a3 3 0 0 1 -3 -3V6a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M12 5.75a1.5 1.5 0 1 1 0 3a1.5 1.5 0 1 1 0 -3", accent: true, shape: "hole" },

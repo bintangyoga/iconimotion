@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PregnancyFatigueIcon = /* @__PURE__ */ createIcon({
   name: "pregnancy-fatigue",
   category: "pregnancy",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M7.25 2.5A2.25 2.25 0 1 1 7.25 7A2.25 2.25 0 1 1 7.25 2.5", shape: "solid" },
     { d: "M5 20.5L5 10.75A2.25 2.25 0 0 1 9.5 10.75L9.5 11.05A4 4 0 1 1 8.5 18.7L8.5 20.5Z", shape: "solid" },

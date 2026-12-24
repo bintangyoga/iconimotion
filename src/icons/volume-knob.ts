@@ -4,6 +4,7 @@ export const VolumeKnobIcon = /* @__PURE__ */ createIcon({
   name: "volume-knob",
   category: "music",
   accent: "needle",
+  pivot: [12, 13],
   nodes: [
     { d: "M12 7a6 6 0 1 1 0 12a6 6 0 1 1 0 -12", shape: "solid" },
     { d: "M12 13L8.8 9.8", accent: true, shape: "cut" },

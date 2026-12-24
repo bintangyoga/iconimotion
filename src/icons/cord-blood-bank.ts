@@ -4,6 +4,7 @@ export const CordBloodBankIcon = /* @__PURE__ */ createIcon({
   name: "cord-blood-bank",
   category: "pregnancy",
   accent: "flake",
+  pivot: [17.75, 14],
   nodes: [
     { d: "M5.75 2.5H12.25a1.25 1.25 0 0 1 1.25 1.25V5.25a1.25 1.25 0 0 1 -1.25 1.25H5.75a1.25 1.25 0 0 1 -1.25 -1.25V3.75a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "solid" },
     { d: "M5.5 6.5h7V18a3.5 3.5 0 0 1-7 0Z", shape: "solid" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BulkOrderIcon = /* @__PURE__ */ createIcon({
   name: "bulk-order",
   category: "marketplace",
-  accent: "lift",
+  accent: "redraw",
   nodes: [
     { d: "M8.5 3.5V3A.5.5 0 0 1 9 2.5h8.5A2.5 2.5 0 0 1 20 5v11.5" },
     { d: "M6.5 5.5H14.5a2.5 2.5 0 0 1 2.5 2.5V19a2.5 2.5 0 0 1 -2.5 2.5H6.5a2.5 2.5 0 0 1 -2.5 -2.5V8a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },

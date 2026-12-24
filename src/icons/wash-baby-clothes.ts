@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const WashBabyClothesIcon = /* @__PURE__ */ createIcon({
   name: "wash-baby-clothes",
   category: "pregnancy",
-  accent: "wiggle",
+  accent: "rise",
   nodes: [
     { d: "M7.75 6.62A2.25 2.25 0 0 0 12.25 6.62L16 8.5L14.65 11.5L13 10.75L13 17.88L11.12 19.75L8.88 19.75L7 17.88L7 10.75L5.35 11.5L4 8.5Z", shape: "solid" },
     { d: "M8.88 17.88L8.88 17.88", shape: "cut" },

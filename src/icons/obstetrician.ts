@@ -5,7 +5,7 @@ export const ObstetricianIcon = /* @__PURE__ */ createIcon({
   category: "pregnancy",
   accent: "lift",
   nodes: [
-    { d: "M10 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 1 1 0 -7", accent: true, shape: "solid" },
+    { d: "M10 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 1 1 0 -7", shape: "solid" },
     { d: "M2.5 21v-1.5a6 6 0 0 1 6-6h3c.75 0 1.5.15 2.15.4" },
     { d: "M8 13.5L9.67 16Q10 16.5 10.33 16L12 13.5", shape: "cut" },
     { d: "M17.5 13.5a4 4 0 1 1 0 8a4 4 0 1 1 0 -8" },

@@ -4,6 +4,7 @@ export const OtpIcon = /* @__PURE__ */ createIcon({
   name: "otp",
   category: "security",
   accent: "pulse",
+  amplitude: 2.2,
   nodes: [
     { d: "M13.5 5.5a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v13a3 3 0 0 0 3 3h4.5a3 3 0 0 0 3-3v-1" },
     { d: "M6.75 18L9.25 18" },

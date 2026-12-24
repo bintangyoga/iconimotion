@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const RainBootIcon = /* @__PURE__ */ createIcon({
   name: "rain-boot",
   category: "clothing",
-  accent: "nudge-right",
+  accent: "fall",
   nodes: [
     { d: "M4.5 3.5h7.5v9.75h3.5a4.5 4.5 0 0 1 4.5 4.5v.75a2 2 0 0 1-2 2h-11.5a2 2 0 0 1-2-2Z", shape: "solid" },
     { d: "M4.5 6.75L12 6.75", shape: "cut" },

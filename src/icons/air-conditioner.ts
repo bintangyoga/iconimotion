@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const AirConditionerIcon = /* @__PURE__ */ createIcon({
   name: "air-conditioner",
   category: "household",
-  accent: "nudge-down",
+  accent: "fall",
   nodes: [
     { d: "M5 4H19a2.5 2.5 0 0 1 2.5 2.5V10.5a2.5 2.5 0 0 1 -2.5 2.5H5a2.5 2.5 0 0 1 -2.5 -2.5V6.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M5.5 10L18.5 10", shape: "cut" },

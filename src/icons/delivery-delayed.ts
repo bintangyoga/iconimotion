@@ -4,6 +4,7 @@ export const DeliveryDelayedIcon = /* @__PURE__ */ createIcon({
   name: "delivery-delayed",
   category: "marketplace",
   accent: "hand",
+  pivot: [17.25, 17.25],
   nodes: [
     { d: "M10.78 12.86L10.78 6.38A1.44 1.44 0 0 0 9.34 4.94L3.94 4.94A1.44 1.44 0 0 0 2.5 6.38L2.5 11.42A1.44 1.44 0 0 0 3.94 12.86", shape: "solid" },
     { d: "M10.78 12.86L10.78 8.32Q10.78 7.46 11.64 7.46L12.44 7.46Q13.3 7.46 13.91 8.07L15.21 9.37Q15.82 9.98 15.82 10.84L15.82 12.05Q15.82 12.86 15.01 12.86L14.2 12.86", shape: "solid" },

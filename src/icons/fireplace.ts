@@ -4,6 +4,7 @@ export const FireplaceIcon = /* @__PURE__ */ createIcon({
   name: "fireplace",
   category: "household",
   accent: "wiggle",
+  amplitude: 2.2,
   nodes: [
     { d: "M2.5 5L21.5 5" },
     { d: "M4.5 5L4.5 19.5Q4.5 20.5 5.5 20.5L18.5 20.5Q19.5 20.5 19.5 19.5L19.5 5" },

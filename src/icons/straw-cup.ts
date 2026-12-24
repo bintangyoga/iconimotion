@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const StrawCupIcon = /* @__PURE__ */ createIcon({
   name: "straw-cup",
   category: "baby",
-  accent: "swing",
+  accent: "sway",
+  amplitude: 1.6,
   nodes: [
     { d: "M9.5 10H14.5a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H9.5a3 3 0 0 1 -3 -3V13a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M6.75 7.5H17.25a1.25 1.25 0 0 1 1.25 1.25V8.75a1.25 1.25 0 0 1 -1.25 1.25H6.75a1.25 1.25 0 0 1 -1.25 -1.25V8.75a1.25 1.25 0 0 1 1.25 -1.25Z", shape: "solid" },

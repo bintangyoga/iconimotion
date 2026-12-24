@@ -9,6 +9,6 @@ export const PineconeIcon = /* @__PURE__ */ createIcon({
     { d: "M7.6 10.5L11.3 12.6Q12 13 12.7 12.6L16.4 10.5", shape: "cut" },
     { d: "M7.3 14.5L11.29 16.62Q12 17 12.71 16.62L16.7 14.5", shape: "cut" },
     { d: "M12 7L12 13", shape: "cut" },
-    { d: "M12 6.25L12 3", accent: true },
+    { d: "M12 6.25L12 3" },
   ],
 });

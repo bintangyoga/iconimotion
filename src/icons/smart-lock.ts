@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SmartLockIcon = /* @__PURE__ */ createIcon({
   name: "smart-lock",
   category: "security",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M9.5 2.5H14.5a3 3 0 0 1 3 3V18.5a3 3 0 0 1 -3 3H9.5a3 3 0 0 1 -3 -3V5.5a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M10 6.5h.01", accent: true, shape: "cut" },

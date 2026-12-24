@@ -1,4 +1,5 @@
-import { ACCENTS, type AccentSpec } from "./accents";
+import { ACCENTS, SMOOTH, type AccentSpec } from "./accents";
+import { GROUP_SELECTOR } from "./play";
 
 /** Default easing: a long, soft ease-out. Starts with intent, lands gently. */
 export const EASINGS = {
@@ -22,15 +23,16 @@ const AD = "var(--_imad)";
 const E = "var(--_ime)";
 const DL = "var(--_imdl)";
 const ST = "var(--_imst)";
-const RESOLVE = `--_imd:var(--im-duration,${DEFAULTS.duration}ms);--_imad:var(--im-accent-duration,var(--_imd));--_ime:var(--im-easing,${EASINGS.elegant});--_imdl:var(--im-delay,0ms);--_imst:var(--im-stagger,${DEFAULTS.stagger}ms);`;
+const RESOLVE = `--_imd:var(--im-duration,${DEFAULTS.duration}ms);--_imad:var(--im-accent-duration,var(--_imn,600ms));--_ime:var(--im-easing,${EASINGS.elegant});--_imdl:var(--im-delay,0ms);--_imst:var(--im-stagger,${DEFAULTS.stagger}ms);`;
 
 /** Share of a `loop` cycle spent moving; the rest is a calm pause. */
 const LOOP_MOTION_SHARE = 0.4;
 /** A loop cycle lasts this many accent durations. */
 const LOOP_LENGTH = 2.5;
+/** A continuous spin at an even speed: 900 ms a turn, or two accent durations when that is set. */
+const TURN_LENGTH = 2;
 
-/** Interactive parents that trigger hover / focus accents on icons inside them. */
-const GROUP = ":where(a,button,summary,label,[role=button],[role=menuitem],[role=tab],[data-im-group])";
+const GROUP = `:where(${GROUP_SELECTOR})`;
 
 const keyframes = (name: string, frames: Record<number, string>) =>
   `@keyframes ${name}{${Object.entries(frames)
@@ -55,44 +57,61 @@ const focus = (target: string) => [
   `${GROUP}:focus-visible .im[data-im-focus] ${target}`,
 ];
 const active = (target: string) => [`.im[data-im-active] ${target}`];
+// Set by `play()`: keeps an accent running to its end after the pointer or focus has left.
+const playing = (target: string) => [`.im[data-im-play] ${target}`];
 
 function accentRules(): string {
   let css = "";
   for (const [name, spec] of Object.entries(ACCENTS) as [string, AccentSpec][]) {
-    const sel = `.im[data-im-accent="${name}"]`;
+    const vars = [`--_imn:${spec.ms}ms`];
     if (name === "none" || name === "redraw") {
-      css += `${sel}{--_imk:none;--_imkl:none}`;
-      continue;
-    }
-    css += keyframes(`im-${name}`, spec.frames);
-    if (spec.loop === "continuous") {
-      css += `${sel}{--_imk:im-${name};--_imkl:im-${name};--_imlt:linear;--_imlm:2}`;
+      vars.push("--_imk:none", "--_imkl:none");
     } else {
-      css += keyframes(`im-${name}-loop`, loopFrames(spec));
-      css += `${sel}{--_imk:im-${name};--_imkl:im-${name}-loop}`;
+      css += keyframes(`im-${name}`, spec.frames);
+      vars.push(`--_imk:im-${name}`);
+      if (spec.loop === "continuous") {
+        vars.push(`--_imkl:im-${name}`, "--_imlt:linear", `--_iml:calc(var(--im-accent-duration,450ms)*${TURN_LENGTH})`);
+      } else {
+        css += keyframes(`im-${name}-loop`, loopFrames(spec));
+        vars.push(`--_imkl:im-${name}-loop`);
+      }
     }
-    if (spec.origin) css += `${sel}{--_imo:${spec.origin}}`;
-    if (spec.box) css += `${sel}{--_imb:${spec.box}}`;
+    if (spec.easing) vars.push(`--_imt:${spec.easing}`);
+    if (spec.origin) vars.push(`--_imo:${spec.origin}`);
+    if (spec.box) vars.push(`--_imb:${spec.box}`);
+    css += `.im[data-im-accent="${name}"]{${vars.join(";")}}`;
   }
 
-  const accentAnim = `{animation:var(--_imk) ${AD} ${E}}`;
-  css += `@media (hover:hover){${hover(".im-a").join(",")}${accentAnim}}`;
-  css += [...focus(".im-a"), ...active(".im-a")].join(",") + accentAnim;
-  css += `.im[data-im-loop] .im-a{animation:var(--_imkl) calc(${AD} * var(--_imlm,${LOOP_LENGTH})) var(--_imlt,${E}) infinite}`;
+  // Each leg between two stops gets this easing, so it has to be slow at both ends.
+  const T = `var(--_imt,${SMOOTH})`;
+  const LOOP = `var(--_iml,calc(${AD}*${LOOP_LENGTH}))`;
+  const plays = (target: string) => [...focus(target), ...active(target), ...playing(target)];
 
-  // Redraw: the accent strokes draw themselves in again.
+  const accentAnim = `{animation:var(--_imk) ${AD} ${T}}`;
+  css += `@media (hover:hover){${hover(".im-a").join(",")}${accentAnim}}`;
+  css += plays(".im-a").join(",") + accentAnim;
+  css += `.im[data-im-loop] .im-a{animation:var(--_imkl) ${LOOP} var(--_imlt,${T}) infinite}`;
+
+  // Redraw: the accent strokes wipe away and draw themselves in again. In
+  // `filled`, solid shapes have no stroke to draw, so they dim in the same order.
   const r = '[data-im-accent="redraw"]';
-  const redraw = (sels: string[]) => sels.map((s) => s.replace(".im[", `.im${r}[`)).join(",");
-  const redrawAnim = `{stroke-dasharray:1;animation:im-draw ${AD} ${E} calc(var(--im-j,0) * ${ST}) both}`;
-  css += `@media (hover:hover){${redraw(hover(".im-a .im-p"))}${redrawAnim}}`;
-  css += redraw([...focus(".im-a .im-p"), ...active(".im-a .im-p")]) + redrawAnim;
-  css += `.im${r}[data-im-loop] .im-a .im-p{stroke-dasharray:1;animation:im-draw-loop calc(${AD} * ${LOOP_LENGTH}) ${E} calc(var(--im-j,0) * ${ST}) infinite both}`;
+  const redraw = (sels: string[]) => sels.map((s) => s.replace(".im[", `.im${r}:not([data-im-enter])[`)).join(",");
+  for (const [target, name] of [
+    [".im-a .im-p", "im-redraw"],
+    [".im-a .im-s", "im-resolid"],
+  ] as const) {
+    const dash = name === "im-redraw" ? "stroke-dasharray:1;" : "";
+    const anim = `{${dash}animation:${name} ${AD} ${T} calc(var(--im-j,0)*60ms) both}`;
+    css += `@media (hover:hover){${redraw(hover(target))}${anim}}`;
+    css += redraw(plays(target)) + anim;
+    css += `.im${r}[data-im-loop] ${target}{${dash}animation:${name}-loop ${LOOP} ${T} calc(var(--im-j,0)*60ms) infinite both}`;
+  }
   return css;
 }
 
 function reducedRules(x: string): string {
   return (
-    `${x} .im-p,${x} .im-a,${x} .im-t{animation:none!important}` +
+    `${x} .im-p,${x} .im-s,${x} .im-a,${x} .im-t{animation:none!important}` +
     `${x}[data-im-enter]{animation:im-fade-rm ${D} ease-out both!important}` +
     `${x}[data-im-loop]{animation:im-breathe 1.6s ease-in-out infinite!important}`
   );
@@ -112,7 +131,11 @@ function buildCss(): string {
     ".im[data-im-wait]{opacity:0}" +
     // Entrances.
     "@keyframes im-draw{0%{stroke-dashoffset:1;opacity:0;fill-opacity:0}12%{opacity:1}55%{fill-opacity:0}100%{stroke-dashoffset:0;opacity:1;fill-opacity:1}}" +
-    "@keyframes im-draw-loop{0%{stroke-dashoffset:1;opacity:0;fill-opacity:0}5%{opacity:1}22%{fill-opacity:0}40%,100%{stroke-dashoffset:0;opacity:1;fill-opacity:1}}" +
+    // Offset 2 and 0 both show the whole stroke, so a redraw starts from what is on screen.
+    "@keyframes im-redraw{0%{stroke-dashoffset:2}100%{stroke-dashoffset:0}}" +
+    "@keyframes im-redraw-loop{0%{stroke-dashoffset:2}40%,100%{stroke-dashoffset:0}}" +
+    "@keyframes im-resolid{0%,100%{opacity:1}50%{opacity:0.15}}" +
+    "@keyframes im-resolid-loop{0%,40%,100%{opacity:1}20%{opacity:0.15}}" +
     "@keyframes im-fade{0%{opacity:0;transform:scale(0.86)}100%{opacity:1;transform:none}}" +
     "@keyframes im-fade-rm{0%{opacity:0}100%{opacity:1}}" +
     "@keyframes im-breathe{50%{opacity:0.45}}" +

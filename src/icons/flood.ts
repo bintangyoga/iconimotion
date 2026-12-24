@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const FloodIcon = /* @__PURE__ */ createIcon({
   name: "flood",
   category: "weather",
-  accent: "wiggle",
+  accent: "nudge-right",
   nodes: [
     { d: "M6 14L6 11.7Q6 10.5 6.88 9.69L11.12 5.81Q12 5 12.88 5.81L17.12 9.69Q18 10.5 18 11.7L18 14" },
     { d: "M3 16.75C4.05 15.75 4.95 15.75 6 16.75C7.05 17.75 7.95 17.75 9 16.75C10.05 15.75 10.95 15.75 12 16.75C13.05 17.75 13.95 17.75 15 16.75C16.05 15.75 16.95 15.75 18 16.75C19.05 17.75 19.95 17.75 21 16.75", accent: true },

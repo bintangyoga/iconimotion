@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const GraphicsCardIcon = /* @__PURE__ */ createIcon({
   name: "graphics-card",
   category: "devices",
-  accent: "spin",
+  accent: "pulse",
+  amplitude: 2,
   nodes: [
     { d: "M3 3.5L3 20.5" },
     { d: "M3 6h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H3", shape: "solid" },

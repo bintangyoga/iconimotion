@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const GrassIcon = /* @__PURE__ */ createIcon({
   name: "grass",
   category: "nature",
-  accent: "wiggle",
+  accent: "sway",
   nodes: [
     { d: "M6.5 20.5C6.2 17 5 14.2 3 12.5", accent: true },
     { d: "M10 20.5c0-4.5.4-8.6 2-12.5", accent: true },

@@ -4,6 +4,7 @@ export const PinwheelIcon = /* @__PURE__ */ createIcon({
   name: "pinwheel",
   category: "baby",
   accent: "spin",
+  pivot: [12, 9.5],
   nodes: [
     { d: "M12 12L12 21" },
     { d: "M12 9.5L12 3.5C14.6 3.8 16.2 5.3 16.5 7.3Z", accent: true, shape: "solid" },

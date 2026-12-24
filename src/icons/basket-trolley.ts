@@ -9,7 +9,7 @@ export const BasketTrolleyIcon = /* @__PURE__ */ createIcon({
     { d: "M7.25 11L7.5 14", shape: "cut" },
     { d: "M11.25 11L11 14", shape: "cut" },
     { d: "M15.5 8.5L18.54 4.16Q19 3.5 19.8 3.5L21 3.5" },
-    { d: "M6.5 18a1.25 1.25 0 1 1 0 2.5a1.25 1.25 0 1 1 0 -2.5", accent: true, shape: "solid" },
-    { d: "M13 18a1.25 1.25 0 1 1 0 2.5a1.25 1.25 0 1 1 0 -2.5", accent: true, shape: "solid" },
+    { d: "M6.5 18a1.25 1.25 0 1 1 0 2.5a1.25 1.25 0 1 1 0 -2.5", shape: "solid" },
+    { d: "M13 18a1.25 1.25 0 1 1 0 2.5a1.25 1.25 0 1 1 0 -2.5", shape: "solid" },
   ],
 });

@@ -4,6 +4,7 @@ export const UltrasoundScreenIcon = /* @__PURE__ */ createIcon({
   name: "ultrasound-screen",
   category: "pregnancy",
   accent: "wiggle",
+  amplitude: 2.2,
   nodes: [
     { d: "M5 3H19a2.5 2.5 0 0 1 2.5 2.5V14.5a2.5 2.5 0 0 1 -2.5 2.5H5a2.5 2.5 0 0 1 -2.5 -2.5V5.5a2.5 2.5 0 0 1 2.5 -2.5Z" },
     { d: "M9 20.5L15 20.5" },

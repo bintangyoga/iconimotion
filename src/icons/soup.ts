@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SoupIcon = /* @__PURE__ */ createIcon({
   name: "soup",
   category: "food",
-  accent: "redraw",
+  accent: "rise",
   nodes: [
     { d: "M3.5 11.5h17a8.5 7.5 0 0 1-17 0Z", shape: "solid" },
     { d: "M9 20.5L15 20.5" },

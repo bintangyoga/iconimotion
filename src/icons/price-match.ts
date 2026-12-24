@@ -4,6 +4,7 @@ export const PriceMatchIcon = /* @__PURE__ */ createIcon({
   name: "price-match",
   category: "commerce",
   accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M4 5.88L4.75 5.19Q5.5 4.5 6.25 5.19L7.62 6.44Q8.5 7.25 8.5 8.45L8.5 18.3Q8.5 19.5 7.3 19.5L3.7 19.5Q2.5 19.5 2.5 18.3L2.5 8.45Q2.5 7.25 3.38 6.44Z", shape: "solid" },
     { d: "M5.5 8h.01", shape: "cut" },

@@ -4,6 +4,7 @@ export const PerfumeIcon = /* @__PURE__ */ createIcon({
   name: "perfume",
   category: "women",
   accent: "pulse",
+  amplitude: 2.2,
   nodes: [
     { d: "M8 10.5H16a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H8a2.5 2.5 0 0 1 -2.5 -2.5V13a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M10 13.5H14a1 1 0 0 1 1 1V16.5a1 1 0 0 1 -1 1H10a1 1 0 0 1 -1 -1V14.5a1 1 0 0 1 1 -1Z", shape: "cut" },

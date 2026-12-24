@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const CandleIcon = /* @__PURE__ */ createIcon({
   name: "candle",
   category: "household",
-  accent: "wiggle",
+  accent: "glow",
   nodes: [
     { d: "M10 10.5H14a1.5 1.5 0 0 1 1.5 1.5V19a1.5 1.5 0 0 1 -1.5 1.5H10a1.5 1.5 0 0 1 -1.5 -1.5V12a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
     { d: "M12 8.5L12 10.5" },

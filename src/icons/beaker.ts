@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BeakerIcon = /* @__PURE__ */ createIcon({
   name: "beaker",
   category: "education",
-  accent: "wiggle",
+  accent: "rise",
   nodes: [
     { d: "M5 3.5L19 3.5" },
     { d: "M6.5 3.5v15a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-15", shape: "solid" },

@@ -4,6 +4,7 @@ export const WaterBirthIcon = /* @__PURE__ */ createIcon({
   name: "water-birth",
   category: "pregnancy",
   accent: "beat",
+  amplitude: 2.2,
   nodes: [
     { d: "M3 11.5h18v3a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6Z", shape: "solid" },
     { d: "M6 15.25C7.05 14.25 7.95 14.25 9 15.25C10.05 16.25 10.95 16.25 12 15.25C13.05 14.25 13.95 14.25 15 15.25C16.05 16.25 16.95 16.25 18 15.25", shape: "cut" },

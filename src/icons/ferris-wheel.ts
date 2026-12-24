@@ -4,6 +4,7 @@ export const FerrisWheelIcon = /* @__PURE__ */ createIcon({
   name: "ferris-wheel",
   category: "travel",
   accent: "spin",
+  pivot: [12, 10],
   nodes: [
     { d: "M12 3.5a6.5 6.5 0 1 1 0 13a6.5 6.5 0 1 1 0 -13", accent: true, shape: "solid" },
     { d: "M12 3.5L12 16.5", accent: true, shape: "cut" },

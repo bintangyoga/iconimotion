@@ -392,18 +392,44 @@ RECAT = {
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geom import classify  # noqa: E402
+from motion import MOTION  # noqa: E402
+
+
+def apply_motion(accent, nodes, m):
+    """The icon's accent, strokes and extra definition lines after its entry in motion.py."""
+    accent = m.get("accent", accent)
+    moves = m.get("moves")
+    if moves is not None:
+        if moves == "all":
+            order = {}
+        elif isinstance(moves[0], list):
+            order = {i: k + 1 for k, piece in enumerate(moves) for i in piece}
+        else:
+            order = {i: True for i in moves}
+        nodes = [{**{k: v for k, v in n.items() if k != "accent"}, **({"accent": order[i]} if i in order else {})}
+                 for i, n in enumerate(nodes)]
+    extra = ""
+    if "pivot" in m:
+        extra += f'  pivot: [{f(m["pivot"][0])}, {f(m["pivot"][1])}],\n'
+    if "amplitude" in m:
+        extra += f'  amplitude: {f(m["amplitude"])},\n'
+    return accent, nodes, extra
+
+unknown = set(MOTION) - set(I)
+assert not unknown, f"motion.py names icons that do not exist: {sorted(unknown)}"
 
 only = set(sys.argv[2:]) or (set(_r7_owner) if os.environ.get('R7_ONLY') else set())
 for name, (accent, nodes, cat) in I.items():
     if only and name not in only:
         continue
     cat = RECAT.get(name, cat)
+    accent, nodes, extra = apply_motion(accent, nodes, MOTION.get(name, {}))
     roles = classify([n["d"] for n in nodes], {i: n["role"] for i, n in enumerate(nodes) if n.get("role")})
     lines = []
     for n, role in zip(nodes, roles):
         parts = [f'd: "{n["d"]}"']
         if n.get("accent"):
-            parts.append("accent: true")
+            parts.append("accent: true" if n["accent"] is True else f'accent: {n["accent"]}')
         if n.get("fillable"):
             parts.append("fillable: true")
         if n.get("filled"):
@@ -417,7 +443,7 @@ export const {pascal(name)}Icon = /* @__PURE__ */ createIcon({{
   name: "{name}",
   category: "{cat}",
   accent: "{accent}",
-  nodes: [
+{extra}  nodes: [
 {chr(10).join(lines)}
   ],
 }});

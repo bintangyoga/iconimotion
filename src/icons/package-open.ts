@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PackageOpenIcon = /* @__PURE__ */ createIcon({
   name: "package-open",
   category: "commerce",
-  accent: "lid",
+  accent: "lift",
   nodes: [
     { d: "M6.5 11H17.5a2 2 0 0 1 2 2V18.5a2 2 0 0 1 -2 2H6.5a2 2 0 0 1 -2 -2V13a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M12 11L12 15", shape: "cut" },

@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const VirusIcon = /* @__PURE__ */ createIcon({
   name: "virus",
   category: "health",
-  accent: "cog",
+  accent: "spin",
+  pivot: [12.01, 12],
   nodes: [
     { d: "M12 6.5a5.5 5.5 0 1 1 0 11a5.5 5.5 0 1 1 0 -11", shape: "solid" },
     { d: "M12 6.5L12 4" },

@@ -4,6 +4,7 @@ export const AntIcon = /* @__PURE__ */ createIcon({
   name: "ant",
   category: "nature",
   accent: "wiggle",
+  amplitude: 2.4,
   nodes: [
     { d: "M12 4.25a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "solid" },
     { d: "M12 8.5a1.75 2.25 0 1 1 0 4.5a1.75 2.25 0 1 1 0 -4.5", shape: "solid" },

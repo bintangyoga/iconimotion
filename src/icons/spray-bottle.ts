@@ -4,6 +4,7 @@ export const SprayBottleIcon = /* @__PURE__ */ createIcon({
   name: "spray-bottle",
   category: "household",
   accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M7 3.5H12.5a1.5 1.5 0 0 1 1.5 1.5V6a1.5 1.5 0 0 1 -1.5 1.5H7a1.5 1.5 0 0 1 -1.5 -1.5V5a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
     { d: "M14 5.5L15.5 5.5" },

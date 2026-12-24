@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const HumidifierIcon = /* @__PURE__ */ createIcon({
   name: "humidifier",
   category: "baby",
-  accent: "nudge-up",
+  accent: "rise",
   nodes: [
     { d: "M6.5 20.5V15.5a5.5 5.5 0 0 1 11 0v5Z", shape: "solid" },
     { d: "M12 13.87C12.98 14.99 13.68 15.89 13.68 16.81A1.68 1.68 0 0 1 10.32 16.81C10.32 15.89 11.02 14.99 12 13.87Z", shape: "cut" },

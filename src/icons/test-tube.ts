@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TestTubeIcon = /* @__PURE__ */ createIcon({
   name: "test-tube",
   category: "health",
-  accent: "tilt",
+  accent: "rise",
   nodes: [
     { d: "M7.5 3.5L16.5 3.5" },
     { d: "M9.5 3.5V17a2.5 2.5 0 0 0 5 0V3.5", shape: "solid" },

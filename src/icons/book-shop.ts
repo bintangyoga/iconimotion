@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BookShopIcon = /* @__PURE__ */ createIcon({
   name: "book-shop",
   category: "commerce",
-  accent: "flip",
+  accent: "pulse",
   nodes: [
     { d: "M3.5 6.25L4.09 4.91Q4.5 4 5.5 4L18.5 4Q19.5 4 19.91 4.91L21.09 7.59Q21.5 8.5 20.5 8.5L3.5 8.5Q2.5 8.5 2.91 7.59Z", shape: "solid" },
     { d: "M8.25 4L7.25 8.5", shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const StockTransferIcon = /* @__PURE__ */ createIcon({
   name: "stock-transfer",
   category: "commerce",
-  accent: "nudge-right",
+  accent: "pulse",
   nodes: [
     { d: "M4.5 3H8a2 2 0 0 1 2 2V8a2 2 0 0 1 -2 2H4.5a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M2.5 5.5L10 5.5", shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const VacuumIcon = /* @__PURE__ */ createIcon({
   name: "vacuum",
   category: "household",
-  accent: "wiggle",
+  accent: "nudge-right",
   nodes: [
     { d: "M6 13H9.5a3 3 0 0 1 3 3V17.5a3 3 0 0 1 -3 3H6a3 3 0 0 1 -3 -3V16a3 3 0 0 1 3 -3Z", shape: "solid" },
     { d: "M7.75 16.75h.01", shape: "cut" },

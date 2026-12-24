@@ -10,6 +10,6 @@ export const CapeIcon = /* @__PURE__ */ createIcon({
     { d: "M15.88 4L16.67 3.12Q17 2.75 16.51 2.86L12.99 3.64Q12.5 3.75 12.92 4.03L14.33 4.97Q14.75 5.25 15.08 4.88Z", shape: "solid" },
     { d: "M9 9.5L7.75 17.5", shape: "cut" },
     { d: "M15 9.5L16.25 17.5", shape: "cut" },
-    { d: "M12 6.75h.01", accent: true, shape: "cut" },
+    { d: "M12 6.75h.01", shape: "cut" },
   ],
 });

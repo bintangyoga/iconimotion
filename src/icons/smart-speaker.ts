@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SmartSpeakerIcon = /* @__PURE__ */ createIcon({
   name: "smart-speaker",
   category: "devices",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M12 3H12a5 5 0 0 1 5 5V16a5 5 0 0 1 -5 5H12a5 5 0 0 1 -5 -5V8a5 5 0 0 1 5 -5Z", shape: "solid" },
     { d: "M10 13h.01", shape: "cut" },

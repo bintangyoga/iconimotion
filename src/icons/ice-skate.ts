@@ -9,6 +9,6 @@ export const IceSkateIcon = /* @__PURE__ */ createIcon({
     { d: "M11 7L8.5 7", shape: "cut" },
     { d: "M8.5 15.5L8.5 19" },
     { d: "M16 15.5L16 19" },
-    { d: "M4 19h14.5a2 2 0 0 0 2-2", accent: true },
+    { d: "M4 19h14.5a2 2 0 0 0 2-2" },
   ],
 });

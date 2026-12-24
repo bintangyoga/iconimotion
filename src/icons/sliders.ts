@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const SlidersIcon = /* @__PURE__ */ createIcon({
   name: "sliders",
   category: "actions",
-  accent: "pulse",
+  accent: "nudge-left",
+  amplitude: 0.7,
   nodes: [
     { d: "M4 8L11.5 8" },
     { d: "M16.5 8L20 8" },

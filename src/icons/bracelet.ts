@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BraceletIcon = /* @__PURE__ */ createIcon({
   name: "bracelet",
   category: "women",
-  accent: "spin",
+  accent: "swing",
   nodes: [
     { d: "M12 5a7 7 0 1 1 0 14a7 7 0 1 1 0 -14" },
     { d: "M12 3.4a1.6 1.6 0 1 1 0 3.2a1.6 1.6 0 1 1 0 -3.2", accent: true, shape: "solid" },

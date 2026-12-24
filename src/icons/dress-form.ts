@@ -9,6 +9,6 @@ export const DressFormIcon = /* @__PURE__ */ createIcon({
     { d: "M11.75 2.5H12.25a1 1 0 0 1 1 1V4.5a1 1 0 0 1 -1 1H11.75a1 1 0 0 1 -1 -1V3.5a1 1 0 0 1 1 -1Z", shape: "solid" },
     { d: "M12 16.75L12 20.5" },
     { d: "M8.5 20.5L15.5 20.5" },
-    { d: "M6.5 11.5L17.5 11.5", accent: true, shape: "cut" },
+    { d: "M6.5 11.5L17.5 11.5", shape: "cut" },
   ],
 });

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const InvestmentIcon = /* @__PURE__ */ createIcon({
   name: "investment",
   category: "finance",
-  accent: "wiggle",
+  accent: "sway",
   nodes: [
     { d: "M12 11.25a4.75 4.75 0 1 1 0 9.5a4.75 4.75 0 1 1 0 -9.5", shape: "solid" },
     { d: "M12 14a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "cut" },

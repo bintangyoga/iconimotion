@@ -5,6 +5,7 @@ import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import * as React from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
+  ACCENT_NAMES,
   ArrowRightIcon,
   BellIcon,
   CheckIcon,
@@ -32,6 +33,15 @@ if (typeof window.AnimationEvent === "undefined") {
 }
 
 const svgOf = (container: HTMLElement) => container.querySelector("svg") as SVGSVGElement;
+
+/** jsdom's PointerEvent support varies by version, so build the event from a MouseEvent. */
+const pointer = (target: Element, type: string, pointerType: string, relatedTarget: Element | null = null) => {
+  const event = new MouseEvent(type, { bubbles: true, composed: true, relatedTarget });
+  Object.defineProperty(event, "pointerType", { value: pointerType });
+  act(() => {
+    target.dispatchEvent(event);
+  });
+};
 
 describe("rendering", () => {
   it("renders every built-in icon with path-only strokes on a 24 grid (outline)", () => {
@@ -340,6 +350,97 @@ describe("motion", () => {
     expect(svg.getAttribute("data-im-rm")).toBe("always");
   });
 
+  it("puts pivot and amplitude on the accent group, in the mask too, and drops them for an override", () => {
+    const Clock = createIcon({
+      name: "corner-clock",
+      accent: "hand",
+      pivot: [17.5, 16],
+      amplitude: 1.5,
+      nodes: [
+        { d: "M4 4h16v16H4Z", shape: "solid" },
+        { d: "M17.5 14v2h1", shape: "cut", accent: true },
+      ],
+    });
+    const groups = svgOf(render(<Clock variant="filled" />).container).querySelectorAll<SVGGElement>("g.im-a");
+    expect(groups.length).toBe(2);
+    for (const g of groups) {
+      expect(g.style.getPropertyValue("--_imb")).toBe("view-box");
+      expect(g.style.getPropertyValue("--_imo")).toBe("17.5px 16px");
+      expect(g.style.getPropertyValue("--_ima")).toBe("1.5");
+    }
+    cleanup();
+    const other = svgOf(render(<Clock accent="pulse" />).container).querySelector("g.im-a");
+    expect(other?.getAttribute("style") ?? "").toBe("");
+  });
+
+  it("splits neighbours with different accent numbers into separate pieces", () => {
+    const Bags = createIcon({
+      name: "two-bags",
+      accent: "swing",
+      nodes: [{ d: "M12 3v18" }, { d: "M4 12h4", accent: 1 }, { d: "M4 14h4", accent: 1 }, { d: "M16 12h4", accent: 2 }],
+    });
+    const groups = svgOf(render(<Bags />).container).querySelectorAll("g.im-a");
+    expect([...groups].map((g) => g.querySelectorAll("path").length)).toEqual([2, 1]);
+  });
+
+  it("keeps an accent playing after the pointer leaves, until the animation ends", () => {
+    const { container } = render(
+      <button type="button">
+        <BellIcon />
+        <HeartIcon trigger="focus" />
+      </button>,
+    );
+    const button = container.querySelector("button") as HTMLButtonElement;
+    const [bell, heart] = container.querySelectorAll("svg") as unknown as [SVGSVGElement, SVGSVGElement];
+    pointer(button, "pointerover", "mouse");
+    expect(bell.hasAttribute("data-im-play")).toBe(true);
+    expect(heart.hasAttribute("data-im-play")).toBe(false);
+    pointer(button, "pointerout", "mouse");
+    expect(bell.hasAttribute("data-im-play")).toBe(true);
+    fireEvent.animationEnd(bell.querySelector("g.im-a") as Element, { animationName: "im-swing" });
+    expect(bell.hasAttribute("data-im-play")).toBe(false);
+  });
+
+  it("does not play again while the pointer moves around inside the same button", () => {
+    const { container } = render(
+      <button type="button">
+        <span>Save</span>
+        <BellIcon />
+      </button>,
+    );
+    const button = container.querySelector("button") as HTMLButtonElement;
+    pointer(container.querySelector("span") as Element, "pointerover", "mouse", button);
+    expect(svgOf(container).hasAttribute("data-im-play")).toBe(false);
+  });
+
+  it("plays on tap on touch screens, not when a finger lands to scroll", () => {
+    const { container } = render(<BellIcon />);
+    const svg = svgOf(container);
+    pointer(svg, "pointerover", "touch");
+    pointer(svg, "pointerdown", "touch");
+    expect(svg.hasAttribute("data-im-play")).toBe(false);
+    pointer(svg, "pointerup", "touch");
+    expect(svg.hasAttribute("data-im-play")).toBe(true);
+  });
+
+  it("leaves looping and untriggered icons alone", () => {
+    const { container } = render(
+      <button type="button">
+        <BellIcon trigger={["hover", "loop"]} />
+        <HeartIcon trigger="none" />
+      </button>,
+    );
+    pointer(container.querySelector("button") as Element, "pointerover", "mouse");
+    for (const svg of container.querySelectorAll("svg")) expect(svg.hasAttribute("data-im-play")).toBe(false);
+  });
+
+  it("finishes the accent of a short-lived active state", () => {
+    const { container, rerender } = render(<BellIcon active />);
+    rerender(<BellIcon active={false} />);
+    expect(svgOf(container).hasAttribute("data-im-active")).toBe(false);
+    expect(svgOf(container).hasAttribute("data-im-play")).toBe(true);
+  });
+
   it("injects the stylesheet once", () => {
     render(
       <>
@@ -360,6 +461,30 @@ describe("stylesheet", () => {
     expect(iconimotionCss).toContain("@media (hover:hover)");
     expect(iconimotionCss).toContain("@keyframes im-tint{");
     expect(iconimotionCss).toContain("--im-secondary-opacity");
+  });
+
+  it("gives every accent its own length and lets --im-accent-duration override it", () => {
+    for (const name of ACCENT_NAMES) {
+      expect(iconimotionCss).toMatch(new RegExp(`\\[data-im-accent="${name}"\\]\\{--_imn:\\d+ms`));
+    }
+    expect(iconimotionCss).toContain("--_imad:var(--im-accent-duration,var(--_imn,600ms))");
+  });
+
+  it("starts and ends every accent at rest, so nothing jumps", () => {
+    for (const name of ["swing", "sway", "wiggle", "shake", "beat", "bounce", "fall", "rise", "glow", "open", "press"]) {
+      const frames = iconimotionCss.match(new RegExp(`@keyframes im-${name}\\{0%\\{([^}]*)\\}.*?100%\\{([^}]*)\\}\\}`));
+      const rest = (s?: string) => s?.replace(/;animation-timing-function:[^;]*/, "");
+      expect(rest(frames?.[1])).toBe(frames?.[2]);
+    }
+    // A redraw starts from the full stroke that is on screen.
+    expect(iconimotionCss).toContain("@keyframes im-redraw{0%{stroke-dashoffset:2}100%{stroke-dashoffset:0}}");
+  });
+
+  it("moves solid shapes on redraw in filled, where there is no stroke to draw", () => {
+    expect(iconimotionCss).toContain("@keyframes im-resolid{");
+    const chart = svgOf(render(<IconiMotion name="chart-column" variant="filled" />).container);
+    expect(chart.getAttribute("data-im-accent")).toBe("redraw");
+    expect(chart.querySelectorAll("g.im-a path.im-s").length).toBeGreaterThan(0);
   });
 
   it("keeps base styles at zero specificity so host classes win", () => {

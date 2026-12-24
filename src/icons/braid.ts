@@ -4,6 +4,7 @@ export const BraidIcon = /* @__PURE__ */ createIcon({
   name: "braid",
   category: "women",
   accent: "wiggle",
+  amplitude: 2.2,
   nodes: [
     { d: "M8.75 3h6.5c.9 1.4.6 2.6-.6 3.6 1.4 1 1.6 2.3.5 3.6 1.2 1 1.3 2.2.3 3.4.8.9.6 1.6-.2 2.4h-6.5c-.8-.8-1-1.5-.2-2.4-1-1.2-.9-2.4.3-3.4-1.1-1.3-.9-2.6.5-3.6-1.2-1-1.5-2.2-.6-3.6Z", shape: "solid" },
     { d: "M9.25 5.1L11.57 6.45Q12 6.7 12.43 6.45L14.75 5.1", shape: "cut" },

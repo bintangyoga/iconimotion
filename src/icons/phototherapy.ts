@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PhototherapyIcon = /* @__PURE__ */ createIcon({
   name: "phototherapy",
   category: "baby",
-  accent: "pulse",
+  accent: "glow",
   nodes: [
     { d: "M5.5 2.75H18.5a1.5 1.5 0 0 1 1.5 1.5V4.25a1.5 1.5 0 0 1 -1.5 1.5H5.5a1.5 1.5 0 0 1 -1.5 -1.5V4.25a1.5 1.5 0 0 1 1.5 -1.5Z", shape: "solid" },
     { d: "M12 8L12 9.5", accent: true },

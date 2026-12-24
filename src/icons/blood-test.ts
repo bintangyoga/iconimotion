@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const BloodTestIcon = /* @__PURE__ */ createIcon({
   name: "blood-test",
   category: "health",
-  accent: "nudge-down",
+  accent: "fall",
   nodes: [
     { d: "M4.5 3.5L11.5 3.5" },
     { d: "M6 3.5V16a2 2 0 0 0 4 0V3.5", shape: "solid" },

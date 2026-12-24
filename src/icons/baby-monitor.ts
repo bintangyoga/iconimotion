@@ -4,6 +4,7 @@ export const BabyMonitorIcon = /* @__PURE__ */ createIcon({
   name: "baby-monitor",
   category: "baby",
   accent: "beat",
+  amplitude: 2.2,
   nodes: [
     { d: "M9 8.5L9 3.5" },
     { d: "M8.5 8.5H15.5a3 3 0 0 1 3 3V18a3 3 0 0 1 -3 3H8.5a3 3 0 0 1 -3 -3V11.5a3 3 0 0 1 3 -3Z", shape: "solid" },

@@ -10,7 +10,7 @@ export const KiltIcon = /* @__PURE__ */ createIcon({
     { d: "M8 6.25L6.75 17.75", shape: "cut" },
     { d: "M16 6.25L17.25 17.75", shape: "cut" },
     { d: "M5.6 14.5L18.4 14.5", shape: "cut" },
-    { d: "M10 8h4v2.5a2 2 0 0 1-4 0Z", accent: true, shape: "cut" },
-    { d: "M12 12.5L12 14.5", accent: true, shape: "cut" },
+    { d: "M10 8h4v2.5a2 2 0 0 1-4 0Z", shape: "cut" },
+    { d: "M12 12.5L12 14.5", shape: "cut" },
   ],
 });

@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const MailboxIcon = /* @__PURE__ */ createIcon({
   name: "mailbox",
   category: "household",
-  accent: "wiggle",
+  accent: "sway",
+  pivot: [16.5, 11],
   nodes: [
     { d: "M3.5 17.5V11.5a4 4 0 0 1 8 0v6Z", shape: "solid" },
     { d: "M7.5 7.5h9a4 4 0 0 1 4 4v6h-9" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SerumDropperIcon = /* @__PURE__ */ createIcon({
   name: "serum-dropper",
   category: "women",
-  accent: "bounce",
+  accent: "fall",
   nodes: [
     { d: "M6 11H10.5a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H6a2.5 2.5 0 0 1 -2.5 -2.5V13.5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M6.25 8H10.25a0.75 0.75 0 0 1 0.75 0.75V10.25a0.75 0.75 0 0 1 -0.75 0.75H6.25a0.75 0.75 0 0 1 -0.75 -0.75V8.75a0.75 0.75 0 0 1 0.75 -0.75Z", shape: "solid" },

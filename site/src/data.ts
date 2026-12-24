@@ -105,7 +105,7 @@ export const PACKAGE_MANAGERS = [
 export const FAQ: { q: string; a: string }[] = [
   {
     q: "What is iconimotion?",
-    a: "iconimotion is an open-source library of 2,521 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover or focus. It comes in outline, duotone and filled variants.",
+    a: "iconimotion is an open-source library of 2,521 animated SVG icons for React. Each icon draws its strokes in on mount and plays one small accent, such as a nudge, swing or beat, on hover, tap or focus. It comes in outline, duotone and filled variants.",
   },
   {
     q: "Can I import only one category?",
@@ -117,7 +117,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Does it need Framer Motion or another animation library?",
-    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 2,521 icons are about 270 kB gzipped, and a single icon costs about 4.5 kB.",
+    a: "No. The motion is plain CSS and SVG, so there is no animation runtime. All 2,521 icons are about 270 kB gzipped, and a single icon costs about 5.7 kB.",
   },
   {
     q: "Does it work with Next.js and server rendering?",
@@ -155,12 +155,13 @@ export const PROPS_TABLE: [string, string, string][] = [
   ["color", "currentColor", "Stroke colour"],
   ["strokeWidth", "1.75", "On the 24-unit grid"],
   ["absoluteStrokeWidth", "false", "Same thickness at any size"],
-  ["trigger", "hover, focus", "hover, focus, mount, inView, loop or none"],
+  ["trigger", "hover, focus", "hover (tap on touch screens), focus, mount, inView, loop or none"],
   ["active", "", "Plays the accent while true"],
   ["entrance", "draw", "draw, fade or none"],
-  ["accent", "per icon", "nudge-right, swing, beat, pop, spin and more"],
+  ["accent", "per icon", "nudge-right, swing, sway, beat, fall, glow and more"],
   ["duration", "450", "Entrance in ms or any CSS time"],
-  ["easing", "elegant", "elegant, smooth, snappy, linear or any CSS easing"],
+  ["accentDuration", "per accent", "Accent in ms or any CSS time"],
+  ["easing", "elegant", "Entrance: elegant, smooth, snappy, linear or any CSS easing"],
   ["secondaryColor", "color", "Duotone tint"],
   ["reducedMotion", "user", "user, always or never"],
 ];

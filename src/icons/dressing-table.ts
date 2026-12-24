@@ -4,6 +4,7 @@ export const DressingTableIcon = /* @__PURE__ */ createIcon({
   name: "dressing-table",
   category: "women",
   accent: "pulse",
+  amplitude: 2.6,
   nodes: [
     { d: "M12 2.75a3.5 4 0 1 1 0 8a3.5 4 0 1 1 0 -8", shape: "solid" },
     { d: "M11 7L12.25 5.5", accent: true, shape: "cut" },

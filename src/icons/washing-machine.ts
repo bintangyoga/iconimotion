@@ -4,6 +4,7 @@ export const WashingMachineIcon = /* @__PURE__ */ createIcon({
   name: "washing-machine",
   category: "household",
   accent: "wiggle",
+  amplitude: 2.6,
   nodes: [
     { d: "M6.5 2.5H17.5a2.5 2.5 0 0 1 2.5 2.5V19a2.5 2.5 0 0 1 -2.5 2.5H6.5a2.5 2.5 0 0 1 -2.5 -2.5V5a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M4 7L20 7", shape: "cut" },

@@ -9,7 +9,7 @@ export const ToyWagonIcon = /* @__PURE__ */ createIcon({
     { d: "M3.5 12.75L16.5 12.75", shape: "cut" },
     { d: "M7 16.5a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "solid" },
     { d: "M13.5 16.5a2 2 0 1 1 0 4a2 2 0 1 1 0 -4", shape: "solid" },
-    { d: "M16.5 13L20.25 6.5", accent: true },
-    { d: "M18.75 5.75L21.5 7.25", accent: true },
+    { d: "M16.5 13L20.25 6.5" },
+    { d: "M18.75 5.75L21.5 7.25" },
   ],
 });

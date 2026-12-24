@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const NailFileIcon = /* @__PURE__ */ createIcon({
   name: "nail-file",
   category: "women",
-  accent: "wiggle",
+  accent: "nudge-up-right",
   nodes: [
     { d: "M3.5 21v-5.25a3.75 3.75 0 0 1 7.5 0V21" },
     { d: "M5.25 17.5v-1.75a2 2 0 0 1 4 0v1.75Z", shape: "solid" },

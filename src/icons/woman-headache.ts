@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const WomanHeadacheIcon = /* @__PURE__ */ createIcon({
   name: "woman-headache",
   category: "women",
-  accent: "wiggle",
+  accent: "glow",
   nodes: [
     { d: "M4.5 21a7.5 7.5 0 0 1 15 0" },
     { d: "M12 6.5a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0 -5.5", shape: "solid" },

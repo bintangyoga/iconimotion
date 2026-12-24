@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const SmokeDetectorIcon = /* @__PURE__ */ createIcon({
   name: "smoke-detector",
   category: "household",
-  accent: "lift",
+  accent: "rise",
   nodes: [
     { d: "M3 4L21 4" },
     { d: "M5.5 4h13v1.5a4 4 0 0 1-4 4h-5a4 4 0 0 1-4-4Z", shape: "solid" },

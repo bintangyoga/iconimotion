@@ -3,7 +3,8 @@ import { createIcon } from "../core/createIcon";
 export const PaymentPendingIcon = /* @__PURE__ */ createIcon({
   name: "payment-pending",
   category: "marketplace",
-  accent: "flip",
+  accent: "wiggle",
+  amplitude: 1.8,
   nodes: [
     { d: "M12.5 19.5H6A2.5 2.5 0 0 1 3.5 17V5A2.5 2.5 0 0 1 6 2.5h5A2.5 2.5 0 0 1 13.5 5v8.5", shape: "solid" },
     { d: "M8.5 5.67L8.5 12.99", shape: "cut" },

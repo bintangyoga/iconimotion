@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const TowelRackIcon = /* @__PURE__ */ createIcon({
   name: "towel-rack",
   category: "household",
-  accent: "wiggle",
+  accent: "swing",
   nodes: [
     { d: "M3.5 5L20.5 5" },
     { d: "M3.5 3.5L3.5 6.5" },

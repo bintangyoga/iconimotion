@@ -4,6 +4,7 @@ export const BabyToothbrushIcon = /* @__PURE__ */ createIcon({
   name: "baby-toothbrush",
   category: "baby",
   accent: "wiggle",
+  amplitude: 2.3,
   nodes: [
     { d: "M5.44 16.51L18.13 10.59A2 2 -25 0 1 20.79 11.56L20.79 11.56A2 2 -25 0 1 19.82 14.21L7.14 20.13A2 2 -25 0 1 4.48 19.16L4.48 19.16A2 2 -25 0 1 5.44 16.51Z", shape: "solid" },
     { d: "M12.89 10L14.05 12.49" },

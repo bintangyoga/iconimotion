@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const RingBoxIcon = /* @__PURE__ */ createIcon({
   name: "ring-box",
   category: "women",
-  accent: "lid",
+  accent: "lift",
   nodes: [
     { d: "M6 3H18a2 2 0 0 1 2 2V10a2 2 0 0 1 -2 2H6a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2Z", shape: "solid" },
     { d: "M12 7.25a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0 -5", accent: true, shape: "cut" },

@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const AbacusIcon = /* @__PURE__ */ createIcon({
   name: "abacus",
   category: "education",
-  accent: "wiggle",
+  accent: "nudge-right",
   nodes: [
     { d: "M6 3.5H18a2.5 2.5 0 0 1 2.5 2.5V18a2.5 2.5 0 0 1 -2.5 2.5H6a2.5 2.5 0 0 1 -2.5 -2.5V6a2.5 2.5 0 0 1 2.5 -2.5Z", shape: "solid" },
     { d: "M3.5 8L20.5 8", shape: "cut" },

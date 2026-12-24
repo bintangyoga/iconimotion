@@ -3,7 +3,7 @@ import { createIcon } from "../core/createIcon";
 export const PottedPlantIcon = /* @__PURE__ */ createIcon({
   name: "potted-plant",
   category: "household",
-  accent: "wiggle",
+  accent: "sway",
   nodes: [
     { d: "M12 13.5L15.8 13.5Q17 13.5 16.75 14.67L15.75 19.33Q15.5 20.5 14.3 20.5L9.7 20.5Q8.5 20.5 8.25 19.33L7.25 14.67Q7 13.5 8.2 13.5Z", shape: "solid" },
     { d: "M12 13.5L12 9" },
