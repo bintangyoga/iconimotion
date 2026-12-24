@@ -116,8 +116,11 @@ icon("cashier", "nudge-up",
      A(rect(14, 3, 6, 3, 1), role="solid"), A(line(17, 6, 17, 9.25)),
      A(rect(13.75, 9.25, 7, 4.75, 1.25), role="solid"), A(dot(16, 11.75), role="cut"), A(dot(18.5, 11.75), role="cut"), cat="commerce")
 icon("deposit-bag", "wiggle",
-     P(poly((4.5, 7), (19.5, 7), (21, 20.5), (3, 20.5), closed=True, r=2), role="solid"), P(line(4.25, 10.5, 19.75, 10.5), role="cut"),
-     A(rect(16, 10.5, 2.25, 3.75, .9), role="cut"), *_commerce_b_dollar_at(.3, 10.75, 15.75, accent=False), cat="commerce")
+     P(poly((4.9, 3.25), (19.1, 3.25), (21, 20.75), (3, 20.75), closed=True, r=2.5), role="solid"),
+     P(line(4.5, 7.5, 19.5, 7.5), role="cut"), A(line(17, 7.5, 17, 10.75), role="cut"),
+     P("M14.75 13C14.25 12.2 13.25 11.9 12 11.9C10.4 11.9 9.25 12.5 9.25 13.5C9.25 15.75 14.75 14.5 14.75 16.75"
+       "C14.75 17.75 13.6 18.35 12 18.35C10.75 18.35 9.75 18.1 9.25 17.3", role="cut"),
+     P("M12 10.9V11.9M12 18.35V18.6", role="cut"), cat="commerce")
 icon("tip-jar", "nudge-down",
      P(poly((8, 8.5), (16, 8.5), (16, 9.75), (18.5, 12.25), (18.5, 20.5), (5.5, 20.5), (5.5, 12.25), (8, 9.75), closed=True, r=1.2), role="solid"),
      *_commerce_b_dollar_at(.26, 12, 15.5, accent=False), A(circle(12, 4.5, 1.75)), cat="commerce")

@@ -34,10 +34,11 @@ icon("highlighter", "redraw",
          (poly((9, 12), (15, 12), (14, 15), (10, 15), closed=True, r=.8), "solid"),
          (poly((10.5, 15), (13.5, 15), (13.5, 16.5), (10.5, 18.5), closed=True, r=.6), "solid"))],
      A(line(3.5, 20.5, 11, 20.5)), cat="education")
-icon("glue-stick", "lift", *[(A if a else P)(move(rotate_at(d, 35, 12, 12.75), 0, -.75), role=r) for d, r, a in (
-         ("M8 10V7.5a4 3 0 0 1 8 0V10", "solid", True),
-         (rect(8, 10, 8, 11, 2), "solid", False), (line(8, 10, 16, 10), "cut", False), (line(8, 17.5, 16, 17.5), "cut", False),
-     )], cat="education")
+icon("glue-stick", "nudge-right", *[A(move(rotate_at(d, 40, 12, 10), 1.9, 1.1), role=r) for d, r in (
+         (rect(8, 1.5, 8, 3, 1.25), "solid"), (rect(7.25, 4.5, 9.5, 7, 1.5), "solid"),
+         ("M8.9 11.5H15.1V13.75A1.25 1.25 0 0 1 13.85 15H10.15A1.25 1.25 0 0 1 8.9 13.75Z", "solid"),
+         (line(8.75, 4.5, 15.25, 4.5), "cut"), (line(8.9, 11.5, 15.1, 11.5), "cut"),
+     )], P("M2.75 20.75q1.5-1.5 3 0t3 0t3 0t3 0"), cat="education")
 icon("inkwell", "tilt",
      P(rect(5, 13.5, 11, 7, 2), role="solid"), P(rect(7.5, 11, 6, 2.5, 1), role="solid"),
      A("M20.5 3c-4.5 0-8 2.5-9 7l-.5 2.5h2c4.5-1 7-4.5 7.5-9.5Z", role="solid"), A(line(16.5, 7, 10.5, 13), role="cut"),

@@ -15,7 +15,8 @@ export default defineConfig({
   },
   format: ["esm", "cjs"],
   dts: true,
-  sourcemap: true,
+  // Everything in dist is published; maps were more than half of the package.
+  sourcemap: false,
   clean: true,
   target: "es2020",
   external: ["react"],

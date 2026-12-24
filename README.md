@@ -229,6 +229,10 @@ npm run site:build     # prerender the showcase into site/dist
 
 The showcase at iconimotion.bintangyoga.dev deploys from `main` through `.github/workflows/deploy-site.yml`.
 
+## Changes between versions
+
+See the [changelog](https://github.com/bintangyoga/iconimotion/blob/main/CHANGELOG.md). In 2.5.0, `duration` and `easing` only affect entrances; use `accentDuration` for the hover motion.
+
 ## Upgrading from 0.0.x
 
 - `size` now defaults to 24 (was 20) and accepts CSS lengths.

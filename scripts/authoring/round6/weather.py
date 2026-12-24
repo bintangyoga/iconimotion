@@ -37,8 +37,10 @@ icon("cloud-moon-rain", "nudge-down", P(place(_weather_moon, .48, 7, 7)), P(_wea
 # ---------- storms ----------
 icon("tornado", "wiggle", P(line(3.5, 4.5, 20.5, 4.5)), P(line(5.5, 8.5, 18.5, 8.5)), P(line(9, 12.5, 19, 12.5)),
      P(line(10, 16.5, 16, 16.5)), P(line(8.5, 20.5, 11.5, 20.5)), cat="weather")
-_weather_arm = "M8.5 12c0-5 4-8 10-8"
-icon("hurricane", "spin", A(circle(12, 12, 3.5)), A(_weather_arm), A(rot180(_weather_arm)), cat="weather")
+icon("hurricane", "spin",
+     A("M19.5 3.25C10.5 2.25 4.75 6.25 4.75 12.25C4.75 14.5 5.75 16 7.25 17C6.75 18.5 6 19.75 4.5 20.75"
+       "C13.5 21.75 19.25 17.75 19.25 11.75C19.25 9.5 18.25 8 16.75 7C17.25 5.5 18 4.25 19.5 3.25Z", role="solid"),
+     A(circle(12, 12, 2.5), role="hole"), cat="weather")
 icon("eclipse", "spin", P(circle(12, 12, 8.5)), A("M12 3.5a6.25 6.25 0 1 0 8.5 8.5"), cat="weather")
 icon("flood", "wiggle", P(poly((6, 14), (6, 10.5), (12, 5), (18, 10.5), (18, 14), r=1.2)),
      A(wave(16.75, x0=3, x1=21, amp=1, n=6)), A(wave(20.25, x0=3, x1=21, amp=1, n=6)), cat="weather")
@@ -74,8 +76,9 @@ icon("windsock", "wiggle", P(line(5, 3.5, 5, 21)),
 icon("weather-vane", "wiggle", A(line(7.5, 6, 19.5, 6)), A(chev((16.5, 3.5), (19.5, 6), (16.5, 8.5))),
      A(poly((3.5, 3.5), (7.5, 5), (7.5, 7), (3.5, 8.5), closed=True, r=.8), role="solid"),
      P(line(12, 6, 12, 20.5)), P(line(8.5, 13, 15.5, 13)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
-icon("anemometer", "flip-x", A(line(5, 7.5, 19, 7.5)), A("M2.75 7.5h4.5a2.25 2.25 0 0 1-4.5 0Z"), A("M16.75 7.5h4.5a2.25 2.25 0 0 0-4.5 0Z"),
-     P(circle(12, 7.5, 1.25)), P(line(12, 8.75, 12, 20.5)), P(line(8.5, 20.5, 15.5, 20.5)), cat="weather")
+icon("anemometer", "flip-x", A(line(5.75, 7, 18.25, 7)),
+     A("M5.75 4V10A3 3 0 0 1 5.75 4Z", role="solid"), A("M21.25 4V10A3 3 0 0 1 21.25 4Z", role="solid"),
+     P(circle(12, 7, 1.25)), P(line(12, 8.25, 12, 20.75)), P(line(8.5, 20.75, 15.5, 20.75)), cat="weather")
 icon("barometer", "needle", P(circle(12, 12, 8.5)), *[P(dot(12 + 5.75 * math.cos(math.radians(a)), 12 + 5.75 * math.sin(math.radians(a))))
                                                      for a in (-150, -120, -90, -60, -30)],
      A(line(12, 12, 15, 8.25)), P(circle(12, 12, 1.25)), P(line(9, 16.5, 15, 16.5)), cat="weather")
